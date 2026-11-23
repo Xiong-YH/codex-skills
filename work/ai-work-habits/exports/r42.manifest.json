@@ -1,0 +1,169 @@
+{
+  "stage": "director_whitebox",
+  "projectId": "ai-work-habits-r42",
+  "revision": 42,
+  "skillCommit": "be56b9fa",
+  "fps": 24,
+  "totalFrames": 4788,
+  "shots": [
+    {
+      "id": "s01",
+      "title": "片名与案例",
+      "startFrame": 0,
+      "frames": 96
+    },
+    {
+      "id": "s02",
+      "title": "空白的第一页",
+      "startFrame": 96,
+      "frames": 276
+    },
+    {
+      "id": "s03",
+      "title": "一个念，一个掐表",
+      "startFrame": 372,
+      "frames": 300
+    },
+    {
+      "id": "s04",
+      "title": "选题与上场顺序",
+      "startFrame": 672,
+      "frames": 144
+    },
+    {
+      "id": "s05",
+      "title": "小组群的二十篇文章",
+      "startFrame": 816,
+      "frames": 288
+    },
+    {
+      "id": "s06",
+      "title": "留出处，再开表",
+      "startFrame": 1104,
+      "frames": 276
+    },
+    {
+      "id": "s07",
+      "title": "二十篇文章，先理一张表",
+      "startFrame": 1380,
+      "frames": 60
+    },
+    {
+      "id": "s08",
+      "title": "先试着手抄一行",
+      "startFrame": 1440,
+      "frames": 132
+    },
+    {
+      "id": "s09",
+      "title": "让文章落进表格",
+      "startFrame": 1572,
+      "frames": 204
+    },
+    {
+      "id": "s10",
+      "title": "室友圈出相反的标题",
+      "startFrame": 1776,
+      "frames": 180
+    },
+    {
+      "id": "s11",
+      "title": "章末留屏 · 三列表",
+      "startFrame": 1956,
+      "frames": 132
+    },
+    {
+      "id": "s12",
+      "title": "顺着标题找回原话",
+      "startFrame": 2088,
+      "frames": 60
+    },
+    {
+      "id": "s13",
+      "title": "两个链接，两个原报告",
+      "startFrame": 2148,
+      "frames": 324
+    },
+    {
+      "id": "s14",
+      "title": "原话：借的书与读的人",
+      "startFrame": 2472,
+      "frames": 156
+    },
+    {
+      "id": "s15",
+      "title": "册与人，各归一边",
+      "startFrame": 2628,
+      "frames": 144
+    },
+    {
+      "id": "s16",
+      "title": "章末留屏 · 两个单位",
+      "startFrame": 2772,
+      "frames": 120
+    },
+    {
+      "id": "s17",
+      "title": "让室友听你讲一遍",
+      "startFrame": 2892,
+      "frames": 60
+    },
+    {
+      "id": "s18",
+      "title": "把 PPT 转给室友看",
+      "startFrame": 2952,
+      "frames": 168
+    },
+    {
+      "id": "s19",
+      "title": "照着开场白念",
+      "startFrame": 3120,
+      "frames": 216
+    },
+    {
+      "id": "s20",
+      "title": "啥因素？把稿子扣下来",
+      "startFrame": 3336,
+      "frames": 168
+    },
+    {
+      "id": "s21",
+      "title": "电子书不会添一笔借书记录",
+      "startFrame": 3504,
+      "frames": 264
+    },
+    {
+      "id": "s22",
+      "title": "章末留屏 · 把空话换成例子",
+      "startFrame": 3768,
+      "frames": 108
+    },
+    {
+      "id": "s23",
+      "title": "讲台上的出处",
+      "startFrame": 3876,
+      "frames": 372
+    },
+    {
+      "id": "s24",
+      "title": "回到前排的秒表",
+      "startFrame": 4248,
+      "frames": 228
+    },
+    {
+      "id": "s25",
+      "title": "把省下来的时间拿去练",
+      "startFrame": 4476,
+      "frames": 312
+    }
+  ],
+  "sourceSha256": "a9b4958e0e2f48b877195de834d9497809413ea34f6d0f7a827ad642c9d2b76e",
+  "videoSha256": "7457a5fe708f64cd4108293506b71a0e45837e6450a8d8528daf216ae862f740",
+  "musicSha256": "2c5b1deabe90721cead1cdeeb25d7881e8f84513a6b4126618b3ed8a01c5f3e1",
+  "movie": "ai-work-habits-r42.mp4",
+  "script": "versions/script-r41.json",
+  "scriptSha256": "c561857cc57decdd9253c36af01f66e9aaa592c3de66a8f5d4765ce86d7cd3d9",
+  "director": "whitebox-r42/script-creator.json",
+  "audioEvents": "whitebox-r42/audio-cues.json",
+  "audioEventsSha256": "7ba450595e97b0259c9a259e9fe45d5cf7588d93356018733da4530932d18bc7"
+}

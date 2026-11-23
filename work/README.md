@@ -2,7 +2,7 @@
 
 在仓库根目录运行 `node work/catalog/build.mjs`，用浏览器打开生成的 `work/index.html`。按标题、主题或工程名查找在制项目，直接进入视频、预览、可编辑工程和审片记录。引用样例从独立的 [参考区](../references/README.md) 查找。
 
-当前工作项目为 [《提问的艺术》](art-of-asking-20261107/README.md)。完整 [R41 有声参考与选段](../skills/pixel-game-video/examples/asking-motion/index.html) 随制作技能提供。
+[《AI 时代，怎么卷死同龄人？》的脚本、25 镜分镜与 r42 白模](ai-work-habits/whitebox-r42/storyboard.md)和[《提问的艺术》](art-of-asking-20261107/README.md)已登记在工作目录。完整 [R41 有声参考与选段](../skills/pixel-game-video/examples/asking-motion/index.html) 随制作技能提供。
 
 `work/` 只收实际视频制作项目及随片使用的文件。独立的技能盲测、头像、图片任务、提示词和试听试验放到仓库根目录的 `scratch/<任务>/`。随片试样与审片记录放在对应作品的工程里。整个 `scratch/` 由 Git 忽略。
 

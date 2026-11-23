@@ -66,5 +66,51 @@
         "target": "art-of-asking-20261107/README.md"
       }
     ]
+  },
+  {
+    "id": "ai-work-habits",
+    "title": "AI 时代，怎么卷死同龄人？",
+    "topic": "一次小组汇报中的 AI 用法：归整二十篇文章、核对两种阅读统计，再放下稿子用自己的话说明依据。",
+    "kind": "film",
+    "project": "ai-work-habits",
+    "updatedOn": "2026-11-23",
+    "featuredTarget": "ai-work-habits/exports/ai-work-habits-r42.mp4",
+    "links": [
+      {
+        "kind": "file",
+        "label": "阅读三章脚本 · r41",
+        "target": "ai-work-habits/script.md"
+      },
+      {
+        "kind": "file",
+        "label": "25 镜时间码与分镜 · r42",
+        "target": "ai-work-habits/whitebox-r42/storyboard.md"
+      },
+      {
+        "kind": "preview",
+        "label": "逐镜播放与编辑 · r42",
+        "target": "ai-work-habits/whitebox-r42/script-creator.html"
+      },
+      {
+        "kind": "source",
+        "label": "同版导演工程 · r42",
+        "target": "ai-work-habits/whitebox-r42/script-creator.json"
+      },
+      {
+        "kind": "video",
+        "label": "动作优化白模 · r42",
+        "target": "ai-work-habits/exports/ai-work-habits-r42.mp4",
+        "durationSeconds": 199.5,
+        "poster": "ai-work-habits/exports/poster-r42.png",
+        "date": "2026-11-23"
+      },
+      {
+        "kind": "video",
+        "label": "24 秒新旧同屏 · r41 / r42",
+        "target": "ai-work-habits/exports/motion-comparison-r42.mp4",
+        "durationSeconds": 24,
+        "date": "2026-11-23"
+      }
+    ]
   }
 ]

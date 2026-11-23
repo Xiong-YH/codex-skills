@@ -1,0 +1,363 @@
+{
+  "fps": 24,
+  "seconds": 199.5,
+  "events": [
+    {
+      "shot": "s01",
+      "frame": 19,
+      "kind": "tap"
+    },
+    {
+      "shot": "s03",
+      "frame": 463,
+      "kind": "tick"
+    },
+    {
+      "shot": "s03",
+      "frame": 475,
+      "kind": "tick"
+    },
+    {
+      "shot": "s03",
+      "frame": 487,
+      "kind": "tick"
+    },
+    {
+      "shot": "s05",
+      "frame": 827,
+      "kind": "ping"
+    },
+    {
+      "shot": "s05",
+      "frame": 895,
+      "kind": "paper"
+    },
+    {
+      "shot": "s05",
+      "frame": 916,
+      "kind": "paper"
+    },
+    {
+      "shot": "s05",
+      "frame": 936,
+      "kind": "paper"
+    },
+    {
+      "shot": "s05",
+      "frame": 973,
+      "kind": "stamp"
+    },
+    {
+      "shot": "s06",
+      "frame": 1142,
+      "kind": "ping"
+    },
+    {
+      "shot": "s06",
+      "frame": 1355,
+      "kind": "tap"
+    },
+    {
+      "shot": "s06",
+      "frame": 1376,
+      "kind": "paper"
+    },
+    {
+      "shot": "s07",
+      "frame": 1391,
+      "kind": "paper"
+    },
+    {
+      "shot": "s08",
+      "frame": 1498,
+      "kind": "paper"
+    },
+    {
+      "shot": "s09",
+      "frame": 1622,
+      "kind": "paper"
+    },
+    {
+      "shot": "s09",
+      "frame": 1635,
+      "kind": "paper"
+    },
+    {
+      "shot": "s09",
+      "frame": 1636,
+      "kind": "paper"
+    },
+    {
+      "shot": "s09",
+      "frame": 1652,
+      "kind": "paper"
+    },
+    {
+      "shot": "s10",
+      "frame": 1881,
+      "kind": "paper"
+    },
+    {
+      "shot": "s11",
+      "frame": 1972,
+      "kind": "paper"
+    },
+    {
+      "shot": "s11",
+      "frame": 2084,
+      "kind": "paper"
+    },
+    {
+      "shot": "s12",
+      "frame": 2099,
+      "kind": "paper"
+    },
+    {
+      "shot": "s13",
+      "frame": 2229,
+      "kind": "tap"
+    },
+    {
+      "shot": "s13",
+      "frame": 2367,
+      "kind": "paper"
+    },
+    {
+      "shot": "s14",
+      "frame": 2516,
+      "kind": "paper"
+    },
+    {
+      "shot": "s14",
+      "frame": 2577,
+      "kind": "paper"
+    },
+    {
+      "shot": "s15",
+      "frame": 2686,
+      "kind": "stamp"
+    },
+    {
+      "shot": "s15",
+      "frame": 2704,
+      "kind": "stamp"
+    },
+    {
+      "shot": "s16",
+      "frame": 2788,
+      "kind": "paper"
+    },
+    {
+      "shot": "s16",
+      "frame": 2888,
+      "kind": "paper"
+    },
+    {
+      "shot": "s17",
+      "frame": 2903,
+      "kind": "paper"
+    },
+    {
+      "shot": "s19",
+      "frame": 3190,
+      "kind": "paper"
+    },
+    {
+      "shot": "s20",
+      "frame": 3398,
+      "kind": "knock"
+    },
+    {
+      "shot": "s21",
+      "frame": 3538,
+      "kind": "paper"
+    },
+    {
+      "shot": "s21",
+      "frame": 3646,
+      "kind": "paper"
+    },
+    {
+      "shot": "s22",
+      "frame": 3786,
+      "kind": "paper"
+    },
+    {
+      "shot": "s23",
+      "frame": 3998,
+      "kind": "tap"
+    },
+    {
+      "shot": "s24",
+      "frame": 4442,
+      "kind": "tick"
+    },
+    {
+      "shot": "s24",
+      "frame": 4454,
+      "kind": "tick"
+    },
+    {
+      "shot": "s24",
+      "frame": 4466,
+      "kind": "tick"
+    },
+    {
+      "shot": "s25",
+      "frame": 4716,
+      "kind": "paper"
+    }
+  ],
+  "shots": [
+    {
+      "shot": "s01",
+      "mode": "normal",
+      "chapter": "m0",
+      "duration": 4
+    },
+    {
+      "shot": "s02",
+      "mode": "normal",
+      "chapter": "m0",
+      "duration": 11.5
+    },
+    {
+      "shot": "s03",
+      "mode": "normal",
+      "chapter": "m0",
+      "duration": 12.5
+    },
+    {
+      "shot": "s04",
+      "mode": "normal",
+      "chapter": "m0",
+      "duration": 6
+    },
+    {
+      "shot": "s05",
+      "mode": "normal",
+      "chapter": "m0",
+      "duration": 12
+    },
+    {
+      "shot": "s06",
+      "mode": "normal",
+      "chapter": "m0",
+      "duration": 11.5
+    },
+    {
+      "shot": "s07",
+      "mode": "chapter",
+      "chapter": "m1",
+      "duration": 2.5
+    },
+    {
+      "shot": "s08",
+      "mode": "normal",
+      "chapter": "m1",
+      "duration": 5.5
+    },
+    {
+      "shot": "s09",
+      "mode": "normal",
+      "chapter": "m1",
+      "duration": 8.5
+    },
+    {
+      "shot": "s10",
+      "mode": "normal",
+      "chapter": "m1",
+      "duration": 7.5
+    },
+    {
+      "shot": "s11",
+      "mode": "recap",
+      "chapter": "m1",
+      "duration": 5.5
+    },
+    {
+      "shot": "s12",
+      "mode": "chapter",
+      "chapter": "m2",
+      "duration": 2.5
+    },
+    {
+      "shot": "s13",
+      "mode": "normal",
+      "chapter": "m2",
+      "duration": 13.5
+    },
+    {
+      "shot": "s14",
+      "mode": "normal",
+      "chapter": "m2",
+      "duration": 6.5
+    },
+    {
+      "shot": "s15",
+      "mode": "normal",
+      "chapter": "m2",
+      "duration": 6
+    },
+    {
+      "shot": "s16",
+      "mode": "recap",
+      "chapter": "m2",
+      "duration": 5
+    },
+    {
+      "shot": "s17",
+      "mode": "chapter",
+      "chapter": "m3",
+      "duration": 2.5
+    },
+    {
+      "shot": "s18",
+      "mode": "normal",
+      "chapter": "m3",
+      "duration": 7
+    },
+    {
+      "shot": "s19",
+      "mode": "normal",
+      "chapter": "m3",
+      "duration": 9
+    },
+    {
+      "shot": "s20",
+      "mode": "normal",
+      "chapter": "m3",
+      "duration": 7
+    },
+    {
+      "shot": "s21",
+      "mode": "normal",
+      "chapter": "m3",
+      "duration": 11
+    },
+    {
+      "shot": "s22",
+      "mode": "recap",
+      "chapter": "m3",
+      "duration": 4.5
+    },
+    {
+      "shot": "s23",
+      "mode": "normal",
+      "chapter": "m4",
+      "duration": 15.5
+    },
+    {
+      "shot": "s24",
+      "mode": "normal",
+      "chapter": "m4",
+      "duration": 9.5
+    },
+    {
+      "shot": "s25",
+      "mode": "ending",
+      "chapter": "m4",
+      "duration": 13
+    }
+  ]
+}

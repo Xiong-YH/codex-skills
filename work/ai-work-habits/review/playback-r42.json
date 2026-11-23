@@ -1,0 +1,19 @@
+{
+  "workbench": {
+    "id": "ai-work-habits-r42",
+    "revision": 42,
+    "count": 25,
+    "duration": 199.5
+  },
+  "workspaceCanvasCount": 1,
+  "mp4Sha256": "7457a5fe708f64cd4108293506b71a0e45837e6450a8d8528daf216ae862f740",
+  "mp4Playback": {
+    "duration": 199.5,
+    "currentTime": 199.5,
+    "width": 1280,
+    "height": 720,
+    "rate": 1,
+    "decodedFrames": 4792,
+    "droppedFrames": 0
+  }
+}
