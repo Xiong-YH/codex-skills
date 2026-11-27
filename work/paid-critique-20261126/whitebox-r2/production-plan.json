@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "id": "paid-critique-production",
+  "title": "有些批评，值得专门花钱买",
+  "output": {
+    "fps": 60,
+    "width": 1920,
+    "height": 1080,
+    "nativeWidth": 320,
+    "nativeHeight": 180
+  },
+  "style": "style.pixel-editorial.v1",
+  "renderBackend": "canvas",
+  "seed": 134,
+  "audioMode": "sfx-only",
+  "masterGain": 1.55,
+  "shots": [
+    {
+      "id": "s1",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s2",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": [
+        {
+          "id": "m1",
+          "recipe": "motion.component-handoff.v1",
+          "start": {
+            "event": "s2.enter"
+          },
+          "durationFrames": 30,
+          "target": "scene",
+          "params": {
+            "mode": "match",
+            "roomReveal": "left",
+            "pairs": [
+              {
+                "from": "proof",
+                "to": "proof"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "actor": null,
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s4",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s5",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s6",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s7",
+      "actor": null,
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s8",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s9",
+      "actor": null,
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s10",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s11",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": []
+    },
+    {
+      "id": "s12",
+      "actor": null,
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image"
+      },
+      "motions": [
+        {
+          "id": "m1",
+          "recipe": "motion.component-handoff.v1",
+          "start": {
+            "event": "s12.enter"
+          },
+          "durationFrames": 30,
+          "target": "scene",
+          "params": {
+            "mode": "match",
+            "roomReveal": "left",
+            "pairs": [
+              {
+                "from": "fixed",
+                "to": "approved"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "text": [
+    {
+      "cueId": "s1c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s1c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s1c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s2c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s2c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s2c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s3c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s3c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s3c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s3c3",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s4c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s4c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s4c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s5c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s5c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s5c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s6c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s6c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s6c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s7c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s7c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s7c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s8c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s8c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s8c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s9c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s9c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s9c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s10c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s10c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s10c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s11c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s11c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s11c2",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s11c3",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s12c0",
+      "role": "title"
+    },
+    {
+      "cueId": "s12c1",
+      "role": "subtitle"
+    },
+    {
+      "cueId": "s12c2",
+      "role": "subtitle"
+    }
+  ],
+  "audio": [
+    {
+      "id": "s1fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s1.scan"
+      },
+      "level": 0.3,
+      "x": 0.31
+    },
+    {
+      "id": "s1fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s1.bad"
+      },
+      "level": 0.29,
+      "x": 0.72
+    },
+    {
+      "id": "s1fx3",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s1.later"
+      },
+      "level": 0.25,
+      "x": 0.78
+    },
+    {
+      "id": "s2fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s2.spot"
+      },
+      "level": 0.3,
+      "x": 0.73
+    },
+    {
+      "id": "s3fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s3.gEnd"
+      },
+      "level": 0.22,
+      "x": 0.47
+    },
+    {
+      "id": "s3fx2",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s3.rEnd"
+      },
+      "level": 0.25,
+      "x": 0.62
+    },
+    {
+      "id": "s4fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s4.ask"
+      },
+      "level": 0.26,
+      "x": 0.62
+    },
+    {
+      "id": "s4fx2",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s4.reply"
+      },
+      "level": 0.34,
+      "x": 0.75
+    },
+    {
+      "id": "s5fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s5.pick"
+      },
+      "level": 0.29,
+      "x": 0.55
+    },
+    {
+      "id": "s6fx1",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s6.fail"
+      },
+      "level": 0.27,
+      "x": 0.7
+    },
+    {
+      "id": "s6fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s6.first"
+      },
+      "level": 0.34,
+      "x": 0.67
+    },
+    {
+      "id": "s7fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.expert"
+      },
+      "level": 0.3,
+      "x": 0.33
+    },
+    {
+      "id": "s7fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.new"
+      },
+      "level": 0.3,
+      "x": 0.66
+    },
+    {
+      "id": "s8fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.quick"
+      },
+      "level": 0.24,
+      "x": 0.3
+    },
+    {
+      "id": "s8fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.long"
+      },
+      "level": 0.26,
+      "x": 0.69
+    },
+    {
+      "id": "s9fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s9.average"
+      },
+      "level": 0.23,
+      "x": 0.33
+    },
+    {
+      "id": "s9fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s9.negative"
+      },
+      "level": 0.32,
+      "x": 0.67
+    },
+    {
+      "id": "s10fx1",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s10.praise"
+      },
+      "level": 0.24,
+      "x": 0.48
+    },
+    {
+      "id": "s10fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s10.personal"
+      },
+      "level": 0.25,
+      "x": 0.56
+    },
+    {
+      "id": "s11fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s11.where"
+      },
+      "level": 0.25,
+      "x": 0.68
+    },
+    {
+      "id": "s11fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s11.scan"
+      },
+      "level": 0.28,
+      "x": 0.32
+    },
+    {
+      "id": "s11fx3",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s11.open"
+      },
+      "level": 0.36,
+      "x": 0.77
+    },
+    {
+      "id": "s12fx1",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s12.pass"
+      },
+      "level": 0.33,
+      "x": 0.73
+    }
+  ],
+  "bgm": {
+    "id": "warm-score",
+    "file": "media/warm.wav",
+    "at": {
+      "event": "s1.enter"
+    },
+    "end": {
+      "event": "s12.exit"
+    },
+    "gain": 0.65,
+    "loop": true,
+    "fadeInFrames": 0,
+    "fadeOutFrames": 72,
+    "title": "暖光",
+    "artist": "本仓库 BGM 系统"
+  }
+}

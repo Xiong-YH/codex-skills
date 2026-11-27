@@ -1,0 +1,1627 @@
+{
+  "shots": [
+    {
+      "id": "s1",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "scan",
+          "frame": 45
+        },
+        {
+          "id": "bad",
+          "frame": 90
+        },
+        {
+          "id": "today",
+          "frame": 210
+        },
+        {
+          "id": "later",
+          "frame": 330
+        }
+      ],
+      "beatId": "b1",
+      "params": {},
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-0.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "phone",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.26,
+          "width": 0.3,
+          "height": 0.29,
+          "tone": "danger",
+          "data": {
+            "title": "报名入口",
+            "label": "试扫样张",
+            "button": "扫码",
+            "detail": "旧链接已失效",
+            "startEvent": "bad"
+          },
+          "showEvent": "scan"
+        },
+        {
+          "id": "run",
+          "kind": "tray",
+          "x": 0.66,
+          "y": 0.58,
+          "width": 0.27,
+          "height": 0.165,
+          "tone": "gold",
+          "data": {
+            "title": "待印的海报",
+            "items": [
+              {
+                "event": "today"
+              },
+              {
+                "event": "later"
+              }
+            ]
+          },
+          "showEvent": "today"
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.5,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s1.scan",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s1.bad",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "watch3",
+            "at": {
+              "event": "s1.later",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s2",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "look",
+          "frame": 60
+        },
+        {
+          "id": "spot",
+          "frame": 150
+        },
+        {
+          "id": "hold",
+          "frame": 270
+        },
+        {
+          "id": "silent",
+          "frame": 390
+        }
+      ],
+      "beatId": "b2",
+      "params": {},
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.32,
+          "y": 0.27,
+          "width": 0.32,
+          "height": 0.415,
+          "tone": "gold",
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-0.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "draft",
+          "kind": "identity",
+          "x": 0.655,
+          "y": 0.265,
+          "width": 0.29,
+          "height": 0.275,
+          "tone": "gold",
+          "data": {
+            "title": "入口失效",
+            "detail": "这句话该说吗？",
+            "eyebrow": "反馈草稿"
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "spot"
+        },
+        {
+          "id": "unsent",
+          "kind": "tag",
+          "x": 0.68,
+          "y": 0.58,
+          "width": 0.23,
+          "height": 0.095,
+          "tone": "secondary",
+          "data": {
+            "title": "还没开口",
+            "icon": "chat"
+          },
+          "showEvent": "hold"
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.217,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s2.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s2.look",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "point2",
+            "at": {
+              "event": "s2.spot",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "pause3",
+            "at": {
+              "event": "s2.hold",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [
+        {
+          "id": "m1",
+          "recipe": "motion.component-handoff.v1",
+          "target": "scene",
+          "start": {
+            "event": "s2.enter",
+            "offsetFrames": 0
+          },
+          "durationFrames": 30,
+          "params": {
+            "mode": "match",
+            "roomReveal": "left",
+            "pairs": [
+              {
+                "from": "proof",
+                "to": "proof"
+              }
+            ]
+          }
+        }
+      ],
+      "objects": []
+    },
+    {
+      "id": "s3",
+      "durationFrames": 660,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "giver",
+          "frame": 60
+        },
+        {
+          "id": "gEnd",
+          "frame": 90
+        },
+        {
+          "id": "swap",
+          "frame": 270
+        },
+        {
+          "id": "recv",
+          "frame": 300
+        },
+        {
+          "id": "rEnd",
+          "frame": 330
+        },
+        {
+          "id": "gap",
+          "frame": 480
+        }
+      ],
+      "beatId": "b3",
+      "params": {},
+      "components": [
+        {
+          "id": "scale",
+          "kind": "bars",
+          "x": 0.16,
+          "y": 0.23,
+          "width": 0.68,
+          "height": 0.48,
+          "tone": "gold",
+          "data": {
+            "title": "想听到提醒的程度",
+            "max": 10,
+            "unit": "分",
+            "items": [
+              {
+                "label": "猜对方多想听",
+                "value": 6.2,
+                "event": "giver",
+                "endEvent": "gEnd"
+              },
+              {
+                "label": "自己有多想听",
+                "value": 7.7,
+                "event": "recv",
+                "endEvent": "rEnd"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s4",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "paid",
+          "frame": 60
+        },
+        {
+          "id": "ask",
+          "frame": 210
+        },
+        {
+          "id": "sent",
+          "frame": 270
+        },
+        {
+          "id": "reply",
+          "frame": 360
+        }
+      ],
+      "beatId": "b4",
+      "params": {},
+      "components": [
+        {
+          "id": "talk",
+          "kind": "chat",
+          "x": 0.31,
+          "y": 0.22,
+          "width": 0.62,
+          "height": 0.46,
+          "tone": "gold",
+          "data": {
+            "title": "印前审阅",
+            "visibleRows": 3,
+            "items": [
+              {
+                "side": "incoming",
+                "text": "审阅工时已经约好。",
+                "event": "paid"
+              },
+              {
+                "side": "incoming",
+                "text": "请直接挑出最影响报名的问题。",
+                "event": "ask"
+              },
+              {
+                "side": "outgoing",
+                "text": "我扫过了，旧链接打不开。",
+                "event": "reply"
+              }
+            ]
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.18,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s4.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "watch1",
+            "at": {
+              "event": "s4.paid",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s4.ask",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "point3",
+            "at": {
+              "event": "s4.sent",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "ok4",
+            "at": {
+              "event": "s4.reply",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s5",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "zero",
+          "frame": 30
+        },
+        {
+          "id": "choice",
+          "frame": 180
+        },
+        {
+          "id": "v1",
+          "frame": 210
+        },
+        {
+          "id": "v2",
+          "frame": 240
+        },
+        {
+          "id": "pick",
+          "frame": 330
+        }
+      ],
+      "beatId": "b5",
+      "params": {},
+      "components": [
+        {
+          "id": "zero",
+          "kind": "metric",
+          "x": 0.065,
+          "y": 0.265,
+          "width": 0.3,
+          "height": 0.35,
+          "tone": "danger",
+          "data": {
+            "title": "收到报名",
+            "to": 0,
+            "startEvent": "zero",
+            "endEvent": "choice",
+            "unit": "份",
+            "from": 0
+          },
+          "showEvent": "enter"
+        },
+        {
+          "id": "guesses",
+          "kind": "choice",
+          "x": 0.405,
+          "y": 0.235,
+          "width": 0.53,
+          "height": 0.46,
+          "tone": "gold",
+          "data": {
+            "title": "先动哪一处？",
+            "items": [
+              {
+                "title": "海报配色",
+                "icon": "grid",
+                "event": "v1"
+              },
+              {
+                "title": "报名入口",
+                "icon": "search",
+                "event": "v2"
+              }
+            ],
+            "selectedIndex": 0,
+            "selectionEvent": "pick"
+          },
+          "showEvent": "choice"
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s6",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "scan",
+          "frame": 60
+        },
+        {
+          "id": "fail",
+          "frame": 120
+        },
+        {
+          "id": "why",
+          "frame": 210
+        },
+        {
+          "id": "first",
+          "frame": 330
+        },
+        {
+          "id": "late",
+          "frame": 420
+        }
+      ],
+      "beatId": "b6",
+      "params": {},
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-1.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "dead",
+          "kind": "tag",
+          "x": 0.65,
+          "y": 0.225,
+          "width": 0.29,
+          "height": 0.11,
+          "tone": "danger",
+          "data": {
+            "title": "仍然无法报名",
+            "icon": "search"
+          },
+          "showEvent": "fail"
+        },
+        {
+          "id": "order",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.395,
+          "width": 0.3,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": "修改顺序",
+            "items": [
+              {
+                "label": "先改报名入口",
+                "detail": "旧链接打不开",
+                "event": "first"
+              },
+              {
+                "label": "再看配色",
+                "detail": "入口通了再试",
+                "event": "late"
+              }
+            ]
+          },
+          "showEvent": "why"
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s6.scan",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s6.fail",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "point3",
+            "at": {
+              "event": "s6.why",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "idle4",
+            "at": {
+              "event": "s6.late",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s7",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "expert",
+          "frame": 60
+        },
+        {
+          "id": "accurate",
+          "frame": 210
+        },
+        {
+          "id": "new",
+          "frame": 300
+        },
+        {
+          "id": "hold",
+          "frame": 420
+        }
+      ],
+      "beatId": "b7",
+      "params": {},
+      "components": [
+        {
+          "id": "expertise",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "tone": "gold",
+          "data": {
+            "title": "同一项估算任务 · 都事先答应付费",
+            "items": [
+              {
+                "title": "请专家",
+                "value": "估得更准",
+                "detail": "更愿意采用建议",
+                "event": "expert",
+                "icon": "search"
+              },
+              {
+                "title": "请新手",
+                "value": "准确度未见提高",
+                "detail": "同样承诺付费",
+                "event": "new",
+                "icon": "person"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s8",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "quick",
+          "frame": 30
+        },
+        {
+          "id": "long",
+          "frame": 210
+        },
+        {
+          "id": "now",
+          "frame": 330
+        }
+      ],
+      "beatId": "b8",
+      "params": {},
+      "components": [
+        {
+          "id": "quick",
+          "kind": "identity",
+          "x": 0.09,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": "再试一遍",
+            "detail": "很快知道对错",
+            "eyebrow": "我自己试"
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "quick"
+        },
+        {
+          "id": "long",
+          "kind": "identity",
+          "x": 0.53,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": "再做一轮",
+            "detail": "忙完才能知道改错了",
+            "eyebrow": "先请人看"
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "long"
+        },
+        {
+          "id": "now",
+          "kind": "tag",
+          "x": 0.585,
+          "y": 0.63,
+          "width": 0.255,
+          "height": 0.095,
+          "tone": "accent",
+          "data": {
+            "title": "今天就能指出来",
+            "icon": "clock"
+          },
+          "showEvent": "now"
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s9",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "average",
+          "frame": 30
+        },
+        {
+          "id": "negative",
+          "frame": 210
+        },
+        {
+          "id": "remain",
+          "frame": 360
+        }
+      ],
+      "beatId": "b9",
+      "params": {},
+      "components": [
+        {
+          "id": "outcomes",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "tone": "gold",
+          "data": {
+            "title": "把反馈实验放在一起看",
+            "items": [
+              {
+                "title": "总体平均",
+                "value": "表现更好",
+                "icon": "grid",
+                "event": "average"
+              },
+              {
+                "title": "表现更差的比较",
+                "value": "超过三分之一",
+                "icon": "search",
+                "event": "negative"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s10",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "praise",
+          "frame": 30
+        },
+        {
+          "id": "personal",
+          "frame": 180
+        },
+        {
+          "id": "withdraw",
+          "frame": 270
+        },
+        {
+          "id": "return",
+          "frame": 390
+        }
+      ],
+      "beatId": "b10",
+      "params": {},
+      "components": [
+        {
+          "id": "words",
+          "kind": "chat",
+          "x": 0.32,
+          "y": 0.23,
+          "width": 0.57,
+          "height": 0.43,
+          "tone": "gold",
+          "data": {
+            "title": "收到的两句话",
+            "visibleRows": 2,
+            "items": [
+              {
+                "side": "incoming",
+                "text": "挺好看的！",
+                "event": "praise"
+              },
+              {
+                "side": "incoming",
+                "text": "你怎么连这个也做不好？",
+                "event": "personal"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pending",
+          "kind": "tag",
+          "x": 0.4,
+          "y": 0.69,
+          "width": 0.3,
+          "height": 0.092,
+          "tone": "danger",
+          "data": {
+            "title": "报名入口仍待修",
+            "icon": "paper"
+          },
+          "showEvent": "praise"
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s10.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "idle1",
+            "at": {
+              "event": "s10.praise",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s10.personal",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "watch3",
+            "at": {
+              "event": "s10.return",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s11",
+      "durationFrames": 600,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "where",
+          "frame": 30
+        },
+        {
+          "id": "why",
+          "frame": 150
+        },
+        {
+          "id": "change",
+          "frame": 300
+        },
+        {
+          "id": "scan",
+          "frame": 390
+        },
+        {
+          "id": "open",
+          "frame": 450
+        }
+      ],
+      "beatId": "b11",
+      "params": {},
+      "components": [
+        {
+          "id": "previous",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-1.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "fixed",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-2.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "change"
+        },
+        {
+          "id": "new-code",
+          "kind": "tag",
+          "x": 0.35,
+          "y": 0.695,
+          "width": 0.205,
+          "height": 0.075,
+          "tone": "accent",
+          "data": {
+            "title": "已换新码",
+            "icon": "check"
+          },
+          "showEvent": "change"
+        },
+        {
+          "id": "fix",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.21,
+          "width": 0.31,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": "样张批注",
+            "items": [
+              {
+                "label": "位置",
+                "detail": "海报右下角",
+                "event": "where"
+              },
+              {
+                "label": "依据",
+                "detail": "旧码指向失效页面",
+                "event": "why"
+              }
+            ]
+          }
+        },
+        {
+          "id": "open",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.55,
+          "width": 0.295,
+          "height": 0.2,
+          "tone": "accent",
+          "data": {
+            "title": "复试新码",
+            "label": "样张二维码",
+            "button": "试扫",
+            "detail": "报名页已打开",
+            "startEvent": "open"
+          },
+          "showEvent": "change"
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.5,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "point1",
+            "at": {
+              "event": "s11.where",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "idle2",
+            "at": {
+              "event": "s11.change",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "scan3",
+            "at": {
+              "event": "s11.scan",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "ok4",
+            "at": {
+              "event": "s11.open",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [],
+      "objects": []
+    },
+    {
+      "id": "s12",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "events": [
+        {
+          "id": "ready",
+          "frame": 60
+        },
+        {
+          "id": "pass",
+          "frame": 150
+        },
+        {
+          "id": "free",
+          "frame": 270
+        }
+      ],
+      "beatId": "b12",
+      "params": {},
+      "components": [
+        {
+          "id": "approved",
+          "kind": "identity",
+          "x": 0.34,
+          "y": 0.22,
+          "width": 0.38,
+          "height": 0.48,
+          "tone": "gold",
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-2.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "ok",
+          "kind": "tag",
+          "x": 0.69,
+          "y": 0.46,
+          "width": 0.245,
+          "height": 0.11,
+          "tone": "accent",
+          "data": {
+            "title": "试扫通过",
+            "icon": "check"
+          },
+          "showEvent": "pass"
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.17,
+        "y": 0.78,
+        "height": 0.47,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "watch1",
+            "at": {
+              "event": "s12.ready",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          },
+          {
+            "pose": "ok2",
+            "at": {
+              "event": "s12.pass",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0,
+        "trimStartSeconds": 0,
+        "shortage": "error"
+      },
+      "actor": null,
+      "motions": [
+        {
+          "id": "m1",
+          "recipe": "motion.component-handoff.v1",
+          "target": "scene",
+          "start": {
+            "event": "s12.enter",
+            "offsetFrames": 0
+          },
+          "durationFrames": 30,
+          "params": {
+            "mode": "match",
+            "roomReveal": "left",
+            "pairs": [
+              {
+                "from": "fixed",
+                "to": "approved"
+              }
+            ]
+          }
+        }
+      ],
+      "objects": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "view": "whitebox",
+  "inputHash": "dabfbd055f9a6d3929532ff385999c7c6c2e8ea9b954f23046b94a2b00822d9c",
+  "seconds": 104,
+  "fps": 60,
+  "playedTo": "104.00 / 104.00",
+  "sampledFrames": [
+    46,
+    660,
+    1398,
+    5388,
+    5502,
+    5568,
+    5646,
+    5946
+  ],
+  "pageErrors": []
+}

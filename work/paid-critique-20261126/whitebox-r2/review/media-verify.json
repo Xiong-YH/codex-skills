@@ -1,0 +1,30 @@
+{
+  "inputHash": "dabfbd055f9a6d3929532ff385999c7c6c2e8ea9b954f23046b94a2b00822d9c",
+  "sha256": "fa2942d49b52ee2a1c072bbbe41d360720bb4111bc3c6d7311d0f3814dabd302",
+  "media": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "60/1",
+        "duration": "104.000000",
+        "nb_frames": "6240"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "104.000000",
+        "nb_frames": "4876"
+      }
+    ],
+    "format": {
+      "duration": "104.000000"
+    }
+  },
+  "fullDecode": true
+}

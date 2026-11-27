@@ -1,0 +1,1018 @@
+{
+  "schemaVersion": 1,
+  "projectId": "paid-critique-r3",
+  "revision": 3,
+  "title": "有些批评，值得专门花钱买",
+  "activeStage": 4,
+  "stages": {
+    "brief": {
+      "topic": "有些批评，值得专门花钱买。",
+      "audience": "正在独自做项目、考虑是否要请人细看的人",
+      "takeaway": "趁还改得动，请能给出问题位置、依据和验证办法的人细看。"
+    },
+    "narrative": {
+      "route": [
+        "纸样从左边上桌，手握手机进画，对准报名码。扫描线走完才出现叉号。手机退出后，另三张印样陆续压上来。",
+        "审阅者往纸样靠近，指向报名入口；临开口手收回来，人也退了半步，意见停在草稿里。",
+        "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。",
+        "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。",
+        "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。",
+        "改色的纸样沿旧样边缘滑齐，山形和报名码落回原位。同一部手机复扫，再次显示叉号。右边的修改顺序随后出现。",
+        "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。",
+        "短纸带在一次试验下面展开，几乎马上停住。另一条纸带要跨过更多刻度才走完。两段纸带停在同一排尺线上。",
+        "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。",
+        "看到数落后，制作者收手，人也往后缩。留一拍，再抬头看向那张还没改的纸样。",
+        "指尖先点出海报右下角的码。一只手夹住新码贴纸，拖到旧码上按实，松手退出。另一只手持手机对准同一处，扫描线走完，屏幕才显示勾号。",
+        "滚轮转动，通过复试的同一张样稿从出纸口送出；印章落在右下角，抬起时留下通过标记。"
+      ]
+    },
+    "copy": [
+      {
+        "id": "s1c0",
+        "text": "有些批评，值得专门花钱买。",
+        "intent": "提前试出一个错，能省下后面的返工。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s1c1",
+        "text": "一个错误，今天有人指出来，你还来得及改。",
+        "intent": "提前试出一个错，能省下后面的返工。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s1c2",
+        "text": "等到几个月后才发现，前面的工夫可能都白花了。",
+        "intent": "提前试出一个错，能省下后面的返工。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s2c0",
+        "text": "看出了错，为什么没开口？",
+        "intent": "看出问题和愿意开口，各有成本。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s2c1",
+        "text": "提意见的人，要先花时间弄懂你在做什么。",
+        "intent": "看出问题和愿意开口，各有成本。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s2c2",
+        "text": "就算看准了，他也得掂量，这话会不会伤关系。",
+        "intent": "看出问题和愿意开口，各有成本。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s3c0",
+        "text": "有多想听到提醒？",
+        "intent": "自己想听的程度高于对方的估计。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s3c1",
+        "text": "一组猜别人有多想听，另一组回答自己有多想听。",
+        "intent": "自己想听的程度高于对方的估计。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s3c2",
+        "text": "同样是十分制，换个位置，给出的平均分就变了。",
+        "intent": "自己想听的程度高于对方的估计。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s3c3",
+        "text": "准备开口的人，可能低估了你想听实话的程度。",
+        "intent": "自己想听的程度高于对方的估计。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s4c0",
+        "text": "把来意写在委托单上",
+        "intent": "费用支付了时间，委托消除了开口时的一层猜测。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s4c1",
+        "text": "给审阅的工夫付报酬，也把来意说明白。",
+        "intent": "费用支付了时间，委托消除了开口时的一层猜测。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s4c2",
+        "text": "既然专门请他挑问题，那些碍于情面的话就好开口了。",
+        "intent": "费用支付了时间，委托消除了开口时的一层猜测。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s5c0",
+        "text": "零报名，错在哪一步？",
+        "intent": "从零报名本身看不出原因。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s5c1",
+        "text": "自己做砸了，结果很清楚，原因还得猜。",
+        "intent": "从零报名本身看不出原因。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s5c2",
+        "text": "如果猜错，下一轮也许只修好了小毛病。",
+        "intent": "从零报名本身看不出原因。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s6c0",
+        "text": "懂行的人，能讲清这个“先”",
+        "intent": "知道哪一步阻断结果，才排得出先后。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s6c1",
+        "text": "换过配色，再扫一次，还是打不开。",
+        "intent": "知道哪一步阻断结果，才排得出先后。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s6c2",
+        "text": "先改入口。入口不通，海报再好看也报不上名。",
+        "intent": "知道哪一步阻断结果，才排得出先后。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s7c0",
+        "text": "同样答应付费，请的是谁？",
+        "intent": "付费的效果取决于建议来自谁。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s7c1",
+        "text": "估算实验里，事先答应付费的人更愿意听专家的建议。",
+        "intent": "付费的效果取决于建议来自谁。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s7c2",
+        "text": "听专家建议后估得更准。换成新手，没见得更准。",
+        "intent": "付费的效果取决于建议来自谁。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s8c0",
+        "text": "我会把自己的时间也算进去",
+        "intent": "省下的试错时间是批评价值的一部分。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s8c1",
+        "text": "再试一遍就能弄明白，我愿意自己试。",
+        "intent": "省下的试错时间是批评价值的一部分。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s8c2",
+        "text": "做完整轮才知道改错了地方，那轮工夫谁也还不了我。",
+        "intent": "省下的试错时间是批评价值的一部分。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s9c0",
+        "text": "批评也可能让人多走弯路",
+        "intent": "平均改善能与相当多的负向比较同时存在。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s9c1",
+        "text": "很多实验放在一起看，得到反馈的人总体表现更好。",
+        "intent": "平均改善能与相当多的负向比较同时存在。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s9c2",
+        "text": "但在超过三分之一的比较里，得到反馈的一方反而更差。",
+        "intent": "平均改善能与相当多的负向比较同时存在。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s10c0",
+        "text": "一句话，把注意力带到哪儿？",
+        "intent": "注意力离开手头的事，具体问题被搁置。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s10c1",
+        "text": "只给好话，我带走的还是原来的问题。",
+        "intent": "注意力离开手头的事，具体问题被搁置。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s10c2",
+        "text": "光顾着数落我，我开始琢磨“我这个人到底行不行”。",
+        "intent": "注意力离开手头的事，具体问题被搁置。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s11c0",
+        "text": "一句批评，可以这样验",
+        "intent": "批评给了一项能复试的修改。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s11c1",
+        "text": "指出哪一处，讲清为什么。",
+        "intent": "批评给了一项能复试的修改。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s11c2",
+        "text": "改过以后，再试一次，看看他说得对不对。",
+        "intent": "批评给了一项能复试的修改。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s11c3",
+        "text": "这一次，报名页打开了。",
+        "intent": "批评给了一项能复试的修改。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s12c0",
+        "text": "趁事情还改得动",
+        "intent": "事情仍可改动时，一句具体的批评最有用。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s12c1",
+        "text": "有人肯把问题和依据都讲清楚，分文不收也一样值钱。",
+        "intent": "事情仍可改动时，一句具体的批评最有用。",
+        "stage": "上屏文案"
+      },
+      {
+        "id": "s12c2",
+        "text": "有些错，今天听一句就能改。",
+        "intent": "事情仍可改动时，一句具体的批评最有用。",
+        "stage": "上屏文案"
+      }
+    ],
+    "director": {
+      "phase": 3,
+      "agreements": "用户原稿为内容源；本版只压缩上屏文字。\n无口播。仓库原创《暖光》，120 BPM；事件音效与组件触点共用分镜事件。\n当前仓库系列：超粗像素人物以完整姿态回应事件，印前台和样张是本片场所与道具。造型与坐标为导演白模占位。\n样张和报名链接为演示情境，三处研究另画图解。",
+      "modules": [
+        {
+          "id": "ask",
+          "title": "让人开得了口",
+          "purpose": "先看时间成本，再从双方的评分看出为什么有些话会被收住。"
+        },
+        {
+          "id": "value",
+          "title": "找准先改哪一步",
+          "purpose": "从零报名回到失效的入口，比较判断的质量和另一轮试错的时间。"
+        },
+        {
+          "id": "verify",
+          "title": "让批评经得起验证",
+          "purpose": "看见无效反馈的代价，换掉旧码，再用同一张海报验证。"
+        }
+      ],
+      "segments": [
+        {
+          "id": "s1",
+          "moduleId": "ask",
+          "title": "有些批评，值得专门花钱买。",
+          "cueIds": [
+            "s1c0",
+            "s1c1",
+            "s1c2"
+          ],
+          "description": "印前工作台上只有一张待印的画展海报。纸样从左边上桌，手握手机进画，对准报名码。扫描线走完才出现叉号。手机退出后，另三张印样陆续压上来。提前试出一个错，能省下后面的返工。同一张画展样张移到审阅者手边。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "phone",
+                "label": "报名入口",
+                "kind": "box",
+                "x": 65,
+                "y": 26,
+                "w": 30,
+                "h": 28.999999999999996
+              },
+              {
+                "id": "run",
+                "label": "待印的海报",
+                "kind": "box",
+                "x": 66,
+                "y": 57.99999999999999,
+                "w": 27,
+                "h": 16.5
+              },
+              {
+                "id": "performance",
+                "label": "手、手机与报名码",
+                "kind": "box",
+                "x": 0.9374999999999967,
+                "y": 14.444444444444448,
+                "w": 61.875,
+                "h": 66.66666666666666
+              }
+            ],
+            "arrows": [],
+            "basis": "f5a7dcbb"
+          },
+          "plan": {
+            "duration": 7.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "印前工作台上只有一张待印的画展海报。",
+            "action": "纸样从左边上桌，手握手机进画，对准报名码。扫描线走完才出现叉号。手机退出后，另三张印样陆续压上来。",
+            "stateIn": "印前工作台上只有一张待印的画展海报。",
+            "stateOut": "提前试出一个错，能省下后面的返工。",
+            "continuity": "同一张画展样张移到审阅者手边。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s1.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "f5a7dcbb"
+          }
+        },
+        {
+          "id": "s2",
+          "moduleId": "ask",
+          "title": "看出了错，为什么没开口？",
+          "cueIds": [
+            "s2c0",
+            "s2c1",
+            "s2c2"
+          ],
+          "description": "审阅者接过同一份纸样。审阅者往纸样靠近，指向报名入口；临开口手收回来，人也退了半步，意见停在草稿里。看出问题和愿意开口，各有成本。保留对方是否想听这个疑问，切到两组人的评分。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "proof",
+                "label": "周末画展",
+                "kind": "box",
+                "x": 32,
+                "y": 27,
+                "w": 32,
+                "h": 41.5
+              },
+              {
+                "id": "draft",
+                "label": "入口失效",
+                "kind": "box",
+                "x": 65.5,
+                "y": 26.5,
+                "w": 28.999999999999996,
+                "h": 27.500000000000004
+              },
+              {
+                "id": "unsent",
+                "label": "还没开口",
+                "kind": "box",
+                "x": 68,
+                "y": 57.99999999999999,
+                "w": 23,
+                "h": 9.5
+              },
+              {
+                "id": "performance",
+                "label": "审阅者",
+                "kind": "person",
+                "x": 7.35625,
+                "y": 27,
+                "w": 28.6875,
+                "h": 51
+              }
+            ],
+            "arrows": [],
+            "basis": "b6b8393e"
+          },
+          "plan": {
+            "duration": 8,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "审阅者接过同一份纸样。",
+            "action": "审阅者往纸样靠近，指向报名入口；临开口手收回来，人也退了半步，意见停在草稿里。",
+            "stateIn": "审阅者接过同一份纸样。",
+            "stateOut": "看出问题和愿意开口，各有成本。",
+            "continuity": "保留对方是否想听这个疑问，切到两组人的评分。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s2.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "b6b8393e"
+          }
+        },
+        {
+          "id": "s3",
+          "moduleId": "ask",
+          "title": "有多想听到提醒？",
+          "cueIds": [
+            "s3c0",
+            "s3c1",
+            "s3c2",
+            "s3c3"
+          ],
+          "description": "先看同一把十分尺。第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。自己想听的程度高于对方的估计。带着这份落差，回到能明说来意的委托。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "scale",
+                "label": "想听到提醒的程度",
+                "kind": "box",
+                "x": 16,
+                "y": 23,
+                "w": 68,
+                "h": 48
+              }
+            ],
+            "arrows": [],
+            "basis": "493622c9"
+          },
+          "plan": {
+            "duration": 9,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "先看同一把十分尺。",
+            "action": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。",
+            "stateIn": "先看同一把十分尺。",
+            "stateOut": "自己想听的程度高于对方的估计。",
+            "continuity": "带着这份落差，回到能明说来意的委托。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s3.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "493622c9"
+          }
+        },
+        {
+          "id": "s4",
+          "moduleId": "ask",
+          "title": "把来意写在委托单上",
+          "cueIds": [
+            "s4c0",
+            "s4c1",
+            "s4c2"
+          ],
+          "description": "审阅者面对一张已约工时的委托单。委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。费用支付了时间，委托消除了开口时的一层猜测。把回复里的报名入口带进实际试错。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "talk",
+                "label": "印前审阅",
+                "kind": "box",
+                "x": 31,
+                "y": 22,
+                "w": 62,
+                "h": 46
+              },
+              {
+                "id": "performance",
+                "label": "审阅者",
+                "kind": "person",
+                "x": 4.218749999999999,
+                "y": 29.000000000000004,
+                "w": 27.5625,
+                "h": 49
+              }
+            ],
+            "arrows": [],
+            "basis": "62c6fc79"
+          },
+          "plan": {
+            "duration": 7.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "审阅者面对一张已约工时的委托单。",
+            "action": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。",
+            "stateIn": "审阅者面对一张已约工时的委托单。",
+            "stateOut": "费用支付了时间，委托消除了开口时的一层猜测。",
+            "continuity": "把回复里的报名入口带进实际试错。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s4.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "62c6fc79"
+          }
+        },
+        {
+          "id": "s5",
+          "moduleId": "value",
+          "title": "零报名，错在哪一步？",
+          "cueIds": [
+            "s5c0",
+            "s5c1",
+            "s5c2"
+          ],
+          "description": "工作台上看见的是零份报名，旁边放着两个待查项。报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。从零报名本身看不出原因。接住选中的配色，展示改过的海报。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "zero",
+                "label": "收到报名",
+                "kind": "box",
+                "x": 6.5,
+                "y": 26.5,
+                "w": 30,
+                "h": 35
+              },
+              {
+                "id": "guesses",
+                "label": "先动哪一处？",
+                "kind": "box",
+                "x": 40.5,
+                "y": 23.5,
+                "w": 53,
+                "h": 46
+              }
+            ],
+            "arrows": [],
+            "basis": "6c573e87"
+          },
+          "plan": {
+            "duration": 7.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "工作台上看见的是零份报名，旁边放着两个待查项。",
+            "action": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。",
+            "stateIn": "工作台上看见的是零份报名，旁边放着两个待查项。",
+            "stateOut": "从零报名本身看不出原因。",
+            "continuity": "接住选中的配色，展示改过的海报。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s5.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "6c573e87"
+          }
+        },
+        {
+          "id": "s6",
+          "moduleId": "value",
+          "title": "懂行的人，能讲清这个“先”",
+          "cueIds": [
+            "s6c0",
+            "s6c1",
+            "s6c2"
+          ],
+          "description": "新配色的画展样张到了审阅者手边。改色的纸样沿旧样边缘滑齐，山形和报名码落回原位。同一部手机复扫，再次显示叉号。右边的修改顺序随后出现。知道哪一步阻断结果，才排得出先后。排查顺序留住，转到专家和新手的估算实验。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "dead",
+                "label": "仍然无法报名",
+                "kind": "box",
+                "x": 65,
+                "y": 22.5,
+                "w": 28.999999999999996,
+                "h": 11
+              },
+              {
+                "id": "order",
+                "label": "修改顺序",
+                "kind": "box",
+                "x": 64.5,
+                "y": 39.5,
+                "w": 30,
+                "h": 31
+              },
+              {
+                "id": "performance",
+                "label": "手、手机与报名码",
+                "kind": "box",
+                "x": 0.9374999999999967,
+                "y": 14.444444444444448,
+                "w": 61.875,
+                "h": 66.66666666666666
+              }
+            ],
+            "arrows": [],
+            "basis": "bf2287a4"
+          },
+          "plan": {
+            "duration": 8.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "新配色的画展样张到了审阅者手边。",
+            "action": "改色的纸样沿旧样边缘滑齐，山形和报名码落回原位。同一部手机复扫，再次显示叉号。右边的修改顺序随后出现。",
+            "stateIn": "新配色的画展样张到了审阅者手边。",
+            "stateOut": "知道哪一步阻断结果，才排得出先后。",
+            "continuity": "排查顺序留住，转到专家和新手的估算实验。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s6.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "bf2287a4"
+          }
+        },
+        {
+          "id": "s7",
+          "moduleId": "value",
+          "title": "同样答应付费，请的是谁？",
+          "cueIds": [
+            "s7c0",
+            "s7c1",
+            "s7c2"
+          ],
+          "description": "同一页上并排留出两个估算结果的位置。先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。付费的效果取决于建议来自谁。回到花钱的人，决定下一轮时间是否值得投入。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "expertise",
+                "label": "同一项估算任务 · 都事先答应付费",
+                "kind": "box",
+                "x": 13,
+                "y": 22,
+                "w": 74,
+                "h": 50
+              }
+            ],
+            "arrows": [],
+            "basis": "778440d0"
+          },
+          "plan": {
+            "duration": 8.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "同一页上并排留出两个估算结果的位置。",
+            "action": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。",
+            "stateIn": "同一页上并排留出两个估算结果的位置。",
+            "stateOut": "付费的效果取决于建议来自谁。",
+            "continuity": "回到花钱的人，决定下一轮时间是否值得投入。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s7.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "778440d0"
+          }
+        },
+        {
+          "id": "s8",
+          "moduleId": "value",
+          "title": "我会把自己的时间也算进去",
+          "cueIds": [
+            "s8c0",
+            "s8c1",
+            "s8c2"
+          ],
+          "description": "两张工时签共用一张台面。短纸带在一次试验下面展开，几乎马上停住。另一条纸带要跨过更多刻度才走完。两段纸带停在同一排尺线上。省下的试错时间是批评价值的一部分。从一轮时间，转到哪些反馈反而让人多走弯路。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "quick",
+                "label": "再试一遍",
+                "kind": "box",
+                "x": 9,
+                "y": 28.499999999999996,
+                "w": 37,
+                "h": 31
+              },
+              {
+                "id": "long",
+                "label": "再做一轮",
+                "kind": "box",
+                "x": 53,
+                "y": 28.499999999999996,
+                "w": 37,
+                "h": 31
+              },
+              {
+                "id": "now",
+                "label": "今天就能指出来",
+                "kind": "box",
+                "x": 58.5,
+                "y": 67.80000000000001,
+                "w": 25.5,
+                "h": 9.5
+              },
+              {
+                "id": "performance",
+                "label": "试错时间纸带",
+                "kind": "box",
+                "x": 6.8750000000000036,
+                "y": 59.44444444444444,
+                "w": 85.31249999999999,
+                "h": 12.777777777777777
+              }
+            ],
+            "arrows": [],
+            "basis": "92260a42"
+          },
+          "plan": {
+            "duration": 7,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "两张工时签共用一张台面。",
+            "action": "短纸带在一次试验下面展开，几乎马上停住。另一条纸带要跨过更多刻度才走完。两段纸带停在同一排尺线上。",
+            "stateIn": "两张工时签共用一张台面。",
+            "stateOut": "省下的试错时间是批评价值的一部分。",
+            "continuity": "从一轮时间，转到哪些反馈反而让人多走弯路。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s8.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "92260a42"
+          }
+        },
+        {
+          "id": "s9",
+          "moduleId": "verify",
+          "title": "批评也可能让人多走弯路",
+          "cueIds": [
+            "s9c0",
+            "s9c1",
+            "s9c2"
+          ],
+          "description": "研究汇总页先读所有比较的平均方向。第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。平均改善能与相当多的负向比较同时存在。把注意力落到一条会把人带偏的具体批评上。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "outcomes",
+                "label": "把反馈实验放在一起看",
+                "kind": "box",
+                "x": 13,
+                "y": 22,
+                "w": 74,
+                "h": 50
+              }
+            ],
+            "arrows": [],
+            "basis": "24ae2aeb"
+          },
+          "plan": {
+            "duration": 7.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "研究汇总页先读所有比较的平均方向。",
+            "action": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。",
+            "stateIn": "研究汇总页先读所有比较的平均方向。",
+            "stateOut": "平均改善能与相当多的负向比较同时存在。",
+            "continuity": "把注意力落到一条会把人带偏的具体批评上。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s9.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "24ae2aeb"
+          }
+        },
+        {
+          "id": "s10",
+          "moduleId": "verify",
+          "title": "一句话，把注意力带到哪儿？",
+          "cueIds": [
+            "s10c0",
+            "s10c1",
+            "s10c2"
+          ],
+          "description": "作者还拿着一份报名没走通的样张。看到数落后，制作者收手，人也往后缩。留一拍，再抬头看向那张还没改的纸样。注意力离开手头的事，具体问题被搁置。回到桌上的纸样，把评价重新指向一处可改的位置。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "words",
+                "label": "收到的两句话",
+                "kind": "box",
+                "x": 32,
+                "y": 23,
+                "w": 56.99999999999999,
+                "h": 43
+              },
+              {
+                "id": "pending",
+                "label": "报名入口仍待修",
+                "kind": "box",
+                "x": 40,
+                "y": 69,
+                "w": 30,
+                "h": 9.2
+              },
+              {
+                "id": "performance",
+                "label": "制作者",
+                "kind": "person",
+                "x": 4.656250000000001,
+                "y": 27,
+                "w": 28.6875,
+                "h": 51
+              }
+            ],
+            "arrows": [],
+            "basis": "2e2054e7"
+          },
+          "plan": {
+            "duration": 7.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "作者还拿着一份报名没走通的样张。",
+            "action": "看到数落后，制作者收手，人也往后缩。留一拍，再抬头看向那张还没改的纸样。",
+            "stateIn": "作者还拿着一份报名没走通的样张。",
+            "stateOut": "注意力离开手头的事，具体问题被搁置。",
+            "continuity": "回到桌上的纸样，把评价重新指向一处可改的位置。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s10.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "2e2054e7"
+          }
+        },
+        {
+          "id": "s11",
+          "moduleId": "verify",
+          "title": "一句批评，可以这样验",
+          "cueIds": [
+            "s11c0",
+            "s11c1",
+            "s11c2",
+            "s11c3"
+          ],
+          "description": "作者带着有依据的批注回到样张。指尖先点出海报右下角的码。一只手夹住新码贴纸，拖到旧码上按实，松手退出。另一只手持手机对准同一处，扫描线走完，屏幕才显示勾号。批评给了一项能复试的修改。同一份修订样张交给印前台，延续成功状态。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "fix",
+                "label": "样张批注",
+                "kind": "box",
+                "x": 64.5,
+                "y": 21,
+                "w": 31,
+                "h": 31
+              },
+              {
+                "id": "open",
+                "label": "复试新码",
+                "kind": "box",
+                "x": 65,
+                "y": 55.00000000000001,
+                "w": 29.5,
+                "h": 20
+              },
+              {
+                "id": "performance",
+                "label": "手、手机与报名码",
+                "kind": "box",
+                "x": 0.9374999999999967,
+                "y": 14.444444444444448,
+                "w": 61.875,
+                "h": 66.66666666666666
+              }
+            ],
+            "arrows": [],
+            "basis": "b9b9cebb"
+          },
+          "plan": {
+            "duration": 10,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "作者带着有依据的批注回到样张。",
+            "action": "指尖先点出海报右下角的码。一只手夹住新码贴纸，拖到旧码上按实，松手退出。另一只手持手机对准同一处，扫描线走完，屏幕才显示勾号。",
+            "stateIn": "作者带着有依据的批注回到样张。",
+            "stateOut": "批评给了一项能复试的修改。",
+            "continuity": "同一份修订样张交给印前台，延续成功状态。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s11.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "b9b9cebb"
+          }
+        },
+        {
+          "id": "s12",
+          "moduleId": "verify",
+          "title": "趁事情还改得动",
+          "cueIds": [
+            "s12c0",
+            "s12c1",
+            "s12c2"
+          ],
+          "description": "修订样张回到开场的印前台。滚轮转动，通过复试的同一张样稿从出纸口送出；印章落在右下角，抬起时留下通过标记。事情仍可改动时，一句具体的批评最有用。保持通过状态，音乐收尾。",
+          "sketch": {
+            "elements": [
+              {
+                "id": "ok",
+                "label": "试扫通过",
+                "kind": "box",
+                "x": 66.10000000000001,
+                "y": 43,
+                "w": 27.400000000000002,
+                "h": 14.000000000000002
+              },
+              {
+                "id": "performance",
+                "label": "出纸与盖章",
+                "kind": "box",
+                "x": 0.9374999999999967,
+                "y": 14.444444444444448,
+                "w": 61.875,
+                "h": 66.66666666666666
+              }
+            ],
+            "arrows": [],
+            "basis": "a57504f"
+          },
+          "plan": {
+            "duration": 6.5,
+            "rendererSource": "pixel-game-video Canvas · 编译白模视图",
+            "layout": "修订样张回到开场的印前台。",
+            "action": "滚轮转动，通过复试的同一张样稿从出纸口送出；印章落在右下角，抬起时留下通过标记。",
+            "stateIn": "修订样张回到开场的印前台。",
+            "stateOut": "事情仍可改动时，一句具体的批评最有用。",
+            "continuity": "保持通过状态，音乐收尾。",
+            "audio": "仓库配乐《暖光》；落点详见 production-plan.json 的本镜事件。",
+            "artifacts": {
+              "video": "exports/segments/s12.mp4",
+              "preview": "video/build/whitebox.html",
+              "design": "storyboard.json"
+            },
+            "basis": "a57504f"
+          }
+        }
+      ],
+      "production": {
+        "summary": "当前版本是无口播动态白模，可按段复看。",
+        "artifacts": {
+          "preview": "video/build/whitebox.html",
+          "video": "exports/paid-critique-r3.mp4",
+          "project": "storyboard.json"
+        },
+        "reviewTake": {
+          "revision": 3,
+          "fps": 60,
+          "frames": 5700,
+          "sha256": "730def5870fbb70bd8cb4165d6f0116dd210127b1f40323017e884d66d9738a4",
+          "shots": [
+            {
+              "id": "s1",
+              "start": 0,
+              "frames": 450
+            },
+            {
+              "id": "s2",
+              "start": 450,
+              "frames": 480
+            },
+            {
+              "id": "s3",
+              "start": 930,
+              "frames": 540
+            },
+            {
+              "id": "s4",
+              "start": 1470,
+              "frames": 450
+            },
+            {
+              "id": "s5",
+              "start": 1920,
+              "frames": 450
+            },
+            {
+              "id": "s6",
+              "start": 2370,
+              "frames": 510
+            },
+            {
+              "id": "s7",
+              "start": 2880,
+              "frames": 510
+            },
+            {
+              "id": "s8",
+              "start": 3390,
+              "frames": 420
+            },
+            {
+              "id": "s9",
+              "start": 3810,
+              "frames": 450
+            },
+            {
+              "id": "s10",
+              "start": 4260,
+              "frames": 450
+            },
+            {
+              "id": "s11",
+              "start": 4710,
+              "frames": 600
+            },
+            {
+              "id": "s12",
+              "start": 5310,
+              "frames": 390
+            }
+          ]
+        }
+      }
+    }
+  }
+}

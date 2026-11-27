@@ -1,0 +1,17 @@
+# Published cuts, review segments and their companion files.
+!/exports/
+!/exports/*.mp4
+!/whitebox-r[23]/exports/
+!/whitebox-r[23]/exports/*.mp4
+!/whitebox-r[23]/exports/segments/*.mp4
+!/text-whitebox-v1/text-whitebox.mp4
+!/visual-whitebox-v1/visual-whitebox.mp4
+!/review/shot-02-hesitation/*.mp4
+
+# The archived director workspaces link to these standalone players and mixes.
+!/whitebox-r[23]/video/build/
+/whitebox-r[23]/video/build/*
+!/whitebox-r[23]/video/build/whitebox.html
+!/whitebox-r[23]/video/build/film.html
+!/whitebox-r[23]/video/build/animation-sfx.wav
+!/whitebox-r[23]/video/build/resolved-timeline.json

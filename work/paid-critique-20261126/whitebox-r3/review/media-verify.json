@@ -1,0 +1,87 @@
+{
+  "source": "cf90e20d2966364bc7dc603528d563c72686a8471da4f2ac63f199ce66847e06",
+  "main": [
+    {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "95.000000",
+      "nb_frames": "5700"
+    },
+    {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "duration": "95.000000",
+      "nb_frames": "4455"
+    }
+  ],
+  "comparison": [
+    {
+      "codec_name": "h264",
+      "width": 1536,
+      "height": 498,
+      "r_frame_rate": "60/1",
+      "duration": "10.000000",
+      "nb_frames": "600"
+    },
+    {
+      "codec_name": "aac",
+      "r_frame_rate": "0/0",
+      "duration": "10.000000",
+      "nb_frames": "470"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1",
+      "frames": 450
+    },
+    {
+      "id": "s2",
+      "frames": 480
+    },
+    {
+      "id": "s3",
+      "frames": 540
+    },
+    {
+      "id": "s4",
+      "frames": 450
+    },
+    {
+      "id": "s5",
+      "frames": 450
+    },
+    {
+      "id": "s6",
+      "frames": 510
+    },
+    {
+      "id": "s7",
+      "frames": 510
+    },
+    {
+      "id": "s8",
+      "frames": 420
+    },
+    {
+      "id": "s9",
+      "frames": 450
+    },
+    {
+      "id": "s10",
+      "frames": 450
+    },
+    {
+      "id": "s11",
+      "frames": 600
+    },
+    {
+      "id": "s12",
+      "frames": 390
+    }
+  ],
+  "unchangedScreenCues": 38,
+  "mixPeakDbfs": -4.483
+}

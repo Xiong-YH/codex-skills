@@ -112,5 +112,161 @@
         "date": "2026-11-23"
       }
     ]
+  },
+  {
+    "id": "paid-critique",
+    "title": "有些批评，值得专门花钱买",
+    "topic": "什么时候值得花钱请人提意见，以及怎样判断一条批评能否省下试错时间。",
+    "kind": "film",
+    "project": "paid-critique-20261126",
+    "updatedOn": "2026-11-27",
+    "featuredTarget": "paid-critique-20261126/exports/有些批评，值得专门花钱买-动作与字幕版.mp4",
+    "links": [
+      {
+        "kind": "video",
+        "label": "实时预览导出版 · 动作与字幕",
+        "target": "paid-critique-20261126/exports/有些批评，值得专门花钱买-动作与字幕版.mp4",
+        "date": "2026-11-27",
+        "durationSeconds": 212
+      },
+      {
+        "kind": "video",
+        "label": "第 2 镜试片 · 迷你人物版",
+        "target": "paid-critique-20261126/review/shot-02-hesitation/第2镜-迷你人物版.mp4",
+        "durationSeconds": 18
+      },
+      {
+        "kind": "video",
+        "label": "第 2 镜试片 · 推到一半的纸",
+        "target": "paid-critique-20261126/review/shot-02-hesitation/第2镜-推到一半的纸.mp4",
+        "durationSeconds": 18
+      },
+      {
+        "kind": "video",
+        "label": "此前导出的原稿白模 · 13 镜",
+        "target": "paid-critique-20261126/visual-whitebox-v1/visual-whitebox.mp4",
+        "poster": "paid-critique-20261126/visual-whitebox-v1/poster.jpg",
+        "date": "2026-11-27",
+        "durationSeconds": 212
+      },
+      {
+        "kind": "preview",
+        "label": "当前实时预览 · 动作与字幕",
+        "target": "paid-critique-20261126/visual-whitebox-v1/逐镜试看.html"
+      },
+      {
+        "kind": "video",
+        "label": "纯文字动态白模 · 13 镜",
+        "target": "paid-critique-20261126/text-whitebox-v1/text-whitebox.mp4",
+        "poster": "paid-critique-20261126/text-whitebox-v1/poster.jpg",
+        "date": "2026-11-27",
+        "durationSeconds": 212
+      },
+      {
+        "kind": "review",
+        "label": "逐句停留时间",
+        "target": "paid-critique-20261126/text-whitebox-v1/逐句停留时间.md"
+      },
+      {
+        "kind": "preview",
+        "label": "纯文字分镜工作台",
+        "target": "paid-critique-20261126/text-whitebox-v1/script-creator.html"
+      },
+      {
+        "kind": "source",
+        "label": "当前分镜脚本 · 原稿与逐镜画面",
+        "target": "paid-critique-20261126/分镜脚本.md"
+      },
+      {
+        "kind": "video",
+        "label": "动态白模 R3 · 位置、换码与复扫",
+        "target": "paid-critique-20261126/whitebox-r3/exports/paid-critique-r3.mp4",
+        "poster": "paid-critique-20261126/whitebox-r3/exports/poster-r3.jpg",
+        "durationSeconds": 95,
+        "date": "2026-11-26"
+      },
+      {
+        "kind": "video",
+        "label": "第十一镜新旧同屏 · 10 秒",
+        "target": "paid-critique-20261126/whitebox-r3/exports/换码复试-新旧同屏.mp4",
+        "durationSeconds": 10
+      },
+      {
+        "kind": "preview",
+        "label": "R3 导演工作台 · 12 镜",
+        "target": "paid-critique-20261126/whitebox-r3/script-creator.html"
+      },
+      {
+        "kind": "source",
+        "label": "R3 分镜与动作事件",
+        "target": "paid-critique-20261126/whitebox-r3/storyboard.json"
+      },
+      {
+        "kind": "video",
+        "label": "无口播像素动态白模 · R2",
+        "target": "paid-critique-20261126/whitebox-r2/exports/paid-critique-r2.mp4",
+        "poster": "paid-critique-20261126/whitebox-r2/exports/poster-r2.jpg",
+        "durationSeconds": 104,
+        "date": "2026-11-26"
+      },
+      {
+        "kind": "preview",
+        "label": "导演工作台 · 12 镜",
+        "target": "paid-critique-20261126/whitebox-r2/script-creator.html"
+      },
+      {
+        "kind": "preview",
+        "label": "同源实时白模",
+        "target": "paid-critique-20261126/whitebox-r2/video/build/whitebox.html"
+      },
+      {
+        "kind": "source",
+        "label": "导演分镜与事件",
+        "target": "paid-critique-20261126/whitebox-r2/storyboard.json"
+      },
+      {
+        "kind": "source",
+        "label": "导演工作台工程",
+        "target": "paid-critique-20261126/whitebox-r2/script-creator.json"
+      },
+      {
+        "kind": "file",
+        "label": "完整原稿",
+        "target": "paid-critique-20261126/whitebox-r2/原稿.md"
+      },
+      {
+        "kind": "video",
+        "label": "首版 · 有声动态白模 · 14 镜",
+        "target": "paid-critique-20261126/exports/paid-critique-whitebox.mp4",
+        "poster": "paid-critique-20261126/exports/poster.jpg",
+        "durationSeconds": 181.917,
+        "date": "2026-11-26"
+      },
+      {
+        "kind": "preview",
+        "label": "首版 · 逐镜审看",
+        "target": "paid-critique-20261126/逐镜审看.html"
+      },
+      {
+        "kind": "source",
+        "label": "首版 · 白模工程与原稿时间线",
+        "target": "paid-critique-20261126/白模工程.json"
+      },
+      {
+        "kind": "file",
+        "label": "首版 · 原稿字幕",
+        "target": "paid-critique-20261126/exports/原稿字幕.srt"
+      },
+      {
+        "kind": "source",
+        "label": "当前 13 镜时间线与字幕",
+        "target": "paid-critique-20261126/visual-whitebox-v1/storyboard.json"
+      },
+      {
+        "kind": "file",
+        "label": "项目说明和制作入口",
+        "target": "paid-critique-20261126/README.md"
+      }
+    ]
   }
 ]

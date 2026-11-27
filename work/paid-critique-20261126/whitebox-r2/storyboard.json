@@ -1,0 +1,1890 @@
+{
+  "schemaVersion": 1,
+  "shots": [
+    {
+      "id": "s1",
+      "beatId": "b1",
+      "durationFrames": 480,
+      "intent": "制作者举起手机试扫样张；手机端亮出失效结果。等到开印的纸堆出现，再读出延迟发现的代价。 同一张画展样张移到审阅者手边。",
+      "visual": {
+        "question": "有些批评，值得专门花钱买。",
+        "form": "scene",
+        "subject": "印前工作台上只有一张待印的画展海报。",
+        "action": "制作者举起手机试扫样张；手机端亮出失效结果。等到开印的纸堆出现，再读出延迟发现的代价。",
+        "result": "提前试出一个错，能省下后面的返工。",
+        "continuity": "同一张画展样张移到审阅者手边。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "scan",
+          "frame": 45
+        },
+        {
+          "id": "bad",
+          "frame": 90
+        },
+        {
+          "id": "today",
+          "frame": 210
+        },
+        {
+          "id": "later",
+          "frame": 330
+        }
+      ],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-0.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "phone",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.26,
+          "width": 0.3,
+          "height": 0.29,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l2"
+            },
+            "label": {
+              "labelId": "l3"
+            },
+            "button": {
+              "labelId": "l4"
+            },
+            "detail": {
+              "labelId": "l5"
+            },
+            "startEvent": "bad"
+          },
+          "showEvent": "scan"
+        },
+        {
+          "id": "run",
+          "kind": "tray",
+          "x": 0.66,
+          "y": 0.58,
+          "width": 0.27,
+          "height": 0.165,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l6"
+            },
+            "items": [
+              {
+                "event": "today"
+              },
+              {
+                "event": "later"
+              }
+            ]
+          },
+          "showEvent": "today"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s1c0",
+          "start": {
+            "event": "s1.enter"
+          },
+          "end": {
+            "event": "s1.exit"
+          }
+        },
+        {
+          "cueId": "s1c1",
+          "start": {
+            "event": "s1.enter"
+          },
+          "end": {
+            "event": "s1.today"
+          }
+        },
+        {
+          "cueId": "s1c2",
+          "start": {
+            "event": "s1.today"
+          },
+          "end": {
+            "event": "s1.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.5,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s1.enter"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s1.scan"
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s1.bad"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "watch3",
+            "at": {
+              "event": "s1.later"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beatId": "b2",
+      "durationFrames": 540,
+      "intent": "试扫后，他指向失效的报名入口；准备把意见说出来时，手收到下巴，草稿停在待发送。 保留对方是否想听这个疑问，切到两组人的评分。",
+      "visual": {
+        "question": "看出了错，为什么没开口？",
+        "form": "scene",
+        "subject": "审阅者接过同一份纸样。",
+        "action": "试扫后，他指向失效的报名入口；准备把意见说出来时，手收到下巴，草稿停在待发送。",
+        "result": "看出问题和愿意开口，各有成本。",
+        "continuity": "保留对方是否想听这个疑问，切到两组人的评分。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "look",
+          "frame": 60
+        },
+        {
+          "id": "spot",
+          "frame": 150
+        },
+        {
+          "id": "hold",
+          "frame": 270
+        },
+        {
+          "id": "silent",
+          "frame": 390
+        }
+      ],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.32,
+          "y": 0.27,
+          "width": 0.32,
+          "height": 0.415,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-0.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "draft",
+          "kind": "identity",
+          "x": 0.655,
+          "y": 0.265,
+          "width": 0.29,
+          "height": 0.275,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l7"
+            },
+            "detail": {
+              "labelId": "l8"
+            },
+            "eyebrow": {
+              "labelId": "l9"
+            }
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "spot"
+        },
+        {
+          "id": "unsent",
+          "kind": "tag",
+          "x": 0.68,
+          "y": 0.58,
+          "width": 0.23,
+          "height": 0.095,
+          "tone": "secondary",
+          "data": {
+            "title": {
+              "labelId": "l10"
+            },
+            "icon": "chat"
+          },
+          "showEvent": "hold"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s2c0",
+          "start": {
+            "event": "s2.enter"
+          },
+          "end": {
+            "event": "s2.exit"
+          }
+        },
+        {
+          "cueId": "s2c1",
+          "start": {
+            "event": "s2.enter"
+          },
+          "end": {
+            "event": "s2.hold"
+          }
+        },
+        {
+          "cueId": "s2c2",
+          "start": {
+            "event": "s2.hold"
+          },
+          "end": {
+            "event": "s2.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.217,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s2.enter"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s2.look"
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "point2",
+            "at": {
+              "event": "s2.spot"
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause3",
+            "at": {
+              "event": "s2.hold"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beatId": "b3",
+      "durationFrames": 660,
+      "intent": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。 带着这份落差，回到能明说来意的委托。",
+      "visual": {
+        "question": "有多想听到提醒？",
+        "form": "bars",
+        "subject": "先看同一把十分尺。",
+        "action": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。",
+        "result": "自己想听的程度高于对方的估计。",
+        "continuity": "带着这份落差，回到能明说来意的委托。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "giver",
+          "frame": 60
+        },
+        {
+          "id": "gEnd",
+          "frame": 90
+        },
+        {
+          "id": "swap",
+          "frame": 270
+        },
+        {
+          "id": "recv",
+          "frame": 300
+        },
+        {
+          "id": "rEnd",
+          "frame": 330
+        },
+        {
+          "id": "gap",
+          "frame": 480
+        }
+      ],
+      "components": [
+        {
+          "id": "scale",
+          "kind": "bars",
+          "x": 0.16,
+          "y": 0.23,
+          "width": 0.68,
+          "height": 0.48,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l11"
+            },
+            "max": 10,
+            "unit": {
+              "labelId": "l12"
+            },
+            "items": [
+              {
+                "label": {
+                  "labelId": "l13"
+                },
+                "value": 6.2,
+                "event": "giver",
+                "endEvent": "gEnd"
+              },
+              {
+                "label": {
+                  "labelId": "l14"
+                },
+                "value": 7.7,
+                "event": "recv",
+                "endEvent": "rEnd"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s3c0",
+          "start": {
+            "event": "s3.enter"
+          },
+          "end": {
+            "event": "s3.exit"
+          }
+        },
+        {
+          "cueId": "s3c1",
+          "start": {
+            "event": "s3.enter"
+          },
+          "end": {
+            "event": "s3.swap"
+          }
+        },
+        {
+          "cueId": "s3c2",
+          "start": {
+            "event": "s3.swap"
+          },
+          "end": {
+            "event": "s3.gap"
+          }
+        },
+        {
+          "cueId": "s3c3",
+          "start": {
+            "event": "s3.gap"
+          },
+          "end": {
+            "event": "s3.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "beatId": "b4",
+      "durationFrames": 480,
+      "intent": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。 把回复里的报名入口带进实际试错。",
+      "visual": {
+        "question": "把来意写在委托单上",
+        "form": "chat",
+        "subject": "审阅者面对一张已约工时的委托单。",
+        "action": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。",
+        "result": "费用支付了时间，委托消除了开口时的一层猜测。",
+        "continuity": "把回复里的报名入口带进实际试错。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "paid",
+          "frame": 60
+        },
+        {
+          "id": "ask",
+          "frame": 210
+        },
+        {
+          "id": "sent",
+          "frame": 270
+        },
+        {
+          "id": "reply",
+          "frame": 360
+        }
+      ],
+      "components": [
+        {
+          "id": "talk",
+          "kind": "chat",
+          "x": 0.31,
+          "y": 0.22,
+          "width": 0.62,
+          "height": 0.46,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l15"
+            },
+            "visibleRows": 3,
+            "items": [
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l16"
+                },
+                "event": "paid"
+              },
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l17"
+                },
+                "event": "ask"
+              },
+              {
+                "side": "outgoing",
+                "text": {
+                  "labelId": "l18"
+                },
+                "event": "reply"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s4c0",
+          "start": {
+            "event": "s4.enter"
+          },
+          "end": {
+            "event": "s4.exit"
+          }
+        },
+        {
+          "cueId": "s4c1",
+          "start": {
+            "event": "s4.enter"
+          },
+          "end": {
+            "event": "s4.ask"
+          }
+        },
+        {
+          "cueId": "s4c2",
+          "start": {
+            "event": "s4.ask"
+          },
+          "end": {
+            "event": "s4.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.18,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s4.enter"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "watch1",
+            "at": {
+              "event": "s4.paid"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s4.ask"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "point3",
+            "at": {
+              "event": "s4.sent"
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "ok4",
+            "at": {
+              "event": "s4.reply"
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beatId": "b5",
+      "durationFrames": 480,
+      "intent": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。 接住选中的配色，展示改过的海报。",
+      "visual": {
+        "question": "零报名，错在哪一步？",
+        "form": "choice",
+        "subject": "工作台上看见的是零份报名，旁边放着两个待查项。",
+        "action": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。",
+        "result": "从零报名本身看不出原因。",
+        "continuity": "接住选中的配色，展示改过的海报。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "zero",
+          "frame": 30
+        },
+        {
+          "id": "choice",
+          "frame": 180
+        },
+        {
+          "id": "v1",
+          "frame": 210
+        },
+        {
+          "id": "v2",
+          "frame": 240
+        },
+        {
+          "id": "pick",
+          "frame": 330
+        }
+      ],
+      "components": [
+        {
+          "id": "zero",
+          "kind": "metric",
+          "x": 0.065,
+          "y": 0.265,
+          "width": 0.3,
+          "height": 0.35,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l19"
+            },
+            "to": 0,
+            "startEvent": "zero",
+            "endEvent": "choice",
+            "unit": {
+              "labelId": "l20"
+            },
+            "from": 0
+          },
+          "showEvent": "enter"
+        },
+        {
+          "id": "guesses",
+          "kind": "choice",
+          "x": 0.405,
+          "y": 0.235,
+          "width": 0.53,
+          "height": 0.46,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l21"
+            },
+            "items": [
+              {
+                "title": {
+                  "labelId": "l22"
+                },
+                "icon": "grid",
+                "event": "v1"
+              },
+              {
+                "title": {
+                  "labelId": "l2"
+                },
+                "icon": "search",
+                "event": "v2"
+              }
+            ],
+            "selectedIndex": 0,
+            "selectionEvent": "pick"
+          },
+          "showEvent": "choice"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s5c0",
+          "start": {
+            "event": "s5.enter"
+          },
+          "end": {
+            "event": "s5.exit"
+          }
+        },
+        {
+          "cueId": "s5c1",
+          "start": {
+            "event": "s5.enter"
+          },
+          "end": {
+            "event": "s5.choice"
+          }
+        },
+        {
+          "cueId": "s5c2",
+          "start": {
+            "event": "s5.choice"
+          },
+          "end": {
+            "event": "s5.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "beatId": "b6",
+      "durationFrames": 540,
+      "intent": "手机试扫再次失败。审阅者指向样张，排查便签写明先改入口以及原因；配色排到后面。 排查顺序留住，转到专家和新手的估算实验。",
+      "visual": {
+        "question": "懂行的人，能讲清这个“先”",
+        "form": "process",
+        "subject": "新配色的画展样张到了审阅者手边。",
+        "action": "手机试扫再次失败。审阅者指向样张，排查便签写明先改入口以及原因；配色排到后面。",
+        "result": "知道哪一步阻断结果，才排得出先后。",
+        "continuity": "排查顺序留住，转到专家和新手的估算实验。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "scan",
+          "frame": 60
+        },
+        {
+          "id": "fail",
+          "frame": 120
+        },
+        {
+          "id": "why",
+          "frame": 210
+        },
+        {
+          "id": "first",
+          "frame": 330
+        },
+        {
+          "id": "late",
+          "frame": 420
+        }
+      ],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-1.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "dead",
+          "kind": "tag",
+          "x": 0.65,
+          "y": 0.225,
+          "width": 0.29,
+          "height": 0.11,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l23"
+            },
+            "icon": "search"
+          },
+          "showEvent": "fail"
+        },
+        {
+          "id": "order",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.395,
+          "width": 0.3,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l24"
+            },
+            "items": [
+              {
+                "label": {
+                  "labelId": "l25"
+                },
+                "detail": {
+                  "labelId": "l26"
+                },
+                "event": "first"
+              },
+              {
+                "label": {
+                  "labelId": "l27"
+                },
+                "detail": {
+                  "labelId": "l28"
+                },
+                "event": "late"
+              }
+            ]
+          },
+          "showEvent": "why"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s6c0",
+          "start": {
+            "event": "s6.enter"
+          },
+          "end": {
+            "event": "s6.exit"
+          }
+        },
+        {
+          "cueId": "s6c1",
+          "start": {
+            "event": "s6.enter"
+          },
+          "end": {
+            "event": "s6.why"
+          }
+        },
+        {
+          "cueId": "s6c2",
+          "start": {
+            "event": "s6.why"
+          },
+          "end": {
+            "event": "s6.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s6.enter"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s6.scan"
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s6.fail"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "point3",
+            "at": {
+              "event": "s6.why"
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "idle4",
+            "at": {
+              "event": "s6.late"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "beatId": "b7",
+      "durationFrames": 540,
+      "intent": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。 回到花钱的人，决定下一轮时间是否值得投入。",
+      "visual": {
+        "question": "同样答应付费，请的是谁？",
+        "form": "comparison",
+        "subject": "同一页上并排留出两个估算结果的位置。",
+        "action": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。",
+        "result": "付费的效果取决于建议来自谁。",
+        "continuity": "回到花钱的人，决定下一轮时间是否值得投入。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "expert",
+          "frame": 60
+        },
+        {
+          "id": "accurate",
+          "frame": 210
+        },
+        {
+          "id": "new",
+          "frame": 300
+        },
+        {
+          "id": "hold",
+          "frame": 420
+        }
+      ],
+      "components": [
+        {
+          "id": "expertise",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l29"
+            },
+            "items": [
+              {
+                "title": {
+                  "labelId": "l30"
+                },
+                "value": {
+                  "labelId": "l31"
+                },
+                "detail": {
+                  "labelId": "l32"
+                },
+                "event": "expert",
+                "icon": "search"
+              },
+              {
+                "title": {
+                  "labelId": "l33"
+                },
+                "value": {
+                  "labelId": "l34"
+                },
+                "detail": {
+                  "labelId": "l35"
+                },
+                "event": "new",
+                "icon": "person"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s7c0",
+          "start": {
+            "event": "s7.enter"
+          },
+          "end": {
+            "event": "s7.exit"
+          }
+        },
+        {
+          "cueId": "s7c1",
+          "start": {
+            "event": "s7.enter"
+          },
+          "end": {
+            "event": "s7.accurate"
+          }
+        },
+        {
+          "cueId": "s7c2",
+          "start": {
+            "event": "s7.accurate"
+          },
+          "end": {
+            "event": "s7.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "beatId": "b8",
+      "durationFrames": 480,
+      "intent": "很快能验证的签先翻开。另一张签要占去一整轮；当先请人看的选项出现，工作时间也进了判断。 从一轮时间，转到哪些反馈反而让人多走弯路。",
+      "visual": {
+        "question": "我会把自己的时间也算进去",
+        "form": "comparison",
+        "subject": "两张工时签共用一张台面。",
+        "action": "很快能验证的签先翻开。另一张签要占去一整轮；当先请人看的选项出现，工作时间也进了判断。",
+        "result": "省下的试错时间是批评价值的一部分。",
+        "continuity": "从一轮时间，转到哪些反馈反而让人多走弯路。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "quick",
+          "frame": 30
+        },
+        {
+          "id": "long",
+          "frame": 210
+        },
+        {
+          "id": "now",
+          "frame": 330
+        }
+      ],
+      "components": [
+        {
+          "id": "quick",
+          "kind": "identity",
+          "x": 0.09,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l36"
+            },
+            "detail": {
+              "labelId": "l37"
+            },
+            "eyebrow": {
+              "labelId": "l38"
+            }
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "quick"
+        },
+        {
+          "id": "long",
+          "kind": "identity",
+          "x": 0.53,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l39"
+            },
+            "detail": {
+              "labelId": "l40"
+            },
+            "eyebrow": {
+              "labelId": "l41"
+            }
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "long"
+        },
+        {
+          "id": "now",
+          "kind": "tag",
+          "x": 0.585,
+          "y": 0.63,
+          "width": 0.255,
+          "height": 0.095,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l42"
+            },
+            "icon": "clock"
+          },
+          "showEvent": "now"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s8c0",
+          "start": {
+            "event": "s8.enter"
+          },
+          "end": {
+            "event": "s8.exit"
+          }
+        },
+        {
+          "cueId": "s8c1",
+          "start": {
+            "event": "s8.enter"
+          },
+          "end": {
+            "event": "s8.long"
+          }
+        },
+        {
+          "cueId": "s8c2",
+          "start": {
+            "event": "s8.long"
+          },
+          "end": {
+            "event": "s8.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "beatId": "b9",
+      "durationFrames": 480,
+      "intent": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。 把注意力落到一条会把人带偏的具体批评上。",
+      "visual": {
+        "question": "批评也可能让人多走弯路",
+        "form": "comparison",
+        "subject": "研究汇总页先读所有比较的平均方向。",
+        "action": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。",
+        "result": "平均改善能与相当多的负向比较同时存在。",
+        "continuity": "把注意力落到一条会把人带偏的具体批评上。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "average",
+          "frame": 30
+        },
+        {
+          "id": "negative",
+          "frame": 210
+        },
+        {
+          "id": "remain",
+          "frame": 360
+        }
+      ],
+      "components": [
+        {
+          "id": "outcomes",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l43"
+            },
+            "items": [
+              {
+                "title": {
+                  "labelId": "l44"
+                },
+                "value": {
+                  "labelId": "l45"
+                },
+                "icon": "grid",
+                "event": "average"
+              },
+              {
+                "title": {
+                  "labelId": "l46"
+                },
+                "value": {
+                  "labelId": "l47"
+                },
+                "icon": "search",
+                "event": "negative"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s9c0",
+          "start": {
+            "event": "s9.enter"
+          },
+          "end": {
+            "event": "s9.exit"
+          }
+        },
+        {
+          "cueId": "s9c1",
+          "start": {
+            "event": "s9.enter"
+          },
+          "end": {
+            "event": "s9.negative"
+          }
+        },
+        {
+          "cueId": "s9c2",
+          "start": {
+            "event": "s9.negative"
+          },
+          "end": {
+            "event": "s9.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "beatId": "b10",
+      "durationFrames": 480,
+      "intent": "聊天框先来一句好话，入口仍待修。数落人的第二句出来后，作者从看纸变成收手低头。 回到桌上的纸样，把评价重新指向一处可改的位置。",
+      "visual": {
+        "question": "一句话，把注意力带到哪儿？",
+        "form": "chat",
+        "subject": "作者还拿着一份报名没走通的样张。",
+        "action": "聊天框先来一句好话，入口仍待修。数落人的第二句出来后，作者从看纸变成收手低头。",
+        "result": "注意力离开手头的事，具体问题被搁置。",
+        "continuity": "回到桌上的纸样，把评价重新指向一处可改的位置。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "praise",
+          "frame": 30
+        },
+        {
+          "id": "personal",
+          "frame": 180
+        },
+        {
+          "id": "withdraw",
+          "frame": 270
+        },
+        {
+          "id": "return",
+          "frame": 390
+        }
+      ],
+      "components": [
+        {
+          "id": "words",
+          "kind": "chat",
+          "x": 0.32,
+          "y": 0.23,
+          "width": 0.57,
+          "height": 0.43,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l48"
+            },
+            "visibleRows": 2,
+            "items": [
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l49"
+                },
+                "event": "praise"
+              },
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l50"
+                },
+                "event": "personal"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pending",
+          "kind": "tag",
+          "x": 0.4,
+          "y": 0.69,
+          "width": 0.3,
+          "height": 0.092,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l51"
+            },
+            "icon": "paper"
+          },
+          "showEvent": "praise"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s10c0",
+          "start": {
+            "event": "s10.enter"
+          },
+          "end": {
+            "event": "s10.exit"
+          }
+        },
+        {
+          "cueId": "s10c1",
+          "start": {
+            "event": "s10.enter"
+          },
+          "end": {
+            "event": "s10.personal"
+          }
+        },
+        {
+          "cueId": "s10c2",
+          "start": {
+            "event": "s10.personal"
+          },
+          "end": {
+            "event": "s10.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s10.enter"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "idle1",
+            "at": {
+              "event": "s10.praise"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s10.personal"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "watch3",
+            "at": {
+              "event": "s10.return"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "beatId": "b11",
+      "durationFrames": 600,
+      "intent": "反馈写出位置和依据，制作者拿起手机测试换了新码的样张。成功状态在扫码后出现，末态留给阅读。 同一份修订样张交给印前台，延续成功状态。",
+      "visual": {
+        "question": "一句批评，可以这样验",
+        "form": "process",
+        "subject": "作者带着有依据的批注回到样张。",
+        "action": "反馈写出位置和依据，制作者拿起手机测试换了新码的样张。成功状态在扫码后出现，末态留给阅读。",
+        "result": "批评给了一项能复试的修改。",
+        "continuity": "同一份修订样张交给印前台，延续成功状态。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "where",
+          "frame": 30
+        },
+        {
+          "id": "why",
+          "frame": 150
+        },
+        {
+          "id": "change",
+          "frame": 300
+        },
+        {
+          "id": "scan",
+          "frame": 390
+        },
+        {
+          "id": "open",
+          "frame": 450
+        }
+      ],
+      "components": [
+        {
+          "id": "previous",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-1.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "fixed",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-2.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "change"
+        },
+        {
+          "id": "new-code",
+          "kind": "tag",
+          "x": 0.35,
+          "y": 0.695,
+          "width": 0.205,
+          "height": 0.075,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l52"
+            },
+            "icon": "check"
+          },
+          "showEvent": "change"
+        },
+        {
+          "id": "fix",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.21,
+          "width": 0.31,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l53"
+            },
+            "items": [
+              {
+                "label": {
+                  "labelId": "l54"
+                },
+                "detail": {
+                  "labelId": "l55"
+                },
+                "event": "where"
+              },
+              {
+                "label": {
+                  "labelId": "l56"
+                },
+                "detail": {
+                  "labelId": "l57"
+                },
+                "event": "why"
+              }
+            ]
+          }
+        },
+        {
+          "id": "open",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.55,
+          "width": 0.295,
+          "height": 0.2,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l58"
+            },
+            "label": {
+              "labelId": "l59"
+            },
+            "button": {
+              "labelId": "l60"
+            },
+            "detail": {
+              "labelId": "l61"
+            },
+            "startEvent": "open"
+          },
+          "showEvent": "change"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s11c0",
+          "start": {
+            "event": "s11.enter"
+          },
+          "end": {
+            "event": "s11.exit"
+          }
+        },
+        {
+          "cueId": "s11c1",
+          "start": {
+            "event": "s11.enter"
+          },
+          "end": {
+            "event": "s11.change"
+          }
+        },
+        {
+          "cueId": "s11c2",
+          "start": {
+            "event": "s11.change"
+          },
+          "end": {
+            "event": "s11.open"
+          }
+        },
+        {
+          "cueId": "s11c3",
+          "start": {
+            "event": "s11.open"
+          },
+          "end": {
+            "event": "s11.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.5,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s11.enter"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "point1",
+            "at": {
+              "event": "s11.where"
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "idle2",
+            "at": {
+              "event": "s11.change"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "scan3",
+            "at": {
+              "event": "s11.scan"
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "ok4",
+            "at": {
+              "event": "s11.open"
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "beatId": "b12",
+      "durationFrames": 480,
+      "intent": "同一份样张从作者手边移到待印位置，纸签盖上试扫通过。结尾停在能直接使用的样张上。 保持通过状态，音乐收尾。",
+      "visual": {
+        "question": "趁事情还改得动",
+        "form": "scene",
+        "subject": "修订样张回到开场的印前台。",
+        "action": "同一份样张从作者手边移到待印位置，纸签盖上试扫通过。结尾停在能直接使用的样张上。",
+        "result": "事情仍可改动时，一句具体的批评最有用。",
+        "continuity": "保持通过状态，音乐收尾。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "ready",
+          "frame": 60
+        },
+        {
+          "id": "pass",
+          "frame": 150
+        },
+        {
+          "id": "free",
+          "frame": 270
+        }
+      ],
+      "components": [
+        {
+          "id": "approved",
+          "kind": "identity",
+          "x": 0.34,
+          "y": 0.22,
+          "width": 0.38,
+          "height": 0.48,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-2.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ]
+        },
+        {
+          "id": "ok",
+          "kind": "tag",
+          "x": 0.69,
+          "y": 0.46,
+          "width": 0.245,
+          "height": 0.11,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l62"
+            },
+            "icon": "check"
+          },
+          "showEvent": "pass"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s12c0",
+          "start": {
+            "event": "s12.enter"
+          },
+          "end": {
+            "event": "s12.exit"
+          }
+        },
+        {
+          "cueId": "s12c1",
+          "start": {
+            "event": "s12.enter"
+          },
+          "end": {
+            "event": "s12.free"
+          }
+        },
+        {
+          "cueId": "s12c2",
+          "start": {
+            "event": "s12.free"
+          },
+          "end": {
+            "event": "s12.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.17,
+        "y": 0.78,
+        "height": 0.47,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s12.enter"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "watch1",
+            "at": {
+              "event": "s12.ready"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "ok2",
+            "at": {
+              "event": "s12.pass"
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

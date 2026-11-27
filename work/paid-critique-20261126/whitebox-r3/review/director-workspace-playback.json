@@ -1,0 +1,24 @@
+{
+  "revision": 3,
+  "samples": [
+    {
+      "title": "有些批评，值得专门花钱买",
+      "duration": 7.509333,
+      "current": 0.188408,
+      "width": 1920
+    },
+    {
+      "title": "一句批评，可以这样验",
+      "duration": 10,
+      "current": 0.351162,
+      "width": 1920
+    },
+    {
+      "title": "趁事情还改得动",
+      "duration": 6.5,
+      "current": 0.359654,
+      "width": 1920
+    }
+  ],
+  "pageErrors": []
+}

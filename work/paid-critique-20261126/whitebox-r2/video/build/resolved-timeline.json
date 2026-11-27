@@ -1,0 +1,3012 @@
+{
+  "contractVersion": 1,
+  "inputHash": "dabfbd055f9a6d3929532ff385999c7c6c2e8ea9b954f23046b94a2b00822d9c",
+  "project": {
+    "schemaVersion": 1,
+    "authoringMode": "director",
+    "renderBackend": "canvas",
+    "title": "有些批评，值得专门花钱买",
+    "fps": 60,
+    "width": 1920,
+    "height": 1080,
+    "nativeWidth": 320,
+    "nativeHeight": 180,
+    "style": "style.pixel-editorial.v1",
+    "seed": 134,
+    "audioMode": "sfx-only"
+  },
+  "contentStage": {
+    "x": 0.36,
+    "y": 0.18,
+    "width": 0.59,
+    "height": 0.585
+  },
+  "durationFrames": 6240,
+  "durationSeconds": 104.0,
+  "shots": [
+    {
+      "id": "s1",
+      "beatId": "b1",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 0,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 480,
+          "localFrame": 480
+        },
+        {
+          "id": "scan",
+          "frame": 45,
+          "localFrame": 45
+        },
+        {
+          "id": "bad",
+          "frame": 90,
+          "localFrame": 90
+        },
+        {
+          "id": "today",
+          "frame": 210,
+          "localFrame": 210
+        },
+        {
+          "id": "later",
+          "frame": 330,
+          "localFrame": 330
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-0.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-0.png"
+          }
+        },
+        {
+          "id": "phone",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.26,
+          "width": 0.3,
+          "height": 0.29,
+          "showEvent": "scan",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "报名入口",
+            "label": "试扫样张",
+            "button": "扫码",
+            "detail": "旧链接已失效",
+            "startEvent": "bad"
+          }
+        },
+        {
+          "id": "run",
+          "kind": "tray",
+          "x": 0.66,
+          "y": 0.58,
+          "width": 0.27,
+          "height": 0.165,
+          "showEvent": "today",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "待印的海报",
+            "items": [
+              {
+                "event": "today"
+              },
+              {
+                "event": "later"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s1.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.5,
+        "poses": [
+          {
+            "pose": "watch0",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 0
+          },
+          {
+            "pose": "scan1",
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 45
+          },
+          {
+            "pose": "pause2",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 90
+          },
+          {
+            "pose": "watch3",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 330
+          }
+        ],
+        "assetKey": "@image:media/maker.png"
+      },
+      "startFrame": 0,
+      "endFrame": 480,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s2",
+      "beatId": "b2",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 480,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 1020,
+          "localFrame": 540
+        },
+        {
+          "id": "look",
+          "frame": 540,
+          "localFrame": 60
+        },
+        {
+          "id": "spot",
+          "frame": 630,
+          "localFrame": 150
+        },
+        {
+          "id": "hold",
+          "frame": 750,
+          "localFrame": 270
+        },
+        {
+          "id": "silent",
+          "frame": 870,
+          "localFrame": 390
+        }
+      ],
+      "motions": [
+        {
+          "id": "m1",
+          "recipe": "motion.component-handoff.v1",
+          "target": "scene",
+          "params": {
+            "mode": "match",
+            "roomReveal": "left",
+            "pairs": [
+              {
+                "from": "proof",
+                "to": "proof"
+              }
+            ]
+          },
+          "startFrame": 480,
+          "endFrame": 510
+        }
+      ],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.32,
+          "y": 0.27,
+          "width": 0.32,
+          "height": 0.415,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-0.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-0.png"
+          }
+        },
+        {
+          "id": "draft",
+          "kind": "identity",
+          "x": 0.655,
+          "y": 0.265,
+          "width": 0.29,
+          "height": 0.275,
+          "showEvent": "spot",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "入口失效",
+            "detail": "这句话该说吗？",
+            "eyebrow": "反馈草稿"
+          }
+        },
+        {
+          "id": "unsent",
+          "kind": "tag",
+          "x": 0.68,
+          "y": 0.58,
+          "width": 0.23,
+          "height": 0.095,
+          "showEvent": "hold",
+          "tone": "secondary",
+          "features": [],
+          "data": {
+            "title": "还没开口",
+            "icon": "chat"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s2.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.217,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "idle0",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 480
+          },
+          {
+            "pose": "scan1",
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 540
+          },
+          {
+            "pose": "point2",
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 630
+          },
+          {
+            "pose": "pause3",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 750
+          }
+        ],
+        "assetKey": "@image:media/reader.png"
+      },
+      "startFrame": 480,
+      "endFrame": 1020,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s3",
+      "beatId": "b3",
+      "durationFrames": 660,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 1020,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 1680,
+          "localFrame": 660
+        },
+        {
+          "id": "giver",
+          "frame": 1080,
+          "localFrame": 60
+        },
+        {
+          "id": "gEnd",
+          "frame": 1110,
+          "localFrame": 90
+        },
+        {
+          "id": "swap",
+          "frame": 1290,
+          "localFrame": 270
+        },
+        {
+          "id": "recv",
+          "frame": 1320,
+          "localFrame": 300
+        },
+        {
+          "id": "rEnd",
+          "frame": 1350,
+          "localFrame": 330
+        },
+        {
+          "id": "gap",
+          "frame": 1500,
+          "localFrame": 480
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "scale",
+          "kind": "bars",
+          "x": 0.16,
+          "y": 0.23,
+          "width": 0.68,
+          "height": 0.48,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "想听到提醒的程度",
+            "max": 10,
+            "unit": "分",
+            "items": [
+              {
+                "label": "猜对方多想听",
+                "value": 6.2,
+                "event": "giver",
+                "endEvent": "gEnd"
+              },
+              {
+                "label": "自己有多想听",
+                "value": 7.7,
+                "event": "recv",
+                "endEvent": "rEnd"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s3.background"
+      },
+      "performance": [],
+      "startFrame": 1020,
+      "endFrame": 1680,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s4",
+      "beatId": "b4",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 1680,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 2160,
+          "localFrame": 480
+        },
+        {
+          "id": "paid",
+          "frame": 1740,
+          "localFrame": 60
+        },
+        {
+          "id": "ask",
+          "frame": 1890,
+          "localFrame": 210
+        },
+        {
+          "id": "sent",
+          "frame": 1950,
+          "localFrame": 270
+        },
+        {
+          "id": "reply",
+          "frame": 2040,
+          "localFrame": 360
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "talk",
+          "kind": "chat",
+          "x": 0.31,
+          "y": 0.22,
+          "width": 0.62,
+          "height": 0.46,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "印前审阅",
+            "visibleRows": 3,
+            "items": [
+              {
+                "side": "incoming",
+                "text": "审阅工时已经约好。",
+                "event": "paid"
+              },
+              {
+                "side": "incoming",
+                "text": "请直接挑出最影响报名的问题。",
+                "event": "ask"
+              },
+              {
+                "side": "outgoing",
+                "text": "我扫过了，旧链接打不开。",
+                "event": "reply"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s4.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.18,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1680
+          },
+          {
+            "pose": "watch1",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1740
+          },
+          {
+            "pose": "pause2",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1890
+          },
+          {
+            "pose": "point3",
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1950
+          },
+          {
+            "pose": "ok4",
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2040
+          }
+        ],
+        "assetKey": "@image:media/reader.png"
+      },
+      "startFrame": 1680,
+      "endFrame": 2160,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s5",
+      "beatId": "b5",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 2160,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 2640,
+          "localFrame": 480
+        },
+        {
+          "id": "zero",
+          "frame": 2190,
+          "localFrame": 30
+        },
+        {
+          "id": "choice",
+          "frame": 2340,
+          "localFrame": 180
+        },
+        {
+          "id": "v1",
+          "frame": 2370,
+          "localFrame": 210
+        },
+        {
+          "id": "v2",
+          "frame": 2400,
+          "localFrame": 240
+        },
+        {
+          "id": "pick",
+          "frame": 2490,
+          "localFrame": 330
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "zero",
+          "kind": "metric",
+          "x": 0.065,
+          "y": 0.265,
+          "width": 0.3,
+          "height": 0.35,
+          "showEvent": "enter",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "收到报名",
+            "to": 0,
+            "startEvent": "zero",
+            "endEvent": "choice",
+            "unit": "份",
+            "from": 0
+          }
+        },
+        {
+          "id": "guesses",
+          "kind": "choice",
+          "x": 0.405,
+          "y": 0.235,
+          "width": 0.53,
+          "height": 0.46,
+          "showEvent": "choice",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "先动哪一处？",
+            "items": [
+              {
+                "title": "海报配色",
+                "icon": "grid",
+                "event": "v1"
+              },
+              {
+                "title": "报名入口",
+                "icon": "search",
+                "event": "v2"
+              }
+            ],
+            "selectedIndex": 0,
+            "selectionEvent": "pick"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s5.background"
+      },
+      "performance": [],
+      "startFrame": 2160,
+      "endFrame": 2640,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s6",
+      "beatId": "b6",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 2640,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 3180,
+          "localFrame": 540
+        },
+        {
+          "id": "scan",
+          "frame": 2700,
+          "localFrame": 60
+        },
+        {
+          "id": "fail",
+          "frame": 2760,
+          "localFrame": 120
+        },
+        {
+          "id": "why",
+          "frame": 2850,
+          "localFrame": 210
+        },
+        {
+          "id": "first",
+          "frame": 2970,
+          "localFrame": 330
+        },
+        {
+          "id": "late",
+          "frame": 3060,
+          "localFrame": 420
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-1.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-1.png"
+          }
+        },
+        {
+          "id": "dead",
+          "kind": "tag",
+          "x": 0.65,
+          "y": 0.225,
+          "width": 0.29,
+          "height": 0.11,
+          "showEvent": "fail",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "仍然无法报名",
+            "icon": "search"
+          }
+        },
+        {
+          "id": "order",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.395,
+          "width": 0.3,
+          "height": 0.31,
+          "showEvent": "why",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "修改顺序",
+            "items": [
+              {
+                "label": "先改报名入口",
+                "detail": "旧链接打不开",
+                "event": "first"
+              },
+              {
+                "label": "再看配色",
+                "detail": "入口通了再试",
+                "event": "late"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s6.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2640
+          },
+          {
+            "pose": "scan1",
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2700
+          },
+          {
+            "pose": "pause2",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2760
+          },
+          {
+            "pose": "point3",
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2850
+          },
+          {
+            "pose": "idle4",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3060
+          }
+        ],
+        "assetKey": "@image:media/reader.png"
+      },
+      "startFrame": 2640,
+      "endFrame": 3180,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s7",
+      "beatId": "b7",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 3180,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 3720,
+          "localFrame": 540
+        },
+        {
+          "id": "expert",
+          "frame": 3240,
+          "localFrame": 60
+        },
+        {
+          "id": "accurate",
+          "frame": 3390,
+          "localFrame": 210
+        },
+        {
+          "id": "new",
+          "frame": 3480,
+          "localFrame": 300
+        },
+        {
+          "id": "hold",
+          "frame": 3600,
+          "localFrame": 420
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "expertise",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "同一项估算任务 · 都事先答应付费",
+            "items": [
+              {
+                "title": "请专家",
+                "value": "估得更准",
+                "detail": "更愿意采用建议",
+                "event": "expert",
+                "icon": "search"
+              },
+              {
+                "title": "请新手",
+                "value": "准确度未见提高",
+                "detail": "同样承诺付费",
+                "event": "new",
+                "icon": "person"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s7.background"
+      },
+      "performance": [],
+      "startFrame": 3180,
+      "endFrame": 3720,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s8",
+      "beatId": "b8",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 3720,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 4200,
+          "localFrame": 480
+        },
+        {
+          "id": "quick",
+          "frame": 3750,
+          "localFrame": 30
+        },
+        {
+          "id": "long",
+          "frame": 3930,
+          "localFrame": 210
+        },
+        {
+          "id": "now",
+          "frame": 4050,
+          "localFrame": 330
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "quick",
+          "kind": "identity",
+          "x": 0.09,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "showEvent": "quick",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "再试一遍",
+            "detail": "很快知道对错",
+            "eyebrow": "我自己试"
+          }
+        },
+        {
+          "id": "long",
+          "kind": "identity",
+          "x": 0.53,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "showEvent": "long",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "再做一轮",
+            "detail": "忙完才能知道改错了",
+            "eyebrow": "先请人看"
+          }
+        },
+        {
+          "id": "now",
+          "kind": "tag",
+          "x": 0.585,
+          "y": 0.63,
+          "width": 0.255,
+          "height": 0.095,
+          "showEvent": "now",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "今天就能指出来",
+            "icon": "clock"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s8.background"
+      },
+      "performance": [],
+      "startFrame": 3720,
+      "endFrame": 4200,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s9",
+      "beatId": "b9",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 4200,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 4680,
+          "localFrame": 480
+        },
+        {
+          "id": "average",
+          "frame": 4230,
+          "localFrame": 30
+        },
+        {
+          "id": "negative",
+          "frame": 4410,
+          "localFrame": 210
+        },
+        {
+          "id": "remain",
+          "frame": 4560,
+          "localFrame": 360
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "outcomes",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "把反馈实验放在一起看",
+            "items": [
+              {
+                "title": "总体平均",
+                "value": "表现更好",
+                "icon": "grid",
+                "event": "average"
+              },
+              {
+                "title": "表现更差的比较",
+                "value": "超过三分之一",
+                "icon": "search",
+                "event": "negative"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s9.background"
+      },
+      "performance": [],
+      "startFrame": 4200,
+      "endFrame": 4680,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s10",
+      "beatId": "b10",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 4680,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 5160,
+          "localFrame": 480
+        },
+        {
+          "id": "praise",
+          "frame": 4710,
+          "localFrame": 30
+        },
+        {
+          "id": "personal",
+          "frame": 4860,
+          "localFrame": 180
+        },
+        {
+          "id": "withdraw",
+          "frame": 4950,
+          "localFrame": 270
+        },
+        {
+          "id": "return",
+          "frame": 5070,
+          "localFrame": 390
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "words",
+          "kind": "chat",
+          "x": 0.32,
+          "y": 0.23,
+          "width": 0.57,
+          "height": 0.43,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "收到的两句话",
+            "visibleRows": 2,
+            "items": [
+              {
+                "side": "incoming",
+                "text": "挺好看的！",
+                "event": "praise"
+              },
+              {
+                "side": "incoming",
+                "text": "你怎么连这个也做不好？",
+                "event": "personal"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pending",
+          "kind": "tag",
+          "x": 0.4,
+          "y": 0.69,
+          "width": 0.3,
+          "height": 0.092,
+          "showEvent": "praise",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "报名入口仍待修",
+            "icon": "paper"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s10.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "watch0",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4680
+          },
+          {
+            "pose": "idle1",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4710
+          },
+          {
+            "pose": "pause2",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4860
+          },
+          {
+            "pose": "watch3",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5070
+          }
+        ],
+        "assetKey": "@image:media/maker.png"
+      },
+      "startFrame": 4680,
+      "endFrame": 5160,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s11",
+      "beatId": "b11",
+      "durationFrames": 600,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 5160,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 5760,
+          "localFrame": 600
+        },
+        {
+          "id": "where",
+          "frame": 5190,
+          "localFrame": 30
+        },
+        {
+          "id": "why",
+          "frame": 5310,
+          "localFrame": 150
+        },
+        {
+          "id": "change",
+          "frame": 5460,
+          "localFrame": 300
+        },
+        {
+          "id": "scan",
+          "frame": 5550,
+          "localFrame": 390
+        },
+        {
+          "id": "open",
+          "frame": 5610,
+          "localFrame": 450
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "previous",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-1.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-1.png"
+          }
+        },
+        {
+          "id": "fixed",
+          "kind": "identity",
+          "x": 0.29,
+          "y": 0.25,
+          "width": 0.33,
+          "height": 0.425,
+          "showEvent": "change",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-2.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-2.png"
+          }
+        },
+        {
+          "id": "new-code",
+          "kind": "tag",
+          "x": 0.35,
+          "y": 0.695,
+          "width": 0.205,
+          "height": 0.075,
+          "showEvent": "change",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "已换新码",
+            "icon": "check"
+          }
+        },
+        {
+          "id": "fix",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.21,
+          "width": 0.31,
+          "height": 0.31,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "样张批注",
+            "items": [
+              {
+                "label": "位置",
+                "detail": "海报右下角",
+                "event": "where"
+              },
+              {
+                "label": "依据",
+                "detail": "旧码指向失效页面",
+                "event": "why"
+              }
+            ]
+          }
+        },
+        {
+          "id": "open",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.55,
+          "width": 0.295,
+          "height": 0.2,
+          "showEvent": "change",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "复试新码",
+            "label": "样张二维码",
+            "button": "试扫",
+            "detail": "报名页已打开",
+            "startEvent": "open"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s11.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.5,
+        "poses": [
+          {
+            "pose": "watch0",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5160
+          },
+          {
+            "pose": "point1",
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5190
+          },
+          {
+            "pose": "idle2",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5460
+          },
+          {
+            "pose": "scan3",
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5550
+          },
+          {
+            "pose": "ok4",
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5610
+          }
+        ],
+        "assetKey": "@image:media/maker.png"
+      },
+      "startFrame": 5160,
+      "endFrame": 5760,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s12",
+      "beatId": "b12",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 5760,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 6240,
+          "localFrame": 480
+        },
+        {
+          "id": "ready",
+          "frame": 5820,
+          "localFrame": 60
+        },
+        {
+          "id": "pass",
+          "frame": 5910,
+          "localFrame": 150
+        },
+        {
+          "id": "free",
+          "frame": 6030,
+          "localFrame": 270
+        }
+      ],
+      "motions": [
+        {
+          "id": "m1",
+          "recipe": "motion.component-handoff.v1",
+          "target": "scene",
+          "params": {
+            "mode": "match",
+            "roomReveal": "left",
+            "pairs": [
+              {
+                "from": "fixed",
+                "to": "approved"
+              }
+            ]
+          },
+          "startFrame": 5760,
+          "endFrame": 5790
+        }
+      ],
+      "components": [
+        {
+          "id": "approved",
+          "kind": "identity",
+          "x": 0.34,
+          "y": 0.22,
+          "width": 0.38,
+          "height": 0.48,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-2.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-2.png"
+          }
+        },
+        {
+          "id": "ok",
+          "kind": "tag",
+          "x": 0.69,
+          "y": 0.46,
+          "width": 0.245,
+          "height": 0.11,
+          "showEvent": "pass",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "试扫通过",
+            "icon": "check"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s12.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.17,
+        "y": 0.78,
+        "height": 0.47,
+        "poses": [
+          {
+            "pose": "idle0",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5760
+          },
+          {
+            "pose": "watch1",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5820
+          },
+          {
+            "pose": "ok2",
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5910
+          }
+        ],
+        "assetKey": "@image:media/maker.png"
+      },
+      "startFrame": 5760,
+      "endFrame": 6240,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    }
+  ],
+  "events": {
+    "s1.enter": 0,
+    "s1.exit": 480,
+    "s1.scan": 45,
+    "s1.bad": 90,
+    "s1.today": 210,
+    "s1.later": 330,
+    "s2.enter": 480,
+    "s2.exit": 1020,
+    "s2.look": 540,
+    "s2.spot": 630,
+    "s2.hold": 750,
+    "s2.silent": 870,
+    "s3.enter": 1020,
+    "s3.exit": 1680,
+    "s3.giver": 1080,
+    "s3.gEnd": 1110,
+    "s3.swap": 1290,
+    "s3.recv": 1320,
+    "s3.rEnd": 1350,
+    "s3.gap": 1500,
+    "s4.enter": 1680,
+    "s4.exit": 2160,
+    "s4.paid": 1740,
+    "s4.ask": 1890,
+    "s4.sent": 1950,
+    "s4.reply": 2040,
+    "s5.enter": 2160,
+    "s5.exit": 2640,
+    "s5.zero": 2190,
+    "s5.choice": 2340,
+    "s5.v1": 2370,
+    "s5.v2": 2400,
+    "s5.pick": 2490,
+    "s6.enter": 2640,
+    "s6.exit": 3180,
+    "s6.scan": 2700,
+    "s6.fail": 2760,
+    "s6.why": 2850,
+    "s6.first": 2970,
+    "s6.late": 3060,
+    "s7.enter": 3180,
+    "s7.exit": 3720,
+    "s7.expert": 3240,
+    "s7.accurate": 3390,
+    "s7.new": 3480,
+    "s7.hold": 3600,
+    "s8.enter": 3720,
+    "s8.exit": 4200,
+    "s8.quick": 3750,
+    "s8.long": 3930,
+    "s8.now": 4050,
+    "s9.enter": 4200,
+    "s9.exit": 4680,
+    "s9.average": 4230,
+    "s9.negative": 4410,
+    "s9.remain": 4560,
+    "s10.enter": 4680,
+    "s10.exit": 5160,
+    "s10.praise": 4710,
+    "s10.personal": 4860,
+    "s10.withdraw": 4950,
+    "s10.return": 5070,
+    "s11.enter": 5160,
+    "s11.exit": 5760,
+    "s11.where": 5190,
+    "s11.why": 5310,
+    "s11.change": 5460,
+    "s11.scan": 5550,
+    "s11.open": 5610,
+    "s12.enter": 5760,
+    "s12.exit": 6240,
+    "s12.ready": 5820,
+    "s12.pass": 5910,
+    "s12.free": 6030
+  },
+  "cues": [
+    {
+      "id": "s1c0",
+      "role": "title",
+      "text": "有些批评，值得专门花钱买。",
+      "phrases": [],
+      "startFrame": 0,
+      "endFrame": 480
+    },
+    {
+      "id": "s1c1",
+      "role": "subtitle",
+      "text": "一个错误，今天有人指出来，你还来得及改。",
+      "phrases": [],
+      "startFrame": 0,
+      "endFrame": 210
+    },
+    {
+      "id": "s1c2",
+      "role": "subtitle",
+      "text": "等到几个月后才发现，前面的工夫可能都白花了。",
+      "phrases": [],
+      "startFrame": 210,
+      "endFrame": 480
+    },
+    {
+      "id": "s2c0",
+      "role": "title",
+      "text": "看出了错，为什么没开口？",
+      "phrases": [],
+      "startFrame": 480,
+      "endFrame": 1020
+    },
+    {
+      "id": "s2c1",
+      "role": "subtitle",
+      "text": "提意见的人，要先花时间弄懂你在做什么。",
+      "phrases": [],
+      "startFrame": 480,
+      "endFrame": 750
+    },
+    {
+      "id": "s2c2",
+      "role": "subtitle",
+      "text": "就算看准了，他也得掂量，这话会不会伤关系。",
+      "phrases": [],
+      "startFrame": 750,
+      "endFrame": 1020
+    },
+    {
+      "id": "s3c0",
+      "role": "title",
+      "text": "有多想听到提醒？",
+      "phrases": [],
+      "startFrame": 1020,
+      "endFrame": 1680
+    },
+    {
+      "id": "s3c1",
+      "role": "subtitle",
+      "text": "一组猜别人有多想听，另一组回答自己有多想听。",
+      "phrases": [],
+      "startFrame": 1020,
+      "endFrame": 1290
+    },
+    {
+      "id": "s3c2",
+      "role": "subtitle",
+      "text": "同样是十分制，换个位置，给出的平均分就变了。",
+      "phrases": [],
+      "startFrame": 1290,
+      "endFrame": 1500
+    },
+    {
+      "id": "s3c3",
+      "role": "subtitle",
+      "text": "准备开口的人，可能低估了你想听实话的程度。",
+      "phrases": [],
+      "startFrame": 1500,
+      "endFrame": 1680
+    },
+    {
+      "id": "s4c0",
+      "role": "title",
+      "text": "把来意写在委托单上",
+      "phrases": [],
+      "startFrame": 1680,
+      "endFrame": 2160
+    },
+    {
+      "id": "s4c1",
+      "role": "subtitle",
+      "text": "给审阅的工夫付报酬，也把来意说明白。",
+      "phrases": [],
+      "startFrame": 1680,
+      "endFrame": 1890
+    },
+    {
+      "id": "s4c2",
+      "role": "subtitle",
+      "text": "既然专门请他挑问题，那些碍于情面的话就好开口了。",
+      "phrases": [],
+      "startFrame": 1890,
+      "endFrame": 2160
+    },
+    {
+      "id": "s5c0",
+      "role": "title",
+      "text": "零报名，错在哪一步？",
+      "phrases": [],
+      "startFrame": 2160,
+      "endFrame": 2640
+    },
+    {
+      "id": "s5c1",
+      "role": "subtitle",
+      "text": "自己做砸了，结果很清楚，原因还得猜。",
+      "phrases": [],
+      "startFrame": 2160,
+      "endFrame": 2340
+    },
+    {
+      "id": "s5c2",
+      "role": "subtitle",
+      "text": "如果猜错，下一轮也许只修好了小毛病。",
+      "phrases": [],
+      "startFrame": 2340,
+      "endFrame": 2640
+    },
+    {
+      "id": "s6c0",
+      "role": "title",
+      "text": "懂行的人，能讲清这个“先”",
+      "phrases": [],
+      "startFrame": 2640,
+      "endFrame": 3180
+    },
+    {
+      "id": "s6c1",
+      "role": "subtitle",
+      "text": "换过配色，再扫一次，还是打不开。",
+      "phrases": [],
+      "startFrame": 2640,
+      "endFrame": 2850
+    },
+    {
+      "id": "s6c2",
+      "role": "subtitle",
+      "text": "先改入口。入口不通，海报再好看也报不上名。",
+      "phrases": [],
+      "startFrame": 2850,
+      "endFrame": 3180
+    },
+    {
+      "id": "s7c0",
+      "role": "title",
+      "text": "同样答应付费，请的是谁？",
+      "phrases": [],
+      "startFrame": 3180,
+      "endFrame": 3720
+    },
+    {
+      "id": "s7c1",
+      "role": "subtitle",
+      "text": "估算实验里，事先答应付费的人更愿意听专家的建议。",
+      "phrases": [],
+      "startFrame": 3180,
+      "endFrame": 3390
+    },
+    {
+      "id": "s7c2",
+      "role": "subtitle",
+      "text": "听专家建议后估得更准。换成新手，没见得更准。",
+      "phrases": [],
+      "startFrame": 3390,
+      "endFrame": 3720
+    },
+    {
+      "id": "s8c0",
+      "role": "title",
+      "text": "我会把自己的时间也算进去",
+      "phrases": [],
+      "startFrame": 3720,
+      "endFrame": 4200
+    },
+    {
+      "id": "s8c1",
+      "role": "subtitle",
+      "text": "再试一遍就能弄明白，我愿意自己试。",
+      "phrases": [],
+      "startFrame": 3720,
+      "endFrame": 3930
+    },
+    {
+      "id": "s8c2",
+      "role": "subtitle",
+      "text": "做完整轮才知道改错了地方，那轮工夫谁也还不了我。",
+      "phrases": [],
+      "startFrame": 3930,
+      "endFrame": 4200
+    },
+    {
+      "id": "s9c0",
+      "role": "title",
+      "text": "批评也可能让人多走弯路",
+      "phrases": [],
+      "startFrame": 4200,
+      "endFrame": 4680
+    },
+    {
+      "id": "s9c1",
+      "role": "subtitle",
+      "text": "很多实验放在一起看，得到反馈的人总体表现更好。",
+      "phrases": [],
+      "startFrame": 4200,
+      "endFrame": 4410
+    },
+    {
+      "id": "s9c2",
+      "role": "subtitle",
+      "text": "但在超过三分之一的比较里，得到反馈的一方反而更差。",
+      "phrases": [],
+      "startFrame": 4410,
+      "endFrame": 4680
+    },
+    {
+      "id": "s10c0",
+      "role": "title",
+      "text": "一句话，把注意力带到哪儿？",
+      "phrases": [],
+      "startFrame": 4680,
+      "endFrame": 5160
+    },
+    {
+      "id": "s10c1",
+      "role": "subtitle",
+      "text": "只给好话，我带走的还是原来的问题。",
+      "phrases": [],
+      "startFrame": 4680,
+      "endFrame": 4860
+    },
+    {
+      "id": "s10c2",
+      "role": "subtitle",
+      "text": "光顾着数落我，我开始琢磨“我这个人到底行不行”。",
+      "phrases": [],
+      "startFrame": 4860,
+      "endFrame": 5160
+    },
+    {
+      "id": "s11c0",
+      "role": "title",
+      "text": "一句批评，可以这样验",
+      "phrases": [],
+      "startFrame": 5160,
+      "endFrame": 5760
+    },
+    {
+      "id": "s11c1",
+      "role": "subtitle",
+      "text": "指出哪一处，讲清为什么。",
+      "phrases": [],
+      "startFrame": 5160,
+      "endFrame": 5460
+    },
+    {
+      "id": "s11c2",
+      "role": "subtitle",
+      "text": "改过以后，再试一次，看看他说得对不对。",
+      "phrases": [],
+      "startFrame": 5460,
+      "endFrame": 5610
+    },
+    {
+      "id": "s11c3",
+      "role": "subtitle",
+      "text": "这一次，报名页打开了。",
+      "phrases": [],
+      "startFrame": 5610,
+      "endFrame": 5760
+    },
+    {
+      "id": "s12c0",
+      "role": "title",
+      "text": "趁事情还改得动",
+      "phrases": [],
+      "startFrame": 5760,
+      "endFrame": 6240
+    },
+    {
+      "id": "s12c1",
+      "role": "subtitle",
+      "text": "有人肯把问题和依据都讲清楚，分文不收也一样值钱。",
+      "phrases": [],
+      "startFrame": 5760,
+      "endFrame": 6030
+    },
+    {
+      "id": "s12c2",
+      "role": "subtitle",
+      "text": "有些错，今天听一句就能改。",
+      "phrases": [],
+      "startFrame": 6030,
+      "endFrame": 6240
+    }
+  ],
+  "audio": [
+    {
+      "id": "s1fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s1.scan",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.31,
+      "variant": 0,
+      "frame": 45,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 45
+    },
+    {
+      "id": "s1fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s1.bad",
+        "offsetFrames": 0
+      },
+      "level": 0.29,
+      "x": 0.72,
+      "variant": 0,
+      "frame": 90,
+      "synthesis": {
+        "voice": "blip",
+        "params": {
+          "note": 76,
+          "duration": 0.065
+        }
+      },
+      "align": "start",
+      "anchorFrame": 90
+    },
+    {
+      "id": "s1fx3",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s1.later",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.78,
+      "variant": 0,
+      "frame": 330,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 330
+    },
+    {
+      "id": "s2fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s2.spot",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.73,
+      "variant": 0,
+      "frame": 630,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 630
+    },
+    {
+      "id": "s3fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s3.gEnd",
+        "offsetFrames": 0
+      },
+      "level": 0.22,
+      "x": 0.47,
+      "variant": 0,
+      "frame": 1110,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1110
+    },
+    {
+      "id": "s3fx2",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s3.rEnd",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.62,
+      "variant": 0,
+      "frame": 1350,
+      "synthesis": {
+        "voice": "bell",
+        "params": {
+          "note": 76,
+          "duration": 0.42,
+          "decay": 0.18,
+          "index": 1.8,
+          "ratio": 3.5
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1350
+    },
+    {
+      "id": "s4fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s4.ask",
+        "offsetFrames": 0
+      },
+      "level": 0.26,
+      "x": 0.62,
+      "variant": 0,
+      "frame": 1890,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1890
+    },
+    {
+      "id": "s4fx2",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s4.reply",
+        "offsetFrames": 0
+      },
+      "level": 0.34,
+      "x": 0.75,
+      "variant": 0,
+      "frame": 2040,
+      "synthesis": {
+        "voice": "pop",
+        "params": {
+          "note": 72,
+          "decay": 0.055
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2040
+    },
+    {
+      "id": "s5fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s5.pick",
+        "offsetFrames": 0
+      },
+      "level": 0.29,
+      "x": 0.55,
+      "variant": 0,
+      "frame": 2490,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2490
+    },
+    {
+      "id": "s6fx1",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s6.fail",
+        "offsetFrames": 0
+      },
+      "level": 0.27,
+      "x": 0.7,
+      "variant": 0,
+      "frame": 2760,
+      "synthesis": {
+        "voice": "blip",
+        "params": {
+          "note": 76,
+          "duration": 0.065
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2760
+    },
+    {
+      "id": "s6fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s6.first",
+        "offsetFrames": 0
+      },
+      "level": 0.34,
+      "x": 0.67,
+      "variant": 0,
+      "frame": 2970,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2970
+    },
+    {
+      "id": "s7fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.expert",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.33,
+      "variant": 0,
+      "frame": 3240,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3240
+    },
+    {
+      "id": "s7fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.new",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.66,
+      "variant": 0,
+      "frame": 3480,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3480
+    },
+    {
+      "id": "s8fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.quick",
+        "offsetFrames": 0
+      },
+      "level": 0.24,
+      "x": 0.3,
+      "variant": 0,
+      "frame": 3750,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3750
+    },
+    {
+      "id": "s8fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.long",
+        "offsetFrames": 0
+      },
+      "level": 0.26,
+      "x": 0.69,
+      "variant": 0,
+      "frame": 3930,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3930
+    },
+    {
+      "id": "s9fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s9.average",
+        "offsetFrames": 0
+      },
+      "level": 0.23,
+      "x": 0.33,
+      "variant": 0,
+      "frame": 4230,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4230
+    },
+    {
+      "id": "s9fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s9.negative",
+        "offsetFrames": 0
+      },
+      "level": 0.32,
+      "x": 0.67,
+      "variant": 0,
+      "frame": 4410,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4410
+    },
+    {
+      "id": "s10fx1",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s10.praise",
+        "offsetFrames": 0
+      },
+      "level": 0.24,
+      "x": 0.48,
+      "variant": 0,
+      "frame": 4710,
+      "synthesis": {
+        "voice": "pop",
+        "params": {
+          "note": 72,
+          "decay": 0.055
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4710
+    },
+    {
+      "id": "s10fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s10.personal",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.56,
+      "variant": 0,
+      "frame": 4860,
+      "synthesis": {
+        "voice": "blip",
+        "params": {
+          "note": 76,
+          "duration": 0.065
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4860
+    },
+    {
+      "id": "s11fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s11.where",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.68,
+      "variant": 0,
+      "frame": 5190,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5190
+    },
+    {
+      "id": "s11fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s11.scan",
+        "offsetFrames": 0
+      },
+      "level": 0.28,
+      "x": 0.32,
+      "variant": 0,
+      "frame": 5550,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5550
+    },
+    {
+      "id": "s11fx3",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s11.open",
+        "offsetFrames": 0
+      },
+      "level": 0.36,
+      "x": 0.77,
+      "variant": 0,
+      "frame": 5610,
+      "synthesis": {
+        "voice": "bell",
+        "params": {
+          "note": 76,
+          "duration": 0.42,
+          "decay": 0.18,
+          "index": 1.8,
+          "ratio": 3.5
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5610
+    },
+    {
+      "id": "s12fx1",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s12.pass",
+        "offsetFrames": 0
+      },
+      "level": 0.33,
+      "x": 0.73,
+      "variant": 0,
+      "frame": 5910,
+      "synthesis": {
+        "voice": "bell",
+        "params": {
+          "note": 76,
+          "duration": 0.42,
+          "decay": 0.18,
+          "index": 1.8,
+          "ratio": 3.5
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5910
+    }
+  ],
+  "narration": [],
+  "media": {
+    "@s1.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 0,
+      "shotEndFrame": 480
+    },
+    "@image:media/maker.png": {
+      "file": "media/maker.png",
+      "kind": "image",
+      "sha256": "4aa3f580c303b567009b664521e1d417123635cc4fd410fd8e0127dfff600f83",
+      "mime": "image/png",
+      "width": 288,
+      "height": 48
+    },
+    "@image:media/proof-0.png": {
+      "file": "media/proof-0.png",
+      "kind": "image",
+      "sha256": "4d9aeabb7b7d1f11b4f6656ce6651691b99b316ab053549d51565d7ad7776ea1",
+      "mime": "image/png",
+      "width": 512,
+      "height": 360
+    },
+    "@s2.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 480,
+      "shotEndFrame": 1020
+    },
+    "@image:media/reader.png": {
+      "file": "media/reader.png",
+      "kind": "image",
+      "sha256": "9b66e36283f712772f7e81e8a27666b670abf76d649a95bfb19b390cbf5ac7b2",
+      "mime": "image/png",
+      "width": 288,
+      "height": 48
+    },
+    "@s3.background": {
+      "file": "media/review-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "fccde06c5b9b35c1d1451851560a8f49b4018da615c369fd022c9d89104d5e92",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 1020,
+      "shotEndFrame": 1680
+    },
+    "@s4.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 1680,
+      "shotEndFrame": 2160
+    },
+    "@s5.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 2160,
+      "shotEndFrame": 2640
+    },
+    "@s6.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 2640,
+      "shotEndFrame": 3180
+    },
+    "@image:media/proof-1.png": {
+      "file": "media/proof-1.png",
+      "kind": "image",
+      "sha256": "19f461ec59aaea1f61482c94ed8b1963e81f6dc4c7e1d1ca2a5909020d60270b",
+      "mime": "image/png",
+      "width": 512,
+      "height": 360
+    },
+    "@s7.background": {
+      "file": "media/review-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "fccde06c5b9b35c1d1451851560a8f49b4018da615c369fd022c9d89104d5e92",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 3180,
+      "shotEndFrame": 3720
+    },
+    "@s8.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 3720,
+      "shotEndFrame": 4200
+    },
+    "@s9.background": {
+      "file": "media/review-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "fccde06c5b9b35c1d1451851560a8f49b4018da615c369fd022c9d89104d5e92",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 4200,
+      "shotEndFrame": 4680
+    },
+    "@s10.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 4680,
+      "shotEndFrame": 5160
+    },
+    "@s11.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 5160,
+      "shotEndFrame": 5760
+    },
+    "@image:media/proof-2.png": {
+      "file": "media/proof-2.png",
+      "kind": "image",
+      "sha256": "59f468b811e0b755fc3ce43f8037811c26eb18e90d7e3eabf4a297f377333864",
+      "mime": "image/png",
+      "width": 512,
+      "height": 360
+    },
+    "@s12.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 5760,
+      "shotEndFrame": 6240
+    }
+  },
+  "bgm": {
+    "id": "warm-score",
+    "file": "media/warm.wav",
+    "gain": 0.65,
+    "loop": true,
+    "trimStartSeconds": 0.0,
+    "fadeInFrames": 0,
+    "fadeOutFrames": 72,
+    "speechDuck": 0.25,
+    "title": "暖光",
+    "artist": "本仓库 BGM 系统",
+    "sourceUrl": "",
+    "licenseUrl": "",
+    "changes": "",
+    "frame": 0,
+    "endFrame": 6240,
+    "samples": 768000,
+    "sha256": "923ca5a0223d5954679b8fe1f79394155f94c9303192b302df72654688adc5d8"
+  },
+  "mix": {
+    "speechDuck": 0.28,
+    "masterGain": 1.55
+  }
+}

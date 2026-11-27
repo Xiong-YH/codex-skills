@@ -1,0 +1,13 @@
+{
+  "revision": 3,
+  "view": "whitebox",
+  "inputHash": "cf90e20d2966364bc7dc603528d563c72686a8471da4f2ac63f199ce66847e06",
+  "sha256": "730def5870fbb70bd8cb4165d6f0116dd210127b1f40323017e884d66d9738a4",
+  "fps": 60,
+  "frames": 5700,
+  "width": 1920,
+  "height": 1080,
+  "video": "paid-critique-r3.mp4",
+  "audio": "../video/build/animation-sfx.wav",
+  "source": "../video/build/whitebox.html"
+}

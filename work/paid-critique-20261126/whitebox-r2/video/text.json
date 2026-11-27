@@ -1,0 +1,536 @@
+{
+  "cues": [
+    {
+      "id": "s1c0",
+      "text": "有些批评，值得专门花钱买。",
+      "phrases": [],
+      "start": {
+        "event": "s1.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s1.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s1c1",
+      "text": "一个错误，今天有人指出来，你还来得及改。",
+      "phrases": [],
+      "start": {
+        "event": "s1.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s1.today",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s1c2",
+      "text": "等到几个月后才发现，前面的工夫可能都白花了。",
+      "phrases": [],
+      "start": {
+        "event": "s1.today",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s1.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s2c0",
+      "text": "看出了错，为什么没开口？",
+      "phrases": [],
+      "start": {
+        "event": "s2.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s2.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s2c1",
+      "text": "提意见的人，要先花时间弄懂你在做什么。",
+      "phrases": [],
+      "start": {
+        "event": "s2.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s2.hold",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s2c2",
+      "text": "就算看准了，他也得掂量，这话会不会伤关系。",
+      "phrases": [],
+      "start": {
+        "event": "s2.hold",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s2.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s3c0",
+      "text": "有多想听到提醒？",
+      "phrases": [],
+      "start": {
+        "event": "s3.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s3.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s3c1",
+      "text": "一组猜别人有多想听，另一组回答自己有多想听。",
+      "phrases": [],
+      "start": {
+        "event": "s3.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s3.swap",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s3c2",
+      "text": "同样是十分制，换个位置，给出的平均分就变了。",
+      "phrases": [],
+      "start": {
+        "event": "s3.swap",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s3.gap",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s3c3",
+      "text": "准备开口的人，可能低估了你想听实话的程度。",
+      "phrases": [],
+      "start": {
+        "event": "s3.gap",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s3.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s4c0",
+      "text": "把来意写在委托单上",
+      "phrases": [],
+      "start": {
+        "event": "s4.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s4.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s4c1",
+      "text": "给审阅的工夫付报酬，也把来意说明白。",
+      "phrases": [],
+      "start": {
+        "event": "s4.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s4.ask",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s4c2",
+      "text": "既然专门请他挑问题，那些碍于情面的话就好开口了。",
+      "phrases": [],
+      "start": {
+        "event": "s4.ask",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s4.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s5c0",
+      "text": "零报名，错在哪一步？",
+      "phrases": [],
+      "start": {
+        "event": "s5.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s5.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s5c1",
+      "text": "自己做砸了，结果很清楚，原因还得猜。",
+      "phrases": [],
+      "start": {
+        "event": "s5.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s5.choice",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s5c2",
+      "text": "如果猜错，下一轮也许只修好了小毛病。",
+      "phrases": [],
+      "start": {
+        "event": "s5.choice",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s5.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s6c0",
+      "text": "懂行的人，能讲清这个“先”",
+      "phrases": [],
+      "start": {
+        "event": "s6.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s6.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s6c1",
+      "text": "换过配色，再扫一次，还是打不开。",
+      "phrases": [],
+      "start": {
+        "event": "s6.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s6.why",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s6c2",
+      "text": "先改入口。入口不通，海报再好看也报不上名。",
+      "phrases": [],
+      "start": {
+        "event": "s6.why",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s6.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s7c0",
+      "text": "同样答应付费，请的是谁？",
+      "phrases": [],
+      "start": {
+        "event": "s7.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s7.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s7c1",
+      "text": "估算实验里，事先答应付费的人更愿意听专家的建议。",
+      "phrases": [],
+      "start": {
+        "event": "s7.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s7.accurate",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s7c2",
+      "text": "听专家建议后估得更准。换成新手，没见得更准。",
+      "phrases": [],
+      "start": {
+        "event": "s7.accurate",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s7.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s8c0",
+      "text": "我会把自己的时间也算进去",
+      "phrases": [],
+      "start": {
+        "event": "s8.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s8.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s8c1",
+      "text": "再试一遍就能弄明白，我愿意自己试。",
+      "phrases": [],
+      "start": {
+        "event": "s8.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s8.long",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s8c2",
+      "text": "做完整轮才知道改错了地方，那轮工夫谁也还不了我。",
+      "phrases": [],
+      "start": {
+        "event": "s8.long",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s8.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s9c0",
+      "text": "批评也可能让人多走弯路",
+      "phrases": [],
+      "start": {
+        "event": "s9.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s9.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s9c1",
+      "text": "很多实验放在一起看，得到反馈的人总体表现更好。",
+      "phrases": [],
+      "start": {
+        "event": "s9.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s9.negative",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s9c2",
+      "text": "但在超过三分之一的比较里，得到反馈的一方反而更差。",
+      "phrases": [],
+      "start": {
+        "event": "s9.negative",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s9.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s10c0",
+      "text": "一句话，把注意力带到哪儿？",
+      "phrases": [],
+      "start": {
+        "event": "s10.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s10.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s10c1",
+      "text": "只给好话，我带走的还是原来的问题。",
+      "phrases": [],
+      "start": {
+        "event": "s10.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s10.personal",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s10c2",
+      "text": "光顾着数落我，我开始琢磨“我这个人到底行不行”。",
+      "phrases": [],
+      "start": {
+        "event": "s10.personal",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s10.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s11c0",
+      "text": "一句批评，可以这样验",
+      "phrases": [],
+      "start": {
+        "event": "s11.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s11.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s11c1",
+      "text": "指出哪一处，讲清为什么。",
+      "phrases": [],
+      "start": {
+        "event": "s11.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s11.change",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s11c2",
+      "text": "改过以后，再试一次，看看他说得对不对。",
+      "phrases": [],
+      "start": {
+        "event": "s11.change",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s11.open",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s11c3",
+      "text": "这一次，报名页打开了。",
+      "phrases": [],
+      "start": {
+        "event": "s11.open",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s11.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s12c0",
+      "text": "趁事情还改得动",
+      "phrases": [],
+      "start": {
+        "event": "s12.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s12.exit",
+        "offsetFrames": 0
+      },
+      "role": "title"
+    },
+    {
+      "id": "s12c1",
+      "text": "有人肯把问题和依据都讲清楚，分文不收也一样值钱。",
+      "phrases": [],
+      "start": {
+        "event": "s12.enter",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s12.free",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    },
+    {
+      "id": "s12c2",
+      "text": "有些错，今天听一句就能改。",
+      "phrases": [],
+      "start": {
+        "event": "s12.free",
+        "offsetFrames": 0
+      },
+      "end": {
+        "event": "s12.exit",
+        "offsetFrames": 0
+      },
+      "role": "subtitle"
+    }
+  ]
+}

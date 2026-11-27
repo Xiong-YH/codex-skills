@@ -1,0 +1,282 @@
+{
+  "cues": [
+    {
+      "id": "s1fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s1.scan",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.31,
+      "variant": 0
+    },
+    {
+      "id": "s1fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s1.bad",
+        "offsetFrames": 0
+      },
+      "level": 0.29,
+      "x": 0.72,
+      "variant": 0
+    },
+    {
+      "id": "s1fx3",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s1.later",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.78,
+      "variant": 0
+    },
+    {
+      "id": "s2fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s2.spot",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.73,
+      "variant": 0
+    },
+    {
+      "id": "s3fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s3.gEnd",
+        "offsetFrames": 0
+      },
+      "level": 0.22,
+      "x": 0.47,
+      "variant": 0
+    },
+    {
+      "id": "s3fx2",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s3.rEnd",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.62,
+      "variant": 0
+    },
+    {
+      "id": "s4fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s4.ask",
+        "offsetFrames": 0
+      },
+      "level": 0.26,
+      "x": 0.62,
+      "variant": 0
+    },
+    {
+      "id": "s4fx2",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s4.reply",
+        "offsetFrames": 0
+      },
+      "level": 0.34,
+      "x": 0.75,
+      "variant": 0
+    },
+    {
+      "id": "s5fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s5.pick",
+        "offsetFrames": 0
+      },
+      "level": 0.29,
+      "x": 0.55,
+      "variant": 0
+    },
+    {
+      "id": "s6fx1",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s6.fail",
+        "offsetFrames": 0
+      },
+      "level": 0.27,
+      "x": 0.7,
+      "variant": 0
+    },
+    {
+      "id": "s6fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s6.first",
+        "offsetFrames": 0
+      },
+      "level": 0.34,
+      "x": 0.67,
+      "variant": 0
+    },
+    {
+      "id": "s7fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.expert",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.33,
+      "variant": 0
+    },
+    {
+      "id": "s7fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.new",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.66,
+      "variant": 0
+    },
+    {
+      "id": "s8fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.quick",
+        "offsetFrames": 0
+      },
+      "level": 0.24,
+      "x": 0.3,
+      "variant": 0
+    },
+    {
+      "id": "s8fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.long",
+        "offsetFrames": 0
+      },
+      "level": 0.26,
+      "x": 0.69,
+      "variant": 0
+    },
+    {
+      "id": "s9fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s9.average",
+        "offsetFrames": 0
+      },
+      "level": 0.23,
+      "x": 0.33,
+      "variant": 0
+    },
+    {
+      "id": "s9fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s9.negative",
+        "offsetFrames": 0
+      },
+      "level": 0.32,
+      "x": 0.67,
+      "variant": 0
+    },
+    {
+      "id": "s10fx1",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s10.praise",
+        "offsetFrames": 0
+      },
+      "level": 0.24,
+      "x": 0.48,
+      "variant": 0
+    },
+    {
+      "id": "s10fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s10.personal",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.56,
+      "variant": 0
+    },
+    {
+      "id": "s11fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s11.where",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.68,
+      "variant": 0
+    },
+    {
+      "id": "s11fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s11.scan",
+        "offsetFrames": 0
+      },
+      "level": 0.28,
+      "x": 0.32,
+      "variant": 0
+    },
+    {
+      "id": "s11fx3",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s11.open",
+        "offsetFrames": 0
+      },
+      "level": 0.36,
+      "x": 0.77,
+      "variant": 0
+    },
+    {
+      "id": "s12fx1",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s12.pass",
+        "offsetFrames": 0
+      },
+      "level": 0.33,
+      "x": 0.73,
+      "variant": 0
+    }
+  ],
+  "speechDuck": 0.28,
+  "masterGain": 1.55,
+  "bgm": {
+    "id": "warm-score",
+    "file": "media/warm.wav",
+    "at": {
+      "event": "s1.enter",
+      "offsetFrames": 0
+    },
+    "end": {
+      "event": "s12.exit",
+      "offsetFrames": 0
+    },
+    "gain": 0.65,
+    "loop": true,
+    "trimStartSeconds": 0,
+    "fadeInFrames": 0,
+    "fadeOutFrames": 72,
+    "speechDuck": 0.25,
+    "title": "暖光",
+    "artist": "本仓库 BGM 系统",
+    "sourceUrl": "",
+    "licenseUrl": "",
+    "changes": ""
+  }
+}

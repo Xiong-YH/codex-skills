@@ -1,0 +1,3721 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "brief.json": {
+      "schemaVersion": 1,
+      "id": "paid-critique-r2",
+      "idea": "有些批评，值得专门花钱买。",
+      "audience": "正在独自做项目、考虑是否要请人细看的人",
+      "takeaway": "趁还改得动，请能给出问题位置、依据和验证办法的人细看。",
+      "durationRangeSeconds": [
+        104.0,
+        104.0
+      ],
+      "constraints": [
+        "用户原稿为内容源；本版只压缩上屏文字。",
+        "无口播。仓库原创《暖光》，120 BPM；事件音效与组件触点共用分镜事件。",
+        "当前仓库系列：超粗像素人物以完整姿态回应事件，印前台和样张是本片场所与道具。造型与坐标为导演白模占位。",
+        "样张和报名链接为演示情境，三处研究另画图解。"
+      ],
+      "singleNarrator": null
+    },
+    "script.json": {
+      "schemaVersion": 1,
+      "beats": [
+        {
+          "id": "b1",
+          "before": "印前工作台上只有一张待印的画展海报。",
+          "change": "制作者举起手机试扫样张；手机端亮出失效结果。等到开印的纸堆出现，再读出延迟发现的代价。",
+          "result": "提前试出一个错，能省下后面的返工。",
+          "carry": "同一张画展样张移到审阅者手边。",
+          "cueIds": [
+            "s1c0",
+            "s1c1",
+            "s1c2"
+          ]
+        },
+        {
+          "id": "b2",
+          "before": "审阅者接过同一份纸样。",
+          "change": "试扫后，他指向失效的报名入口；准备把意见说出来时，手收到下巴，草稿停在待发送。",
+          "result": "看出问题和愿意开口，各有成本。",
+          "carry": "保留对方是否想听这个疑问，切到两组人的评分。",
+          "cueIds": [
+            "s2c0",
+            "s2c1",
+            "s2c2"
+          ]
+        },
+        {
+          "id": "b3",
+          "before": "先看同一把十分尺。",
+          "change": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。",
+          "result": "自己想听的程度高于对方的估计。",
+          "carry": "带着这份落差，回到能明说来意的委托。",
+          "cueIds": [
+            "s3c0",
+            "s3c1",
+            "s3c2",
+            "s3c3"
+          ]
+        },
+        {
+          "id": "b4",
+          "before": "审阅者面对一张已约工时的委托单。",
+          "change": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。",
+          "result": "费用支付了时间，委托消除了开口时的一层猜测。",
+          "carry": "把回复里的报名入口带进实际试错。",
+          "cueIds": [
+            "s4c0",
+            "s4c1",
+            "s4c2"
+          ]
+        },
+        {
+          "id": "b5",
+          "before": "工作台上看见的是零份报名，旁边放着两个待查项。",
+          "change": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。",
+          "result": "从零报名本身看不出原因。",
+          "carry": "接住选中的配色，展示改过的海报。",
+          "cueIds": [
+            "s5c0",
+            "s5c1",
+            "s5c2"
+          ]
+        },
+        {
+          "id": "b6",
+          "before": "新配色的画展样张到了审阅者手边。",
+          "change": "手机试扫再次失败。审阅者指向样张，排查便签写明先改入口以及原因；配色排到后面。",
+          "result": "知道哪一步阻断结果，才排得出先后。",
+          "carry": "排查顺序留住，转到专家和新手的估算实验。",
+          "cueIds": [
+            "s6c0",
+            "s6c1",
+            "s6c2"
+          ]
+        },
+        {
+          "id": "b7",
+          "before": "同一页上并排留出两个估算结果的位置。",
+          "change": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。",
+          "result": "付费的效果取决于建议来自谁。",
+          "carry": "回到花钱的人，决定下一轮时间是否值得投入。",
+          "cueIds": [
+            "s7c0",
+            "s7c1",
+            "s7c2"
+          ]
+        },
+        {
+          "id": "b8",
+          "before": "两张工时签共用一张台面。",
+          "change": "很快能验证的签先翻开。另一张签要占去一整轮；当先请人看的选项出现，工作时间也进了判断。",
+          "result": "省下的试错时间是批评价值的一部分。",
+          "carry": "从一轮时间，转到哪些反馈反而让人多走弯路。",
+          "cueIds": [
+            "s8c0",
+            "s8c1",
+            "s8c2"
+          ]
+        },
+        {
+          "id": "b9",
+          "before": "研究汇总页先读所有比较的平均方向。",
+          "change": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。",
+          "result": "平均改善能与相当多的负向比较同时存在。",
+          "carry": "把注意力落到一条会把人带偏的具体批评上。",
+          "cueIds": [
+            "s9c0",
+            "s9c1",
+            "s9c2"
+          ]
+        },
+        {
+          "id": "b10",
+          "before": "作者还拿着一份报名没走通的样张。",
+          "change": "聊天框先来一句好话，入口仍待修。数落人的第二句出来后，作者从看纸变成收手低头。",
+          "result": "注意力离开手头的事，具体问题被搁置。",
+          "carry": "回到桌上的纸样，把评价重新指向一处可改的位置。",
+          "cueIds": [
+            "s10c0",
+            "s10c1",
+            "s10c2"
+          ]
+        },
+        {
+          "id": "b11",
+          "before": "作者带着有依据的批注回到样张。",
+          "change": "反馈写出位置和依据，制作者拿起手机测试换了新码的样张。成功状态在扫码后出现，末态留给阅读。",
+          "result": "批评给了一项能复试的修改。",
+          "carry": "同一份修订样张交给印前台，延续成功状态。",
+          "cueIds": [
+            "s11c0",
+            "s11c1",
+            "s11c2",
+            "s11c3"
+          ]
+        },
+        {
+          "id": "b12",
+          "before": "修订样张回到开场的印前台。",
+          "change": "同一份样张从作者手边移到待印位置，纸签盖上试扫通过。结尾停在能直接使用的样张上。",
+          "result": "事情仍可改动时，一句具体的批评最有用。",
+          "carry": "保持通过状态，音乐收尾。",
+          "cueIds": [
+            "s12c0",
+            "s12c1",
+            "s12c2"
+          ]
+        }
+      ],
+      "cues": [
+        {
+          "id": "s1c0",
+          "text": "有些批评，值得专门花钱买。",
+          "phrases": [],
+          "meaning": "提前试出一个错，能省下后面的返工。"
+        },
+        {
+          "id": "s1c1",
+          "text": "一个错误，今天有人指出来，你还来得及改。",
+          "phrases": [],
+          "meaning": "提前试出一个错，能省下后面的返工。"
+        },
+        {
+          "id": "s1c2",
+          "text": "等到几个月后才发现，前面的工夫可能都白花了。",
+          "phrases": [],
+          "meaning": "提前试出一个错，能省下后面的返工。"
+        },
+        {
+          "id": "s2c0",
+          "text": "看出了错，为什么没开口？",
+          "phrases": [],
+          "meaning": "看出问题和愿意开口，各有成本。"
+        },
+        {
+          "id": "s2c1",
+          "text": "提意见的人，要先花时间弄懂你在做什么。",
+          "phrases": [],
+          "meaning": "看出问题和愿意开口，各有成本。"
+        },
+        {
+          "id": "s2c2",
+          "text": "就算看准了，他也得掂量，这话会不会伤关系。",
+          "phrases": [],
+          "meaning": "看出问题和愿意开口，各有成本。"
+        },
+        {
+          "id": "s3c0",
+          "text": "有多想听到提醒？",
+          "phrases": [],
+          "meaning": "自己想听的程度高于对方的估计。"
+        },
+        {
+          "id": "s3c1",
+          "text": "一组猜别人有多想听，另一组回答自己有多想听。",
+          "phrases": [],
+          "meaning": "自己想听的程度高于对方的估计。"
+        },
+        {
+          "id": "s3c2",
+          "text": "同样是十分制，换个位置，给出的平均分就变了。",
+          "phrases": [],
+          "meaning": "自己想听的程度高于对方的估计。"
+        },
+        {
+          "id": "s3c3",
+          "text": "准备开口的人，可能低估了你想听实话的程度。",
+          "phrases": [],
+          "meaning": "自己想听的程度高于对方的估计。"
+        },
+        {
+          "id": "s4c0",
+          "text": "把来意写在委托单上",
+          "phrases": [],
+          "meaning": "费用支付了时间，委托消除了开口时的一层猜测。"
+        },
+        {
+          "id": "s4c1",
+          "text": "给审阅的工夫付报酬，也把来意说明白。",
+          "phrases": [],
+          "meaning": "费用支付了时间，委托消除了开口时的一层猜测。"
+        },
+        {
+          "id": "s4c2",
+          "text": "既然专门请他挑问题，那些碍于情面的话就好开口了。",
+          "phrases": [],
+          "meaning": "费用支付了时间，委托消除了开口时的一层猜测。"
+        },
+        {
+          "id": "s5c0",
+          "text": "零报名，错在哪一步？",
+          "phrases": [],
+          "meaning": "从零报名本身看不出原因。"
+        },
+        {
+          "id": "s5c1",
+          "text": "自己做砸了，结果很清楚，原因还得猜。",
+          "phrases": [],
+          "meaning": "从零报名本身看不出原因。"
+        },
+        {
+          "id": "s5c2",
+          "text": "如果猜错，下一轮也许只修好了小毛病。",
+          "phrases": [],
+          "meaning": "从零报名本身看不出原因。"
+        },
+        {
+          "id": "s6c0",
+          "text": "懂行的人，能讲清这个“先”",
+          "phrases": [],
+          "meaning": "知道哪一步阻断结果，才排得出先后。"
+        },
+        {
+          "id": "s6c1",
+          "text": "换过配色，再扫一次，还是打不开。",
+          "phrases": [],
+          "meaning": "知道哪一步阻断结果，才排得出先后。"
+        },
+        {
+          "id": "s6c2",
+          "text": "先改入口。入口不通，海报再好看也报不上名。",
+          "phrases": [],
+          "meaning": "知道哪一步阻断结果，才排得出先后。"
+        },
+        {
+          "id": "s7c0",
+          "text": "同样答应付费，请的是谁？",
+          "phrases": [],
+          "meaning": "付费的效果取决于建议来自谁。"
+        },
+        {
+          "id": "s7c1",
+          "text": "估算实验里，事先答应付费的人更愿意听专家的建议。",
+          "phrases": [],
+          "meaning": "付费的效果取决于建议来自谁。"
+        },
+        {
+          "id": "s7c2",
+          "text": "听专家建议后估得更准。换成新手，没见得更准。",
+          "phrases": [],
+          "meaning": "付费的效果取决于建议来自谁。"
+        },
+        {
+          "id": "s8c0",
+          "text": "我会把自己的时间也算进去",
+          "phrases": [],
+          "meaning": "省下的试错时间是批评价值的一部分。"
+        },
+        {
+          "id": "s8c1",
+          "text": "再试一遍就能弄明白，我愿意自己试。",
+          "phrases": [],
+          "meaning": "省下的试错时间是批评价值的一部分。"
+        },
+        {
+          "id": "s8c2",
+          "text": "做完整轮才知道改错了地方，那轮工夫谁也还不了我。",
+          "phrases": [],
+          "meaning": "省下的试错时间是批评价值的一部分。"
+        },
+        {
+          "id": "s9c0",
+          "text": "批评也可能让人多走弯路",
+          "phrases": [],
+          "meaning": "平均改善能与相当多的负向比较同时存在。"
+        },
+        {
+          "id": "s9c1",
+          "text": "很多实验放在一起看，得到反馈的人总体表现更好。",
+          "phrases": [],
+          "meaning": "平均改善能与相当多的负向比较同时存在。"
+        },
+        {
+          "id": "s9c2",
+          "text": "但在超过三分之一的比较里，得到反馈的一方反而更差。",
+          "phrases": [],
+          "meaning": "平均改善能与相当多的负向比较同时存在。"
+        },
+        {
+          "id": "s10c0",
+          "text": "一句话，把注意力带到哪儿？",
+          "phrases": [],
+          "meaning": "注意力离开手头的事，具体问题被搁置。"
+        },
+        {
+          "id": "s10c1",
+          "text": "只给好话，我带走的还是原来的问题。",
+          "phrases": [],
+          "meaning": "注意力离开手头的事，具体问题被搁置。"
+        },
+        {
+          "id": "s10c2",
+          "text": "光顾着数落我，我开始琢磨“我这个人到底行不行”。",
+          "phrases": [],
+          "meaning": "注意力离开手头的事，具体问题被搁置。"
+        },
+        {
+          "id": "s11c0",
+          "text": "一句批评，可以这样验",
+          "phrases": [],
+          "meaning": "批评给了一项能复试的修改。"
+        },
+        {
+          "id": "s11c1",
+          "text": "指出哪一处，讲清为什么。",
+          "phrases": [],
+          "meaning": "批评给了一项能复试的修改。"
+        },
+        {
+          "id": "s11c2",
+          "text": "改过以后，再试一次，看看他说得对不对。",
+          "phrases": [],
+          "meaning": "批评给了一项能复试的修改。"
+        },
+        {
+          "id": "s11c3",
+          "text": "这一次，报名页打开了。",
+          "phrases": [],
+          "meaning": "批评给了一项能复试的修改。"
+        },
+        {
+          "id": "s12c0",
+          "text": "趁事情还改得动",
+          "phrases": [],
+          "meaning": "事情仍可改动时，一句具体的批评最有用。"
+        },
+        {
+          "id": "s12c1",
+          "text": "有人肯把问题和依据都讲清楚，分文不收也一样值钱。",
+          "phrases": [],
+          "meaning": "事情仍可改动时，一句具体的批评最有用。"
+        },
+        {
+          "id": "s12c2",
+          "text": "有些错，今天听一句就能改。",
+          "phrases": [],
+          "meaning": "事情仍可改动时，一句具体的批评最有用。"
+        }
+      ],
+      "labels": [
+        {
+          "id": "l1",
+          "text": "周末画展"
+        },
+        {
+          "id": "l2",
+          "text": "报名入口"
+        },
+        {
+          "id": "l3",
+          "text": "试扫样张"
+        },
+        {
+          "id": "l4",
+          "text": "扫码"
+        },
+        {
+          "id": "l5",
+          "text": "旧链接已失效"
+        },
+        {
+          "id": "l6",
+          "text": "待印的海报"
+        },
+        {
+          "id": "l7",
+          "text": "入口失效"
+        },
+        {
+          "id": "l8",
+          "text": "这句话该说吗？"
+        },
+        {
+          "id": "l9",
+          "text": "反馈草稿"
+        },
+        {
+          "id": "l10",
+          "text": "还没开口"
+        },
+        {
+          "id": "l11",
+          "text": "想听到提醒的程度"
+        },
+        {
+          "id": "l12",
+          "text": "分"
+        },
+        {
+          "id": "l13",
+          "text": "猜对方多想听"
+        },
+        {
+          "id": "l14",
+          "text": "自己有多想听"
+        },
+        {
+          "id": "l15",
+          "text": "印前审阅"
+        },
+        {
+          "id": "l16",
+          "text": "审阅工时已经约好。"
+        },
+        {
+          "id": "l17",
+          "text": "请直接挑出最影响报名的问题。"
+        },
+        {
+          "id": "l18",
+          "text": "我扫过了，旧链接打不开。"
+        },
+        {
+          "id": "l19",
+          "text": "收到报名"
+        },
+        {
+          "id": "l20",
+          "text": "份"
+        },
+        {
+          "id": "l21",
+          "text": "先动哪一处？"
+        },
+        {
+          "id": "l22",
+          "text": "海报配色"
+        },
+        {
+          "id": "l23",
+          "text": "仍然无法报名"
+        },
+        {
+          "id": "l24",
+          "text": "修改顺序"
+        },
+        {
+          "id": "l25",
+          "text": "先改报名入口"
+        },
+        {
+          "id": "l26",
+          "text": "旧链接打不开"
+        },
+        {
+          "id": "l27",
+          "text": "再看配色"
+        },
+        {
+          "id": "l28",
+          "text": "入口通了再试"
+        },
+        {
+          "id": "l29",
+          "text": "同一项估算任务 · 都事先答应付费"
+        },
+        {
+          "id": "l30",
+          "text": "请专家"
+        },
+        {
+          "id": "l31",
+          "text": "估得更准"
+        },
+        {
+          "id": "l32",
+          "text": "更愿意采用建议"
+        },
+        {
+          "id": "l33",
+          "text": "请新手"
+        },
+        {
+          "id": "l34",
+          "text": "准确度未见提高"
+        },
+        {
+          "id": "l35",
+          "text": "同样承诺付费"
+        },
+        {
+          "id": "l36",
+          "text": "再试一遍"
+        },
+        {
+          "id": "l37",
+          "text": "很快知道对错"
+        },
+        {
+          "id": "l38",
+          "text": "我自己试"
+        },
+        {
+          "id": "l39",
+          "text": "再做一轮"
+        },
+        {
+          "id": "l40",
+          "text": "忙完才能知道改错了"
+        },
+        {
+          "id": "l41",
+          "text": "先请人看"
+        },
+        {
+          "id": "l42",
+          "text": "今天就能指出来"
+        },
+        {
+          "id": "l43",
+          "text": "把反馈实验放在一起看"
+        },
+        {
+          "id": "l44",
+          "text": "总体平均"
+        },
+        {
+          "id": "l45",
+          "text": "表现更好"
+        },
+        {
+          "id": "l46",
+          "text": "表现更差的比较"
+        },
+        {
+          "id": "l47",
+          "text": "超过三分之一"
+        },
+        {
+          "id": "l48",
+          "text": "收到的两句话"
+        },
+        {
+          "id": "l49",
+          "text": "挺好看的！"
+        },
+        {
+          "id": "l50",
+          "text": "你怎么连这个也做不好？"
+        },
+        {
+          "id": "l51",
+          "text": "报名入口仍待修"
+        },
+        {
+          "id": "l52",
+          "text": "已换新码"
+        },
+        {
+          "id": "l53",
+          "text": "样张批注"
+        },
+        {
+          "id": "l54",
+          "text": "位置"
+        },
+        {
+          "id": "l55",
+          "text": "海报右下角"
+        },
+        {
+          "id": "l56",
+          "text": "依据"
+        },
+        {
+          "id": "l57",
+          "text": "旧码指向失效页面"
+        },
+        {
+          "id": "l58",
+          "text": "复试新码"
+        },
+        {
+          "id": "l59",
+          "text": "样张二维码"
+        },
+        {
+          "id": "l60",
+          "text": "试扫"
+        },
+        {
+          "id": "l61",
+          "text": "报名页已打开"
+        },
+        {
+          "id": "l62",
+          "text": "试扫通过"
+        }
+      ]
+    },
+    "storyboard.json": {
+      "schemaVersion": 1,
+      "shots": [
+        {
+          "id": "s1",
+          "beatId": "b1",
+          "durationFrames": 480,
+          "intent": "制作者举起手机试扫样张；手机端亮出失效结果。等到开印的纸堆出现，再读出延迟发现的代价。 同一张画展样张移到审阅者手边。",
+          "visual": {
+            "question": "有些批评，值得专门花钱买。",
+            "form": "scene",
+            "subject": "印前工作台上只有一张待印的画展海报。",
+            "action": "制作者举起手机试扫样张；手机端亮出失效结果。等到开印的纸堆出现，再读出延迟发现的代价。",
+            "result": "提前试出一个错，能省下后面的返工。",
+            "continuity": "同一张画展样张移到审阅者手边。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "scan",
+              "frame": 45
+            },
+            {
+              "id": "bad",
+              "frame": 90
+            },
+            {
+              "id": "today",
+              "frame": 210
+            },
+            {
+              "id": "later",
+              "frame": 330
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s1c0",
+              "start": {
+                "event": "s1.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s1.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s1c1",
+              "start": {
+                "event": "s1.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s1.today",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s1c2",
+              "start": {
+                "event": "s1.today",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s1.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "proof",
+              "kind": "identity",
+              "x": 0.29,
+              "y": 0.25,
+              "width": 0.33,
+              "height": 0.425,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l1"
+                },
+                "image": "media/proof-0.png",
+                "fit": "full"
+              },
+              "features": [
+                "stack"
+              ]
+            },
+            {
+              "id": "phone",
+              "kind": "action",
+              "x": 0.65,
+              "y": 0.26,
+              "width": 0.3,
+              "height": 0.29,
+              "tone": "danger",
+              "data": {
+                "title": {
+                  "labelId": "l2"
+                },
+                "label": {
+                  "labelId": "l3"
+                },
+                "button": {
+                  "labelId": "l4"
+                },
+                "detail": {
+                  "labelId": "l5"
+                },
+                "startEvent": "bad"
+              },
+              "showEvent": "scan"
+            },
+            {
+              "id": "run",
+              "kind": "tray",
+              "x": 0.66,
+              "y": 0.58,
+              "width": 0.27,
+              "height": 0.165,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l6"
+                },
+                "items": [
+                  {
+                    "event": "today"
+                  },
+                  {
+                    "event": "later"
+                  }
+                ]
+              },
+              "showEvent": "today"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/maker.png",
+            "x": 0.19,
+            "y": 0.78,
+            "height": 0.5,
+            "poses": [
+              {
+                "pose": "watch0",
+                "at": {
+                  "event": "s1.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "scan1",
+                "at": {
+                  "event": "s1.scan",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  96,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "pause2",
+                "at": {
+                  "event": "s1.bad",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  144,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "watch3",
+                "at": {
+                  "event": "s1.later",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2",
+          "beatId": "b2",
+          "durationFrames": 540,
+          "intent": "试扫后，他指向失效的报名入口；准备把意见说出来时，手收到下巴，草稿停在待发送。 保留对方是否想听这个疑问，切到两组人的评分。",
+          "visual": {
+            "question": "看出了错，为什么没开口？",
+            "form": "scene",
+            "subject": "审阅者接过同一份纸样。",
+            "action": "试扫后，他指向失效的报名入口；准备把意见说出来时，手收到下巴，草稿停在待发送。",
+            "result": "看出问题和愿意开口，各有成本。",
+            "continuity": "保留对方是否想听这个疑问，切到两组人的评分。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "look",
+              "frame": 60
+            },
+            {
+              "id": "spot",
+              "frame": 150
+            },
+            {
+              "id": "hold",
+              "frame": 270
+            },
+            {
+              "id": "silent",
+              "frame": 390
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s2c0",
+              "start": {
+                "event": "s2.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s2.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s2c1",
+              "start": {
+                "event": "s2.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s2.hold",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s2c2",
+              "start": {
+                "event": "s2.hold",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s2.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "proof",
+              "kind": "identity",
+              "x": 0.32,
+              "y": 0.27,
+              "width": 0.32,
+              "height": 0.415,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l1"
+                },
+                "image": "media/proof-0.png",
+                "fit": "full"
+              },
+              "features": [
+                "stack"
+              ]
+            },
+            {
+              "id": "draft",
+              "kind": "identity",
+              "x": 0.655,
+              "y": 0.265,
+              "width": 0.29,
+              "height": 0.275,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l7"
+                },
+                "detail": {
+                  "labelId": "l8"
+                },
+                "eyebrow": {
+                  "labelId": "l9"
+                }
+              },
+              "features": [
+                "stack"
+              ],
+              "showEvent": "spot"
+            },
+            {
+              "id": "unsent",
+              "kind": "tag",
+              "x": 0.68,
+              "y": 0.58,
+              "width": 0.23,
+              "height": 0.095,
+              "tone": "secondary",
+              "data": {
+                "title": {
+                  "labelId": "l10"
+                },
+                "icon": "chat"
+              },
+              "showEvent": "hold"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/reader.png",
+            "x": 0.217,
+            "y": 0.78,
+            "height": 0.51,
+            "poses": [
+              {
+                "pose": "idle0",
+                "at": {
+                  "event": "s2.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "scan1",
+                "at": {
+                  "event": "s2.look",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  96,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "point2",
+                "at": {
+                  "event": "s2.spot",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  192,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "pause3",
+                "at": {
+                  "event": "s2.hold",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  144,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3",
+          "beatId": "b3",
+          "durationFrames": 660,
+          "intent": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。 带着这份落差，回到能明说来意的委托。",
+          "visual": {
+            "question": "有多想听到提醒？",
+            "form": "bars",
+            "subject": "先看同一把十分尺。",
+            "action": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。",
+            "result": "自己想听的程度高于对方的估计。",
+            "continuity": "带着这份落差，回到能明说来意的委托。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "giver",
+              "frame": 60
+            },
+            {
+              "id": "gEnd",
+              "frame": 90
+            },
+            {
+              "id": "swap",
+              "frame": 270
+            },
+            {
+              "id": "recv",
+              "frame": 300
+            },
+            {
+              "id": "rEnd",
+              "frame": 330
+            },
+            {
+              "id": "gap",
+              "frame": 480
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s3c0",
+              "start": {
+                "event": "s3.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s3.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s3c1",
+              "start": {
+                "event": "s3.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s3.swap",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s3c2",
+              "start": {
+                "event": "s3.swap",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s3.gap",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s3c3",
+              "start": {
+                "event": "s3.gap",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s3.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "scale",
+              "kind": "bars",
+              "x": 0.16,
+              "y": 0.23,
+              "width": 0.68,
+              "height": 0.48,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l11"
+                },
+                "max": 10,
+                "unit": {
+                  "labelId": "l12"
+                },
+                "items": [
+                  {
+                    "label": {
+                      "labelId": "l13"
+                    },
+                    "value": 6.2,
+                    "event": "giver",
+                    "endEvent": "gEnd"
+                  },
+                  {
+                    "label": {
+                      "labelId": "l14"
+                    },
+                    "value": 7.7,
+                    "event": "recv",
+                    "endEvent": "rEnd"
+                  }
+                ]
+              }
+            }
+          ],
+          "performance": [],
+          "poseAtlas": null
+        },
+        {
+          "id": "s4",
+          "beatId": "b4",
+          "durationFrames": 480,
+          "intent": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。 把回复里的报名入口带进实际试错。",
+          "visual": {
+            "question": "把来意写在委托单上",
+            "form": "chat",
+            "subject": "审阅者面对一张已约工时的委托单。",
+            "action": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。",
+            "result": "费用支付了时间，委托消除了开口时的一层猜测。",
+            "continuity": "把回复里的报名入口带进实际试错。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "paid",
+              "frame": 60
+            },
+            {
+              "id": "ask",
+              "frame": 210
+            },
+            {
+              "id": "sent",
+              "frame": 270
+            },
+            {
+              "id": "reply",
+              "frame": 360
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s4c0",
+              "start": {
+                "event": "s4.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s4.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s4c1",
+              "start": {
+                "event": "s4.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s4.ask",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s4c2",
+              "start": {
+                "event": "s4.ask",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s4.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "talk",
+              "kind": "chat",
+              "x": 0.31,
+              "y": 0.22,
+              "width": 0.62,
+              "height": 0.46,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l15"
+                },
+                "visibleRows": 3,
+                "items": [
+                  {
+                    "side": "incoming",
+                    "text": {
+                      "labelId": "l16"
+                    },
+                    "event": "paid"
+                  },
+                  {
+                    "side": "incoming",
+                    "text": {
+                      "labelId": "l17"
+                    },
+                    "event": "ask"
+                  },
+                  {
+                    "side": "outgoing",
+                    "text": {
+                      "labelId": "l18"
+                    },
+                    "event": "reply"
+                  }
+                ]
+              }
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/reader.png",
+            "x": 0.18,
+            "y": 0.78,
+            "height": 0.49,
+            "poses": [
+              {
+                "pose": "idle0",
+                "at": {
+                  "event": "s4.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "watch1",
+                "at": {
+                  "event": "s4.paid",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "pause2",
+                "at": {
+                  "event": "s4.ask",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  144,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "point3",
+                "at": {
+                  "event": "s4.sent",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  192,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "ok4",
+                "at": {
+                  "event": "s4.reply",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  240,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s5",
+          "beatId": "b5",
+          "durationFrames": 480,
+          "intent": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。 接住选中的配色，展示改过的海报。",
+          "visual": {
+            "question": "零报名，错在哪一步？",
+            "form": "choice",
+            "subject": "工作台上看见的是零份报名，旁边放着两个待查项。",
+            "action": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。",
+            "result": "从零报名本身看不出原因。",
+            "continuity": "接住选中的配色，展示改过的海报。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "zero",
+              "frame": 30
+            },
+            {
+              "id": "choice",
+              "frame": 180
+            },
+            {
+              "id": "v1",
+              "frame": 210
+            },
+            {
+              "id": "v2",
+              "frame": 240
+            },
+            {
+              "id": "pick",
+              "frame": 330
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s5c0",
+              "start": {
+                "event": "s5.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s5.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s5c1",
+              "start": {
+                "event": "s5.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s5.choice",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s5c2",
+              "start": {
+                "event": "s5.choice",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s5.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "zero",
+              "kind": "metric",
+              "x": 0.065,
+              "y": 0.265,
+              "width": 0.3,
+              "height": 0.35,
+              "tone": "danger",
+              "data": {
+                "title": {
+                  "labelId": "l19"
+                },
+                "to": 0,
+                "startEvent": "zero",
+                "endEvent": "choice",
+                "unit": {
+                  "labelId": "l20"
+                },
+                "from": 0
+              },
+              "showEvent": "enter"
+            },
+            {
+              "id": "guesses",
+              "kind": "choice",
+              "x": 0.405,
+              "y": 0.235,
+              "width": 0.53,
+              "height": 0.46,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l21"
+                },
+                "items": [
+                  {
+                    "title": {
+                      "labelId": "l22"
+                    },
+                    "icon": "grid",
+                    "event": "v1"
+                  },
+                  {
+                    "title": {
+                      "labelId": "l2"
+                    },
+                    "icon": "search",
+                    "event": "v2"
+                  }
+                ],
+                "selectedIndex": 0,
+                "selectionEvent": "pick"
+              },
+              "showEvent": "choice"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": null
+        },
+        {
+          "id": "s6",
+          "beatId": "b6",
+          "durationFrames": 540,
+          "intent": "手机试扫再次失败。审阅者指向样张，排查便签写明先改入口以及原因；配色排到后面。 排查顺序留住，转到专家和新手的估算实验。",
+          "visual": {
+            "question": "懂行的人，能讲清这个“先”",
+            "form": "process",
+            "subject": "新配色的画展样张到了审阅者手边。",
+            "action": "手机试扫再次失败。审阅者指向样张，排查便签写明先改入口以及原因；配色排到后面。",
+            "result": "知道哪一步阻断结果，才排得出先后。",
+            "continuity": "排查顺序留住，转到专家和新手的估算实验。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "scan",
+              "frame": 60
+            },
+            {
+              "id": "fail",
+              "frame": 120
+            },
+            {
+              "id": "why",
+              "frame": 210
+            },
+            {
+              "id": "first",
+              "frame": 330
+            },
+            {
+              "id": "late",
+              "frame": 420
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s6c0",
+              "start": {
+                "event": "s6.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s6.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s6c1",
+              "start": {
+                "event": "s6.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s6.why",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s6c2",
+              "start": {
+                "event": "s6.why",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s6.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "proof",
+              "kind": "identity",
+              "x": 0.29,
+              "y": 0.25,
+              "width": 0.33,
+              "height": 0.425,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l1"
+                },
+                "image": "media/proof-1.png",
+                "fit": "full"
+              },
+              "features": [
+                "stack"
+              ]
+            },
+            {
+              "id": "dead",
+              "kind": "tag",
+              "x": 0.65,
+              "y": 0.225,
+              "width": 0.29,
+              "height": 0.11,
+              "tone": "danger",
+              "data": {
+                "title": {
+                  "labelId": "l23"
+                },
+                "icon": "search"
+              },
+              "showEvent": "fail"
+            },
+            {
+              "id": "order",
+              "kind": "notebook",
+              "x": 0.645,
+              "y": 0.395,
+              "width": 0.3,
+              "height": 0.31,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l24"
+                },
+                "items": [
+                  {
+                    "label": {
+                      "labelId": "l25"
+                    },
+                    "detail": {
+                      "labelId": "l26"
+                    },
+                    "event": "first"
+                  },
+                  {
+                    "label": {
+                      "labelId": "l27"
+                    },
+                    "detail": {
+                      "labelId": "l28"
+                    },
+                    "event": "late"
+                  }
+                ]
+              },
+              "showEvent": "why"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/reader.png",
+            "x": 0.19,
+            "y": 0.78,
+            "height": 0.49,
+            "poses": [
+              {
+                "pose": "idle0",
+                "at": {
+                  "event": "s6.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "scan1",
+                "at": {
+                  "event": "s6.scan",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  96,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "pause2",
+                "at": {
+                  "event": "s6.fail",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  144,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "point3",
+                "at": {
+                  "event": "s6.why",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  192,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "idle4",
+                "at": {
+                  "event": "s6.late",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s7",
+          "beatId": "b7",
+          "durationFrames": 540,
+          "intent": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。 回到花钱的人，决定下一轮时间是否值得投入。",
+          "visual": {
+            "question": "同样答应付费，请的是谁？",
+            "form": "comparison",
+            "subject": "同一页上并排留出两个估算结果的位置。",
+            "action": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。",
+            "result": "付费的效果取决于建议来自谁。",
+            "continuity": "回到花钱的人，决定下一轮时间是否值得投入。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "expert",
+              "frame": 60
+            },
+            {
+              "id": "accurate",
+              "frame": 210
+            },
+            {
+              "id": "new",
+              "frame": 300
+            },
+            {
+              "id": "hold",
+              "frame": 420
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s7c0",
+              "start": {
+                "event": "s7.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s7.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s7c1",
+              "start": {
+                "event": "s7.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s7.accurate",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s7c2",
+              "start": {
+                "event": "s7.accurate",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s7.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "expertise",
+              "kind": "comparison",
+              "x": 0.13,
+              "y": 0.22,
+              "width": 0.74,
+              "height": 0.5,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l29"
+                },
+                "items": [
+                  {
+                    "title": {
+                      "labelId": "l30"
+                    },
+                    "value": {
+                      "labelId": "l31"
+                    },
+                    "detail": {
+                      "labelId": "l32"
+                    },
+                    "event": "expert",
+                    "icon": "search"
+                  },
+                  {
+                    "title": {
+                      "labelId": "l33"
+                    },
+                    "value": {
+                      "labelId": "l34"
+                    },
+                    "detail": {
+                      "labelId": "l35"
+                    },
+                    "event": "new",
+                    "icon": "person"
+                  }
+                ]
+              }
+            }
+          ],
+          "performance": [],
+          "poseAtlas": null
+        },
+        {
+          "id": "s8",
+          "beatId": "b8",
+          "durationFrames": 480,
+          "intent": "很快能验证的签先翻开。另一张签要占去一整轮；当先请人看的选项出现，工作时间也进了判断。 从一轮时间，转到哪些反馈反而让人多走弯路。",
+          "visual": {
+            "question": "我会把自己的时间也算进去",
+            "form": "comparison",
+            "subject": "两张工时签共用一张台面。",
+            "action": "很快能验证的签先翻开。另一张签要占去一整轮；当先请人看的选项出现，工作时间也进了判断。",
+            "result": "省下的试错时间是批评价值的一部分。",
+            "continuity": "从一轮时间，转到哪些反馈反而让人多走弯路。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "quick",
+              "frame": 30
+            },
+            {
+              "id": "long",
+              "frame": 210
+            },
+            {
+              "id": "now",
+              "frame": 330
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s8c0",
+              "start": {
+                "event": "s8.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s8.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s8c1",
+              "start": {
+                "event": "s8.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s8.long",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s8c2",
+              "start": {
+                "event": "s8.long",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s8.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "quick",
+              "kind": "identity",
+              "x": 0.09,
+              "y": 0.285,
+              "width": 0.37,
+              "height": 0.31,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l36"
+                },
+                "detail": {
+                  "labelId": "l37"
+                },
+                "eyebrow": {
+                  "labelId": "l38"
+                }
+              },
+              "features": [
+                "stack"
+              ],
+              "showEvent": "quick"
+            },
+            {
+              "id": "long",
+              "kind": "identity",
+              "x": 0.53,
+              "y": 0.285,
+              "width": 0.37,
+              "height": 0.31,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l39"
+                },
+                "detail": {
+                  "labelId": "l40"
+                },
+                "eyebrow": {
+                  "labelId": "l41"
+                }
+              },
+              "features": [
+                "stack"
+              ],
+              "showEvent": "long"
+            },
+            {
+              "id": "now",
+              "kind": "tag",
+              "x": 0.585,
+              "y": 0.63,
+              "width": 0.255,
+              "height": 0.095,
+              "tone": "accent",
+              "data": {
+                "title": {
+                  "labelId": "l42"
+                },
+                "icon": "clock"
+              },
+              "showEvent": "now"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": null
+        },
+        {
+          "id": "s9",
+          "beatId": "b9",
+          "durationFrames": 480,
+          "intent": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。 把注意力落到一条会把人带偏的具体批评上。",
+          "visual": {
+            "question": "批评也可能让人多走弯路",
+            "form": "comparison",
+            "subject": "研究汇总页先读所有比较的平均方向。",
+            "action": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。",
+            "result": "平均改善能与相当多的负向比较同时存在。",
+            "continuity": "把注意力落到一条会把人带偏的具体批评上。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "average",
+              "frame": 30
+            },
+            {
+              "id": "negative",
+              "frame": 210
+            },
+            {
+              "id": "remain",
+              "frame": 360
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s9c0",
+              "start": {
+                "event": "s9.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s9.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s9c1",
+              "start": {
+                "event": "s9.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s9.negative",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s9c2",
+              "start": {
+                "event": "s9.negative",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s9.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "outcomes",
+              "kind": "comparison",
+              "x": 0.13,
+              "y": 0.22,
+              "width": 0.74,
+              "height": 0.5,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l43"
+                },
+                "items": [
+                  {
+                    "title": {
+                      "labelId": "l44"
+                    },
+                    "value": {
+                      "labelId": "l45"
+                    },
+                    "icon": "grid",
+                    "event": "average"
+                  },
+                  {
+                    "title": {
+                      "labelId": "l46"
+                    },
+                    "value": {
+                      "labelId": "l47"
+                    },
+                    "icon": "search",
+                    "event": "negative"
+                  }
+                ]
+              }
+            }
+          ],
+          "performance": [],
+          "poseAtlas": null
+        },
+        {
+          "id": "s10",
+          "beatId": "b10",
+          "durationFrames": 480,
+          "intent": "聊天框先来一句好话，入口仍待修。数落人的第二句出来后，作者从看纸变成收手低头。 回到桌上的纸样，把评价重新指向一处可改的位置。",
+          "visual": {
+            "question": "一句话，把注意力带到哪儿？",
+            "form": "chat",
+            "subject": "作者还拿着一份报名没走通的样张。",
+            "action": "聊天框先来一句好话，入口仍待修。数落人的第二句出来后，作者从看纸变成收手低头。",
+            "result": "注意力离开手头的事，具体问题被搁置。",
+            "continuity": "回到桌上的纸样，把评价重新指向一处可改的位置。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "praise",
+              "frame": 30
+            },
+            {
+              "id": "personal",
+              "frame": 180
+            },
+            {
+              "id": "withdraw",
+              "frame": 270
+            },
+            {
+              "id": "return",
+              "frame": 390
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s10c0",
+              "start": {
+                "event": "s10.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s10.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s10c1",
+              "start": {
+                "event": "s10.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s10.personal",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s10c2",
+              "start": {
+                "event": "s10.personal",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s10.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "words",
+              "kind": "chat",
+              "x": 0.32,
+              "y": 0.23,
+              "width": 0.57,
+              "height": 0.43,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l48"
+                },
+                "visibleRows": 2,
+                "items": [
+                  {
+                    "side": "incoming",
+                    "text": {
+                      "labelId": "l49"
+                    },
+                    "event": "praise"
+                  },
+                  {
+                    "side": "incoming",
+                    "text": {
+                      "labelId": "l50"
+                    },
+                    "event": "personal"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "pending",
+              "kind": "tag",
+              "x": 0.4,
+              "y": 0.69,
+              "width": 0.3,
+              "height": 0.092,
+              "tone": "danger",
+              "data": {
+                "title": {
+                  "labelId": "l51"
+                },
+                "icon": "paper"
+              },
+              "showEvent": "praise"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/maker.png",
+            "x": 0.19,
+            "y": 0.78,
+            "height": 0.51,
+            "poses": [
+              {
+                "pose": "watch0",
+                "at": {
+                  "event": "s10.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "idle1",
+                "at": {
+                  "event": "s10.praise",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "pause2",
+                "at": {
+                  "event": "s10.personal",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  144,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "watch3",
+                "at": {
+                  "event": "s10.return",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s11",
+          "beatId": "b11",
+          "durationFrames": 600,
+          "intent": "反馈写出位置和依据，制作者拿起手机测试换了新码的样张。成功状态在扫码后出现，末态留给阅读。 同一份修订样张交给印前台，延续成功状态。",
+          "visual": {
+            "question": "一句批评，可以这样验",
+            "form": "process",
+            "subject": "作者带着有依据的批注回到样张。",
+            "action": "反馈写出位置和依据，制作者拿起手机测试换了新码的样张。成功状态在扫码后出现，末态留给阅读。",
+            "result": "批评给了一项能复试的修改。",
+            "continuity": "同一份修订样张交给印前台，延续成功状态。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "where",
+              "frame": 30
+            },
+            {
+              "id": "why",
+              "frame": 150
+            },
+            {
+              "id": "change",
+              "frame": 300
+            },
+            {
+              "id": "scan",
+              "frame": 390
+            },
+            {
+              "id": "open",
+              "frame": 450
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s11c0",
+              "start": {
+                "event": "s11.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s11.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s11c1",
+              "start": {
+                "event": "s11.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s11.change",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s11c2",
+              "start": {
+                "event": "s11.change",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s11.open",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s11c3",
+              "start": {
+                "event": "s11.open",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s11.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "previous",
+              "kind": "identity",
+              "x": 0.29,
+              "y": 0.25,
+              "width": 0.33,
+              "height": 0.425,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l1"
+                },
+                "image": "media/proof-1.png",
+                "fit": "full"
+              },
+              "features": [
+                "stack"
+              ]
+            },
+            {
+              "id": "fixed",
+              "kind": "identity",
+              "x": 0.29,
+              "y": 0.25,
+              "width": 0.33,
+              "height": 0.425,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l1"
+                },
+                "image": "media/proof-2.png",
+                "fit": "full"
+              },
+              "features": [
+                "stack"
+              ],
+              "showEvent": "change"
+            },
+            {
+              "id": "new-code",
+              "kind": "tag",
+              "x": 0.35,
+              "y": 0.695,
+              "width": 0.205,
+              "height": 0.075,
+              "tone": "accent",
+              "data": {
+                "title": {
+                  "labelId": "l52"
+                },
+                "icon": "check"
+              },
+              "showEvent": "change"
+            },
+            {
+              "id": "fix",
+              "kind": "notebook",
+              "x": 0.645,
+              "y": 0.21,
+              "width": 0.31,
+              "height": 0.31,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l53"
+                },
+                "items": [
+                  {
+                    "label": {
+                      "labelId": "l54"
+                    },
+                    "detail": {
+                      "labelId": "l55"
+                    },
+                    "event": "where"
+                  },
+                  {
+                    "label": {
+                      "labelId": "l56"
+                    },
+                    "detail": {
+                      "labelId": "l57"
+                    },
+                    "event": "why"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "open",
+              "kind": "action",
+              "x": 0.65,
+              "y": 0.55,
+              "width": 0.295,
+              "height": 0.2,
+              "tone": "accent",
+              "data": {
+                "title": {
+                  "labelId": "l58"
+                },
+                "label": {
+                  "labelId": "l59"
+                },
+                "button": {
+                  "labelId": "l60"
+                },
+                "detail": {
+                  "labelId": "l61"
+                },
+                "startEvent": "open"
+              },
+              "showEvent": "change"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/maker.png",
+            "x": 0.19,
+            "y": 0.78,
+            "height": 0.5,
+            "poses": [
+              {
+                "pose": "watch0",
+                "at": {
+                  "event": "s11.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "point1",
+                "at": {
+                  "event": "s11.where",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  192,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "idle2",
+                "at": {
+                  "event": "s11.change",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "scan3",
+                "at": {
+                  "event": "s11.scan",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  96,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "ok4",
+                "at": {
+                  "event": "s11.open",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  240,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "s12",
+          "beatId": "b12",
+          "durationFrames": 480,
+          "intent": "同一份样张从作者手边移到待印位置，纸签盖上试扫通过。结尾停在能直接使用的样张上。 保持通过状态，音乐收尾。",
+          "visual": {
+            "question": "趁事情还改得动",
+            "form": "scene",
+            "subject": "修订样张回到开场的印前台。",
+            "action": "同一份样张从作者手边移到待印位置，纸签盖上试扫通过。结尾停在能直接使用的样张上。",
+            "result": "事情仍可改动时，一句具体的批评最有用。",
+            "continuity": "保持通过状态，音乐收尾。"
+          },
+          "scene": "scenes.canvas.v1",
+          "params": {},
+          "events": [
+            {
+              "id": "ready",
+              "frame": 60
+            },
+            {
+              "id": "pass",
+              "frame": 150
+            },
+            {
+              "id": "free",
+              "frame": 270
+            }
+          ],
+          "objects": [],
+          "cues": [
+            {
+              "cueId": "s12c0",
+              "start": {
+                "event": "s12.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s12.exit",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s12c1",
+              "start": {
+                "event": "s12.enter",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s12.free",
+                "offsetFrames": 0
+              }
+            },
+            {
+              "cueId": "s12c2",
+              "start": {
+                "event": "s12.free",
+                "offsetFrames": 0
+              },
+              "end": {
+                "event": "s12.exit",
+                "offsetFrames": 0
+              }
+            }
+          ],
+          "components": [
+            {
+              "id": "approved",
+              "kind": "identity",
+              "x": 0.34,
+              "y": 0.22,
+              "width": 0.38,
+              "height": 0.48,
+              "tone": "gold",
+              "data": {
+                "title": {
+                  "labelId": "l1"
+                },
+                "image": "media/proof-2.png",
+                "fit": "full"
+              },
+              "features": [
+                "stack"
+              ]
+            },
+            {
+              "id": "ok",
+              "kind": "tag",
+              "x": 0.69,
+              "y": 0.46,
+              "width": 0.245,
+              "height": 0.11,
+              "tone": "accent",
+              "data": {
+                "title": {
+                  "labelId": "l62"
+                },
+                "icon": "check"
+              },
+              "showEvent": "pass"
+            }
+          ],
+          "performance": [],
+          "poseAtlas": {
+            "file": "media/maker.png",
+            "x": 0.17,
+            "y": 0.78,
+            "height": 0.47,
+            "poses": [
+              {
+                "pose": "idle0",
+                "at": {
+                  "event": "s12.enter",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  0,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "watch1",
+                "at": {
+                  "event": "s12.ready",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  48,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "pose": "ok2",
+                "at": {
+                  "event": "s12.pass",
+                  "offsetFrames": 0
+                },
+                "sourceRect": [
+                  240,
+                  0,
+                  48,
+                  48
+                ],
+                "offset": [
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "progress": null
+    },
+    "production-plan.json": {
+      "schemaVersion": 1,
+      "renderBackend": "canvas",
+      "id": "paid-critique-production",
+      "title": "有些批评，值得专门花钱买",
+      "output": {
+        "fps": 60,
+        "width": 1920,
+        "height": 1080,
+        "nativeWidth": 320,
+        "nativeHeight": 180
+      },
+      "style": "style.pixel-editorial.v1",
+      "seed": 134,
+      "audioMode": "sfx-only",
+      "shots": [
+        {
+          "id": "s1",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s2",
+          "actor": null,
+          "objects": [],
+          "motions": [
+            {
+              "id": "m1",
+              "recipe": "motion.component-handoff.v1",
+              "target": "scene",
+              "start": {
+                "event": "s2.enter",
+                "offsetFrames": 0
+              },
+              "durationFrames": 30,
+              "params": {
+                "mode": "match",
+                "roomReveal": "left",
+                "pairs": [
+                  {
+                    "from": "proof",
+                    "to": "proof"
+                  }
+                ]
+              }
+            }
+          ],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s3",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/review-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s4",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s5",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s6",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s7",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/review-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s8",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s9",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/review-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s10",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s11",
+          "actor": null,
+          "objects": [],
+          "motions": [],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        },
+        {
+          "id": "s12",
+          "actor": null,
+          "objects": [],
+          "motions": [
+            {
+              "id": "m1",
+              "recipe": "motion.component-handoff.v1",
+              "target": "scene",
+              "start": {
+                "event": "s12.enter",
+                "offsetFrames": 0
+              },
+              "durationFrames": 30,
+              "params": {
+                "mode": "match",
+                "roomReveal": "left",
+                "pairs": [
+                  {
+                    "from": "fixed",
+                    "to": "approved"
+                  }
+                ]
+              }
+            }
+          ],
+          "background": {
+            "file": "media/print-room.png",
+            "kind": "image",
+            "fit": "cover",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "dim": 0,
+            "trimStartSeconds": 0,
+            "shortage": "error"
+          },
+          "replacement": null
+        }
+      ],
+      "text": [
+        {
+          "cueId": "s1c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s1c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s1c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s2c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s2c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s2c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s3c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s3c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s3c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s3c3",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s4c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s4c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s4c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s5c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s5c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s5c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s6c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s6c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s6c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s7c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s7c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s7c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s8c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s8c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s8c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s9c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s9c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s9c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s10c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s10c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s10c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s11c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s11c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s11c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s11c3",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s12c0",
+          "role": "title",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s12c1",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        },
+        {
+          "cueId": "s12c2",
+          "role": "subtitle",
+          "accent": null,
+          "richText": null,
+          "x": null,
+          "y": null
+        }
+      ],
+      "audio": [
+        {
+          "id": "s1fx1",
+          "sound": "synth.click.v1",
+          "file": null,
+          "at": {
+            "event": "s1.scan",
+            "offsetFrames": 0
+          },
+          "level": 0.3,
+          "x": 0.31,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s1fx2",
+          "sound": "synth.blip.v1",
+          "file": null,
+          "at": {
+            "event": "s1.bad",
+            "offsetFrames": 0
+          },
+          "level": 0.29,
+          "x": 0.72,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s1fx3",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s1.later",
+            "offsetFrames": 0
+          },
+          "level": 0.25,
+          "x": 0.78,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s2fx1",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s2.spot",
+            "offsetFrames": 0
+          },
+          "level": 0.3,
+          "x": 0.73,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s3fx1",
+          "sound": "synth.click.v1",
+          "file": null,
+          "at": {
+            "event": "s3.gEnd",
+            "offsetFrames": 0
+          },
+          "level": 0.22,
+          "x": 0.47,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s3fx2",
+          "sound": "synth.bell.v1",
+          "file": null,
+          "at": {
+            "event": "s3.rEnd",
+            "offsetFrames": 0
+          },
+          "level": 0.25,
+          "x": 0.62,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s4fx1",
+          "sound": "synth.click.v1",
+          "file": null,
+          "at": {
+            "event": "s4.ask",
+            "offsetFrames": 0
+          },
+          "level": 0.26,
+          "x": 0.62,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s4fx2",
+          "sound": "synth.pop.v1",
+          "file": null,
+          "at": {
+            "event": "s4.reply",
+            "offsetFrames": 0
+          },
+          "level": 0.34,
+          "x": 0.75,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s5fx1",
+          "sound": "synth.click.v1",
+          "file": null,
+          "at": {
+            "event": "s5.pick",
+            "offsetFrames": 0
+          },
+          "level": 0.29,
+          "x": 0.55,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s6fx1",
+          "sound": "synth.blip.v1",
+          "file": null,
+          "at": {
+            "event": "s6.fail",
+            "offsetFrames": 0
+          },
+          "level": 0.27,
+          "x": 0.7,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s6fx2",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s6.first",
+            "offsetFrames": 0
+          },
+          "level": 0.34,
+          "x": 0.67,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s7fx1",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s7.expert",
+            "offsetFrames": 0
+          },
+          "level": 0.3,
+          "x": 0.33,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s7fx2",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s7.new",
+            "offsetFrames": 0
+          },
+          "level": 0.3,
+          "x": 0.66,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s8fx1",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s8.quick",
+            "offsetFrames": 0
+          },
+          "level": 0.24,
+          "x": 0.3,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s8fx2",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s8.long",
+            "offsetFrames": 0
+          },
+          "level": 0.26,
+          "x": 0.69,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s9fx1",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s9.average",
+            "offsetFrames": 0
+          },
+          "level": 0.23,
+          "x": 0.33,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s9fx2",
+          "sound": "synth.click.v1",
+          "file": null,
+          "at": {
+            "event": "s9.negative",
+            "offsetFrames": 0
+          },
+          "level": 0.32,
+          "x": 0.67,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s10fx1",
+          "sound": "synth.pop.v1",
+          "file": null,
+          "at": {
+            "event": "s10.praise",
+            "offsetFrames": 0
+          },
+          "level": 0.24,
+          "x": 0.48,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s10fx2",
+          "sound": "synth.blip.v1",
+          "file": null,
+          "at": {
+            "event": "s10.personal",
+            "offsetFrames": 0
+          },
+          "level": 0.25,
+          "x": 0.56,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s11fx1",
+          "sound": "synth.paper-slide.v1",
+          "file": null,
+          "at": {
+            "event": "s11.where",
+            "offsetFrames": 0
+          },
+          "level": 0.25,
+          "x": 0.68,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s11fx2",
+          "sound": "synth.click.v1",
+          "file": null,
+          "at": {
+            "event": "s11.scan",
+            "offsetFrames": 0
+          },
+          "level": 0.28,
+          "x": 0.32,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s11fx3",
+          "sound": "synth.bell.v1",
+          "file": null,
+          "at": {
+            "event": "s11.open",
+            "offsetFrames": 0
+          },
+          "level": 0.36,
+          "x": 0.77,
+          "variant": 0,
+          "params": null,
+          "align": null
+        },
+        {
+          "id": "s12fx1",
+          "sound": "synth.bell.v1",
+          "file": null,
+          "at": {
+            "event": "s12.pass",
+            "offsetFrames": 0
+          },
+          "level": 0.33,
+          "x": 0.73,
+          "variant": 0,
+          "params": null,
+          "align": null
+        }
+      ],
+      "narration": [],
+      "bgm": {
+        "id": "warm-score",
+        "file": "media/warm.wav",
+        "at": {
+          "event": "s1.enter",
+          "offsetFrames": 0
+        },
+        "end": {
+          "event": "s12.exit",
+          "offsetFrames": 0
+        },
+        "gain": 0.65,
+        "loop": true,
+        "trimStartSeconds": 0,
+        "fadeInFrames": 0,
+        "fadeOutFrames": 72,
+        "speechDuck": 0.25,
+        "title": "暖光",
+        "artist": "本仓库 BGM 系统",
+        "sourceUrl": "",
+        "licenseUrl": "",
+        "changes": ""
+      },
+      "speechDuck": 0.28,
+      "masterGain": 1.55
+    }
+  },
+  "inputHash": "dabfbd055f9a6d3929532ff385999c7c6c2e8ea9b954f23046b94a2b00822d9c"
+}

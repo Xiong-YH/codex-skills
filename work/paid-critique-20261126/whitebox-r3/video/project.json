@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "renderBackend": "canvas",
+  "title": "有些批评，值得专门花钱买",
+  "style": "style.pixel-editorial.v1",
+  "seed": 134,
+  "audioMode": "sfx-only",
+  "authoringMode": "director",
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "nativeWidth": 320,
+  "nativeHeight": 180
+}

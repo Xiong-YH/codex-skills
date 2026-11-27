@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "video": "exports/paid-critique-whitebox.mp4",
+  "sha256": "c07fb5bbfdccf364e4cc515c1681b2458fdac656d564703037621db26eba8b7c",
+  "projectSha256": "ef0496463472fb692700c315c9ced8a4ec6b5e136074c5358f8b73c88e803686",
+  "streamChecks": {
+    "codec": "H.264 / AAC",
+    "fps": 24,
+    "frames": 4366,
+    "width": 1280,
+    "height": 720,
+    "duration": 181.916667,
+    "fullDecode": "passed",
+    "integratedLUFS": -17.1,
+    "truePeakDb": -1.1
+  },
+  "playback": {
+    "ended": true,
+    "rate": 1,
+    "played": [
+      [
+        0,
+        181.916667
+      ]
+    ],
+    "chapters": [
+      "卡住的小球",
+      "到了嘴边",
+      "两个人的位置",
+      "把话说明白",
+      "空着的杯子",
+      "修错了地方",
+      "哪一处得先改",
+      "同样答应付费",
+      "把一轮时间也算进去",
+      "并非每次都变好",
+      "目光移开了",
+      "让意见经得起复试",
+      "带走哪一句",
+      "趁还改得动"
+    ],
+    "error": null,
+    "quality": 4378
+  },
+  "sourceChecks": {
+    "contiguousCaptions": 60,
+    "sourceMatchesSRT": true,
+    "scoreReadback": [
+      "6.2 分",
+      "7.7 分"
+    ]
+  },
+  "visualChecks": [
+    "抽查全部镜头的构图、字幕和数值对照。",
+    "从编码后的视频复核小球受阻、挪杯、调平与入杯四组关键帧。"
+  ],
+  "playbackMethod": "本地逐镜页浏览器自动跳转及 1 倍速整片连播。"
+}

@@ -1,0 +1,17 @@
+"""Build a local navigation page from the same shot timings as the MP4."""
+from pathlib import Path
+import json, html
+root=Path(__file__).resolve().parents[1]
+f=json.loads((root/'白模工程.json').read_text())
+def tc(fr):
+    sec=int(fr/f['fps'])
+    return f'{sec//60:02d}:{sec%60:02d}'
+buttons=''.join(f'<button type="button" data-idx="{i}" data-start="{s["start"]/f["fps"]:.6f}"><time>{tc(s["start"])}</time><span>{html.escape(s["title"])}</span></button>' for i,s in enumerate(f['shots']))
+page='''<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>有些批评，值得专门花钱买 · 白模审看</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#232823;font:16px/1.6 -apple-system,"PingFang SC",sans-serif}main{max-width:1590px;margin:auto;padding:36px clamp(18px,4vw,80px)}header{display:flex;align-items:baseline;gap:22px;border-bottom:1px solid #b7bdae;margin-bottom:27px}h1{font:600 clamp(24px,3vw,42px)/1.4 "Songti SC",serif;margin:0 0 15px}header span,time{color:#636b60;font-variant-numeric:tabular-nums}section{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,250px);gap:26px}video{display:block;width:100%;aspect-ratio:16/9;background:#252923}nav{max-height:min(61vw,615px);overflow:auto}nav h2{font-size:15px;margin:0 0 9px}button{width:100%;text-align:left;display:flex;align-items:baseline;gap:14px;padding:8px;border:0;cursor:pointer;background:transparent;font:inherit;color:inherit;border-top:1px solid #d0d5c8}button[aria-current=true]{background:#eaded2;box-shadow:inset 3px 0 #a94734}button:hover{background:#e4e6db}time{font-size:.84em}h2{font:600 23px "Songti SC",serif}#copy{max-width:55em;color:#4e574f}a{color:#8f3e2f}details{margin:24px 0 0}summary{cursor:pointer}details p{margin:6px 0}@media(max-width:800px){section{display:block}header{display:block}header span{display:block;margin-bottom:8px}nav{max-height:320px;margin:24px 0}main{padding:18px 14px}}
+</style><main><header><h1>有些批评，值得专门花钱买</h1><span>动态白模 · 普通话临时旁白</span></header><section><div><video controls playsinline preload="metadata" poster="exports/poster.jpg" src="exports/paid-critique-whitebox.mp4"></video><h2 id="current"></h2><p id="copy"></p></div><nav aria-label="按镜头跳转"><h2>镜头</h2>BUTTONS</nav></section><details><summary>研究出处</summary><p>两种视角如何给分。<a href="https://doi.org/10.1037/pspi0000393">Abi-Esber 等（2022），实验 1</a></p><p>预先承诺付费与估算准确度。<a href="https://doi.org/10.1002/bdm.468">Sniezek 等（2004）</a></p><p>反馈干预的平均效果和差异。<a href="https://doi.org/10.1037/0033-2909.119.2.254">Kluger 与 DeNisi（1996）</a></p></details></main><script>
+const shots=SHOTS;const video=document.querySelector('video');const buttons=[...document.querySelectorAll('button')];let selected=-1;
+function sync(t){let i=buttons.findLastIndex(b=>+b.dataset.start<=t+0.00001);i=Math.max(i,0);if(i===selected)return;selected=i;buttons.forEach((b,n)=>b.setAttribute('aria-current',String(n===i)));document.querySelector('#current').textContent=shots[i].title;document.querySelector('#copy').textContent=shots[i].cues.map(c=>c.text).join('')}
+buttons.forEach(b=>b.onclick=()=>{video.currentTime=Number(b.dataset.start);sync(video.currentTime);video.play().catch(()=>{})});video.addEventListener('timeupdate',()=>sync(video.currentTime));video.addEventListener('seeked',()=>sync(video.currentTime));sync(0);</script></html>'''
+(root/'逐镜审看.html').write_text(page.replace('BUTTONS',buttons).replace('SHOTS',json.dumps(f['shots'],ensure_ascii=False).replace('<','\\u003c')))

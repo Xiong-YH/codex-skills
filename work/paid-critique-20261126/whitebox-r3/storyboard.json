@@ -1,0 +1,5057 @@
+{
+  "schemaVersion": 1,
+  "shots": [
+    {
+      "id": "s1",
+      "beatId": "b1",
+      "durationFrames": 450,
+      "intent": "纸样从左边上桌，手握手机进画，对准报名码。扫描线走完才出现叉号。手机退出后，另三张印样陆续压上来。 同一张画展样张移到审阅者手边。",
+      "visual": {
+        "question": "有些批评，值得专门花钱买。",
+        "form": "scene",
+        "subject": "印前工作台上只有一张待印的画展海报。",
+        "action": "纸样从左边上桌，手握手机进画，对准报名码。扫描线走完才出现叉号。手机退出后，另三张印样陆续压上来。",
+        "result": "提前试出一个错，能省下后面的返工。",
+        "continuity": "同一张画展样张移到审阅者手边。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "scan",
+          "frame": 60
+        },
+        {
+          "id": "bad",
+          "frame": 120
+        },
+        {
+          "id": "today",
+          "frame": 210
+        },
+        {
+          "id": "later",
+          "frame": 330
+        }
+      ],
+      "components": [
+        {
+          "id": "phone",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.26,
+          "width": 0.3,
+          "height": 0.29,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l2"
+            },
+            "label": {
+              "labelId": "l3"
+            },
+            "button": {
+              "labelId": "l4"
+            },
+            "detail": {
+              "labelId": "l5"
+            },
+            "startEvent": "bad"
+          },
+          "showEvent": "scan"
+        },
+        {
+          "id": "run",
+          "kind": "tray",
+          "x": 0.66,
+          "y": 0.58,
+          "width": 0.27,
+          "height": 0.165,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l6"
+            },
+            "items": [
+              {
+                "event": "today"
+              },
+              {
+                "event": "later"
+              }
+            ]
+          },
+          "showEvent": "today"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s1c0",
+          "start": {
+            "event": "s1.enter"
+          },
+          "end": {
+            "event": "s1.exit"
+          }
+        },
+        {
+          "cueId": "s1c1",
+          "start": {
+            "event": "s1.enter"
+          },
+          "end": {
+            "event": "s1.today"
+          }
+        },
+        {
+          "cueId": "s1c2",
+          "start": {
+            "event": "s1.today"
+          },
+          "end": {
+            "event": "s1.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/contact-s1.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step1",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 4
+            },
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step2",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 8
+            },
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step3",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 12
+            },
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step4",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 16
+            },
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step5",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 20
+            },
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step6",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 24
+            },
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step7",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 32
+            },
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step8",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 36
+            },
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step9",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 40
+            },
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step10",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 44
+            },
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step11",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 48
+            },
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step12",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 52
+            },
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step13",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 56
+            },
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step14",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 60
+            },
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step15",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 64
+            },
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step16",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 68
+            },
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step17",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 72
+            },
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step18",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 76
+            },
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step19",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 80
+            },
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step20",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 84
+            },
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step21",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 88
+            },
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step22",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 92
+            },
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step23",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 96
+            },
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step24",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 100
+            },
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step25",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 104
+            },
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step26",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 108
+            },
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step27",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 112
+            },
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step28",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 116
+            },
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step29",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 120
+            },
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step30",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 212
+            },
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step31",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 216
+            },
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step32",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 220
+            },
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step33",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 224
+            },
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step34",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 228
+            },
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step35",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 232
+            },
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step36",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 236
+            },
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step37",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 240
+            },
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step38",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 244
+            },
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step39",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 248
+            },
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step40",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 252
+            },
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step41",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 256
+            },
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step42",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 260
+            },
+            "sourceRect": [
+              396,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step43",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 264
+            },
+            "sourceRect": [
+              594,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step44",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 268
+            },
+            "sourceRect": [
+              792,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step45",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 272
+            },
+            "sourceRect": [
+              990,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step46",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 276
+            },
+            "sourceRect": [
+              1188,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step47",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 280
+            },
+            "sourceRect": [
+              1386,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step48",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 284
+            },
+            "sourceRect": [
+              0,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step49",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 288
+            },
+            "sourceRect": [
+              198,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step50",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 292
+            },
+            "sourceRect": [
+              396,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step51",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 296
+            },
+            "sourceRect": [
+              594,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step52",
+            "at": {
+              "event": "s1.enter",
+              "offsetFrames": 300
+            },
+            "sourceRect": [
+              792,
+              720,
+              198,
+              120
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "beatId": "b2",
+      "durationFrames": 480,
+      "intent": "审阅者往纸样靠近，指向报名入口；临开口手收回来，人也退了半步，意见停在草稿里。 保留对方是否想听这个疑问，切到两组人的评分。",
+      "visual": {
+        "question": "看出了错，为什么没开口？",
+        "form": "scene",
+        "subject": "审阅者接过同一份纸样。",
+        "action": "审阅者往纸样靠近，指向报名入口；临开口手收回来，人也退了半步，意见停在草稿里。",
+        "result": "看出问题和愿意开口，各有成本。",
+        "continuity": "保留对方是否想听这个疑问，切到两组人的评分。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "look",
+          "frame": 60
+        },
+        {
+          "id": "spot",
+          "frame": 150
+        },
+        {
+          "id": "hold",
+          "frame": 270
+        },
+        {
+          "id": "silent",
+          "frame": 390
+        }
+      ],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.32,
+          "y": 0.27,
+          "width": 0.32,
+          "height": 0.415,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l1"
+            },
+            "image": "media/proof-0.png",
+            "fit": "full"
+          },
+          "features": [
+            "stack"
+          ],
+          "entryFrom": [
+            0.12,
+            0.29
+          ]
+        },
+        {
+          "id": "draft",
+          "kind": "identity",
+          "x": 0.655,
+          "y": 0.265,
+          "width": 0.29,
+          "height": 0.275,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l7"
+            },
+            "detail": {
+              "labelId": "l8"
+            },
+            "eyebrow": {
+              "labelId": "l9"
+            }
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "spot"
+        },
+        {
+          "id": "unsent",
+          "kind": "tag",
+          "x": 0.68,
+          "y": 0.58,
+          "width": 0.23,
+          "height": 0.095,
+          "tone": "secondary",
+          "data": {
+            "title": {
+              "labelId": "l10"
+            },
+            "icon": "chat"
+          },
+          "showEvent": "hold"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s2c0",
+          "start": {
+            "event": "s2.enter"
+          },
+          "end": {
+            "event": "s2.exit"
+          }
+        },
+        {
+          "cueId": "s2c1",
+          "start": {
+            "event": "s2.enter"
+          },
+          "end": {
+            "event": "s2.hold"
+          }
+        },
+        {
+          "cueId": "s2c2",
+          "start": {
+            "event": "s2.hold"
+          },
+          "end": {
+            "event": "s2.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.217,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s2.enter"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "scan1",
+            "at": {
+              "event": "s2.look"
+            },
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "point2",
+            "at": {
+              "event": "s2.spot"
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause3",
+            "at": {
+              "event": "s2.hold"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "beatId": "b3",
+      "durationFrames": 540,
+      "intent": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。 带着这份落差，回到能明说来意的委托。",
+      "visual": {
+        "question": "有多想听到提醒？",
+        "form": "bars",
+        "subject": "先看同一把十分尺。",
+        "action": "第一根条从零伸到 6.2，停住供读。换到被提醒的人，第二根才从同一零点到 7.7。",
+        "result": "自己想听的程度高于对方的估计。",
+        "continuity": "带着这份落差，回到能明说来意的委托。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "giver",
+          "frame": 60
+        },
+        {
+          "id": "gEnd",
+          "frame": 90
+        },
+        {
+          "id": "swap",
+          "frame": 180
+        },
+        {
+          "id": "recv",
+          "frame": 210
+        },
+        {
+          "id": "rEnd",
+          "frame": 270
+        },
+        {
+          "id": "gap",
+          "frame": 360
+        }
+      ],
+      "components": [
+        {
+          "id": "scale",
+          "kind": "bars",
+          "x": 0.16,
+          "y": 0.23,
+          "width": 0.68,
+          "height": 0.48,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l11"
+            },
+            "max": 10,
+            "unit": {
+              "labelId": "l12"
+            },
+            "items": [
+              {
+                "label": {
+                  "labelId": "l13"
+                },
+                "value": 6.2,
+                "event": "giver",
+                "endEvent": "gEnd"
+              },
+              {
+                "label": {
+                  "labelId": "l14"
+                },
+                "value": 7.7,
+                "event": "recv",
+                "endEvent": "rEnd"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s3c0",
+          "start": {
+            "event": "s3.enter"
+          },
+          "end": {
+            "event": "s3.exit"
+          }
+        },
+        {
+          "cueId": "s3c1",
+          "start": {
+            "event": "s3.enter"
+          },
+          "end": {
+            "event": "s3.swap"
+          }
+        },
+        {
+          "cueId": "s3c2",
+          "start": {
+            "event": "s3.swap"
+          },
+          "end": {
+            "event": "s3.gap"
+          }
+        },
+        {
+          "cueId": "s3c3",
+          "start": {
+            "event": "s3.gap"
+          },
+          "end": {
+            "event": "s3.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "beatId": "b4",
+      "durationFrames": 450,
+      "intent": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。 把回复里的报名入口带进实际试错。",
+      "visual": {
+        "question": "把来意写在委托单上",
+        "form": "chat",
+        "subject": "审阅者面对一张已约工时的委托单。",
+        "action": "委托人先说明已约审阅工时，再发出请挑问题的请求；审阅者伸手答复，原先的草稿成为一条发出的意见。",
+        "result": "费用支付了时间，委托消除了开口时的一层猜测。",
+        "continuity": "把回复里的报名入口带进实际试错。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "paid",
+          "frame": 60
+        },
+        {
+          "id": "ask",
+          "frame": 210
+        },
+        {
+          "id": "sent",
+          "frame": 270
+        },
+        {
+          "id": "reply",
+          "frame": 360
+        }
+      ],
+      "components": [
+        {
+          "id": "talk",
+          "kind": "chat",
+          "x": 0.31,
+          "y": 0.22,
+          "width": 0.62,
+          "height": 0.46,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l15"
+            },
+            "visibleRows": 3,
+            "items": [
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l16"
+                },
+                "event": "paid"
+              },
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l17"
+                },
+                "event": "ask"
+              },
+              {
+                "side": "outgoing",
+                "text": {
+                  "labelId": "l18"
+                },
+                "event": "reply"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s4c0",
+          "start": {
+            "event": "s4.enter"
+          },
+          "end": {
+            "event": "s4.exit"
+          }
+        },
+        {
+          "cueId": "s4c1",
+          "start": {
+            "event": "s4.enter"
+          },
+          "end": {
+            "event": "s4.ask"
+          }
+        },
+        {
+          "cueId": "s4c2",
+          "start": {
+            "event": "s4.ask"
+          },
+          "end": {
+            "event": "s4.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.18,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "at": {
+              "event": "s4.enter"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "watch1",
+            "at": {
+              "event": "s4.paid"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s4.ask"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "point3",
+            "at": {
+              "event": "s4.sent"
+            },
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "ok4",
+            "at": {
+              "event": "s4.reply"
+            },
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "beatId": "b5",
+      "durationFrames": 450,
+      "intent": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。 接住选中的配色，展示改过的海报。",
+      "visual": {
+        "question": "零报名，错在哪一步？",
+        "form": "choice",
+        "subject": "工作台上看见的是零份报名，旁边放着两个待查项。",
+        "action": "报名数锁在零。两张候选纸签依次出现，先勾中海报配色，报名入口还没动。",
+        "result": "从零报名本身看不出原因。",
+        "continuity": "接住选中的配色，展示改过的海报。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "zero",
+          "frame": 30
+        },
+        {
+          "id": "choice",
+          "frame": 180
+        },
+        {
+          "id": "v1",
+          "frame": 210
+        },
+        {
+          "id": "v2",
+          "frame": 240
+        },
+        {
+          "id": "pick",
+          "frame": 330
+        }
+      ],
+      "components": [
+        {
+          "id": "zero",
+          "kind": "metric",
+          "x": 0.065,
+          "y": 0.265,
+          "width": 0.3,
+          "height": 0.35,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l19"
+            },
+            "to": 0,
+            "startEvent": "zero",
+            "endEvent": "choice",
+            "unit": {
+              "labelId": "l20"
+            },
+            "from": 0
+          },
+          "showEvent": "enter"
+        },
+        {
+          "id": "guesses",
+          "kind": "choice",
+          "x": 0.405,
+          "y": 0.235,
+          "width": 0.53,
+          "height": 0.46,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l21"
+            },
+            "items": [
+              {
+                "title": {
+                  "labelId": "l22"
+                },
+                "icon": "grid",
+                "event": "v1"
+              },
+              {
+                "title": {
+                  "labelId": "l2"
+                },
+                "icon": "search",
+                "event": "v2"
+              }
+            ],
+            "selectedIndex": 0,
+            "selectionEvent": "pick"
+          },
+          "showEvent": "choice"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s5c0",
+          "start": {
+            "event": "s5.enter"
+          },
+          "end": {
+            "event": "s5.exit"
+          }
+        },
+        {
+          "cueId": "s5c1",
+          "start": {
+            "event": "s5.enter"
+          },
+          "end": {
+            "event": "s5.choice"
+          }
+        },
+        {
+          "cueId": "s5c2",
+          "start": {
+            "event": "s5.choice"
+          },
+          "end": {
+            "event": "s5.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "beatId": "b6",
+      "durationFrames": 510,
+      "intent": "改色的纸样沿旧样边缘滑齐，山形和报名码落回原位。同一部手机复扫，再次显示叉号。右边的修改顺序随后出现。 排查顺序留住，转到专家和新手的估算实验。",
+      "visual": {
+        "question": "懂行的人，能讲清这个“先”",
+        "form": "process",
+        "subject": "新配色的画展样张到了审阅者手边。",
+        "action": "改色的纸样沿旧样边缘滑齐，山形和报名码落回原位。同一部手机复扫，再次显示叉号。右边的修改顺序随后出现。",
+        "result": "知道哪一步阻断结果，才排得出先后。",
+        "continuity": "排查顺序留住，转到专家和新手的估算实验。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "scan",
+          "frame": 90
+        },
+        {
+          "id": "fail",
+          "frame": 150
+        },
+        {
+          "id": "why",
+          "frame": 240
+        },
+        {
+          "id": "first",
+          "frame": 330
+        },
+        {
+          "id": "late",
+          "frame": 420
+        }
+      ],
+      "components": [
+        {
+          "id": "dead",
+          "kind": "tag",
+          "x": 0.65,
+          "y": 0.225,
+          "width": 0.29,
+          "height": 0.11,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l23"
+            },
+            "icon": "search"
+          },
+          "showEvent": "fail"
+        },
+        {
+          "id": "order",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.395,
+          "width": 0.3,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l24"
+            },
+            "items": [
+              {
+                "label": {
+                  "labelId": "l25"
+                },
+                "detail": {
+                  "labelId": "l26"
+                },
+                "event": "first"
+              },
+              {
+                "label": {
+                  "labelId": "l27"
+                },
+                "detail": {
+                  "labelId": "l28"
+                },
+                "event": "late"
+              }
+            ]
+          },
+          "showEvent": "why"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s6c0",
+          "start": {
+            "event": "s6.enter"
+          },
+          "end": {
+            "event": "s6.exit"
+          }
+        },
+        {
+          "cueId": "s6c1",
+          "start": {
+            "event": "s6.enter"
+          },
+          "end": {
+            "event": "s6.why"
+          }
+        },
+        {
+          "cueId": "s6c2",
+          "start": {
+            "event": "s6.why"
+          },
+          "end": {
+            "event": "s6.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/contact-s6.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step1",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 4
+            },
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step2",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 8
+            },
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step3",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 12
+            },
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step4",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 16
+            },
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step5",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 20
+            },
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step6",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 24
+            },
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step7",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 28
+            },
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step8",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 32
+            },
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step9",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 36
+            },
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step10",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 40
+            },
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step11",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 44
+            },
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step12",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 52
+            },
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step13",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 56
+            },
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step14",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 64
+            },
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step15",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 68
+            },
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step16",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 72
+            },
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step17",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 76
+            },
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step18",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 80
+            },
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step19",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 84
+            },
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step20",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 88
+            },
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step21",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 92
+            },
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step22",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 96
+            },
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step23",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 104
+            },
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step24",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 108
+            },
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step25",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 112
+            },
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step26",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 116
+            },
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step27",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 120
+            },
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step28",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 124
+            },
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step29",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 128
+            },
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step30",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 132
+            },
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step31",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 136
+            },
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step32",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 140
+            },
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step33",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 144
+            },
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step34",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 148
+            },
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step35",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 152
+            },
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step36",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 228
+            },
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step37",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 232
+            },
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step38",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 236
+            },
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step39",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 240
+            },
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step40",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 244
+            },
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step41",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 248
+            },
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step42",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 252
+            },
+            "sourceRect": [
+              396,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step43",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 256
+            },
+            "sourceRect": [
+              594,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step44",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 260
+            },
+            "sourceRect": [
+              792,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step45",
+            "at": {
+              "event": "s6.enter",
+              "offsetFrames": 264
+            },
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "beatId": "b7",
+      "durationFrames": 510,
+      "intent": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。 回到花钱的人，决定下一轮时间是否值得投入。",
+      "visual": {
+        "question": "同样答应付费，请的是谁？",
+        "form": "comparison",
+        "subject": "同一页上并排留出两个估算结果的位置。",
+        "action": "先翻开专家卡，停在采用建议和估算更准的结果，再翻开新手卡，保留两边供读。",
+        "result": "付费的效果取决于建议来自谁。",
+        "continuity": "回到花钱的人，决定下一轮时间是否值得投入。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "expert",
+          "frame": 60
+        },
+        {
+          "id": "accurate",
+          "frame": 210
+        },
+        {
+          "id": "new",
+          "frame": 300
+        },
+        {
+          "id": "hold",
+          "frame": 420
+        }
+      ],
+      "components": [
+        {
+          "id": "expertise",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l29"
+            },
+            "items": [
+              {
+                "title": {
+                  "labelId": "l30"
+                },
+                "value": {
+                  "labelId": "l31"
+                },
+                "detail": {
+                  "labelId": "l32"
+                },
+                "event": "expert",
+                "icon": "search"
+              },
+              {
+                "title": {
+                  "labelId": "l33"
+                },
+                "value": {
+                  "labelId": "l34"
+                },
+                "detail": {
+                  "labelId": "l35"
+                },
+                "event": "new",
+                "icon": "person"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s7c0",
+          "start": {
+            "event": "s7.enter"
+          },
+          "end": {
+            "event": "s7.exit"
+          }
+        },
+        {
+          "cueId": "s7c1",
+          "start": {
+            "event": "s7.enter"
+          },
+          "end": {
+            "event": "s7.accurate"
+          }
+        },
+        {
+          "cueId": "s7c2",
+          "start": {
+            "event": "s7.accurate"
+          },
+          "end": {
+            "event": "s7.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "beatId": "b8",
+      "durationFrames": 420,
+      "intent": "短纸带在一次试验下面展开，几乎马上停住。另一条纸带要跨过更多刻度才走完。两段纸带停在同一排尺线上。 从一轮时间，转到哪些反馈反而让人多走弯路。",
+      "visual": {
+        "question": "我会把自己的时间也算进去",
+        "form": "comparison",
+        "subject": "两张工时签共用一张台面。",
+        "action": "短纸带在一次试验下面展开，几乎马上停住。另一条纸带要跨过更多刻度才走完。两段纸带停在同一排尺线上。",
+        "result": "省下的试错时间是批评价值的一部分。",
+        "continuity": "从一轮时间，转到哪些反馈反而让人多走弯路。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "quick",
+          "frame": 30
+        },
+        {
+          "id": "long",
+          "frame": 180
+        },
+        {
+          "id": "now",
+          "frame": 300
+        }
+      ],
+      "components": [
+        {
+          "id": "quick",
+          "kind": "identity",
+          "x": 0.09,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l36"
+            },
+            "detail": {
+              "labelId": "l37"
+            },
+            "eyebrow": {
+              "labelId": "l38"
+            }
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "quick"
+        },
+        {
+          "id": "long",
+          "kind": "identity",
+          "x": 0.53,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l39"
+            },
+            "detail": {
+              "labelId": "l40"
+            },
+            "eyebrow": {
+              "labelId": "l41"
+            }
+          },
+          "features": [
+            "stack"
+          ],
+          "showEvent": "long"
+        },
+        {
+          "id": "now",
+          "kind": "tag",
+          "x": 0.585,
+          "y": 0.678,
+          "width": 0.255,
+          "height": 0.095,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l42"
+            },
+            "icon": "clock"
+          },
+          "showEvent": "now"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s8c0",
+          "start": {
+            "event": "s8.enter"
+          },
+          "end": {
+            "event": "s8.exit"
+          }
+        },
+        {
+          "cueId": "s8c1",
+          "start": {
+            "event": "s8.enter"
+          },
+          "end": {
+            "event": "s8.long"
+          }
+        },
+        {
+          "cueId": "s8c2",
+          "start": {
+            "event": "s8.long"
+          },
+          "end": {
+            "event": "s8.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/time-roll.png",
+        "x": 0.4953125,
+        "y": 0.7222222222222222,
+        "height": 0.12777777777777777,
+        "poses": [
+          {
+            "pose": "unroll0",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll1",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 32
+            },
+            "sourceRect": [
+              273,
+              0,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll2",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 36
+            },
+            "sourceRect": [
+              546,
+              0,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll3",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 40
+            },
+            "sourceRect": [
+              819,
+              0,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll4",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 44
+            },
+            "sourceRect": [
+              0,
+              23,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll5",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 48
+            },
+            "sourceRect": [
+              273,
+              23,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll6",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 52
+            },
+            "sourceRect": [
+              546,
+              23,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll7",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 56
+            },
+            "sourceRect": [
+              819,
+              23,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll8",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 60
+            },
+            "sourceRect": [
+              0,
+              46,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll9",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 64
+            },
+            "sourceRect": [
+              273,
+              46,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll10",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 68
+            },
+            "sourceRect": [
+              546,
+              46,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll11",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 188
+            },
+            "sourceRect": [
+              819,
+              46,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll12",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 192
+            },
+            "sourceRect": [
+              0,
+              69,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll13",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 196
+            },
+            "sourceRect": [
+              273,
+              69,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll14",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 200
+            },
+            "sourceRect": [
+              546,
+              69,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll15",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 204
+            },
+            "sourceRect": [
+              819,
+              69,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll16",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 208
+            },
+            "sourceRect": [
+              0,
+              92,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll17",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 212
+            },
+            "sourceRect": [
+              273,
+              92,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll18",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 216
+            },
+            "sourceRect": [
+              546,
+              92,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll19",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 220
+            },
+            "sourceRect": [
+              819,
+              92,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll20",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 224
+            },
+            "sourceRect": [
+              0,
+              115,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll21",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 228
+            },
+            "sourceRect": [
+              273,
+              115,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll22",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 232
+            },
+            "sourceRect": [
+              546,
+              115,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll23",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 236
+            },
+            "sourceRect": [
+              819,
+              115,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll24",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 240
+            },
+            "sourceRect": [
+              0,
+              138,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll25",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 244
+            },
+            "sourceRect": [
+              273,
+              138,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll26",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 248
+            },
+            "sourceRect": [
+              546,
+              138,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll27",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 252
+            },
+            "sourceRect": [
+              819,
+              138,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll28",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 256
+            },
+            "sourceRect": [
+              0,
+              161,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll29",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 260
+            },
+            "sourceRect": [
+              273,
+              161,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll30",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 264
+            },
+            "sourceRect": [
+              546,
+              161,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll31",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 268
+            },
+            "sourceRect": [
+              819,
+              161,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll32",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 272
+            },
+            "sourceRect": [
+              0,
+              184,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll33",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 276
+            },
+            "sourceRect": [
+              273,
+              184,
+              273,
+              23
+            ]
+          },
+          {
+            "pose": "unroll34",
+            "at": {
+              "event": "s8.enter",
+              "offsetFrames": 280
+            },
+            "sourceRect": [
+              546,
+              184,
+              273,
+              23
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "beatId": "b9",
+      "durationFrames": 450,
+      "intent": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。 把注意力落到一条会把人带偏的具体批评上。",
+      "visual": {
+        "question": "批评也可能让人多走弯路",
+        "form": "comparison",
+        "subject": "研究汇总页先读所有比较的平均方向。",
+        "action": "第一张纸露出总体改善，再翻开超过三分之一的负向比较；两种量分开书写。",
+        "result": "平均改善能与相当多的负向比较同时存在。",
+        "continuity": "把注意力落到一条会把人带偏的具体批评上。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "average",
+          "frame": 30
+        },
+        {
+          "id": "negative",
+          "frame": 210
+        },
+        {
+          "id": "remain",
+          "frame": 360
+        }
+      ],
+      "components": [
+        {
+          "id": "outcomes",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l43"
+            },
+            "items": [
+              {
+                "title": {
+                  "labelId": "l44"
+                },
+                "value": {
+                  "labelId": "l45"
+                },
+                "icon": "grid",
+                "event": "average"
+              },
+              {
+                "title": {
+                  "labelId": "l46"
+                },
+                "value": {
+                  "labelId": "l47"
+                },
+                "icon": "search",
+                "event": "negative"
+              }
+            ]
+          }
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s9c0",
+          "start": {
+            "event": "s9.enter"
+          },
+          "end": {
+            "event": "s9.exit"
+          }
+        },
+        {
+          "cueId": "s9c1",
+          "start": {
+            "event": "s9.enter"
+          },
+          "end": {
+            "event": "s9.negative"
+          }
+        },
+        {
+          "cueId": "s9c2",
+          "start": {
+            "event": "s9.negative"
+          },
+          "end": {
+            "event": "s9.exit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "beatId": "b10",
+      "durationFrames": 450,
+      "intent": "看到数落后，制作者收手，人也往后缩。留一拍，再抬头看向那张还没改的纸样。 回到桌上的纸样，把评价重新指向一处可改的位置。",
+      "visual": {
+        "question": "一句话，把注意力带到哪儿？",
+        "form": "chat",
+        "subject": "作者还拿着一份报名没走通的样张。",
+        "action": "看到数落后，制作者收手，人也往后缩。留一拍，再抬头看向那张还没改的纸样。",
+        "result": "注意力离开手头的事，具体问题被搁置。",
+        "continuity": "回到桌上的纸样，把评价重新指向一处可改的位置。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "praise",
+          "frame": 30
+        },
+        {
+          "id": "personal",
+          "frame": 180
+        },
+        {
+          "id": "withdraw",
+          "frame": 270
+        },
+        {
+          "id": "return",
+          "frame": 390
+        }
+      ],
+      "components": [
+        {
+          "id": "words",
+          "kind": "chat",
+          "x": 0.32,
+          "y": 0.23,
+          "width": 0.57,
+          "height": 0.43,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l48"
+            },
+            "visibleRows": 2,
+            "items": [
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l49"
+                },
+                "event": "praise"
+              },
+              {
+                "side": "incoming",
+                "text": {
+                  "labelId": "l50"
+                },
+                "event": "personal"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pending",
+          "kind": "tag",
+          "x": 0.4,
+          "y": 0.69,
+          "width": 0.3,
+          "height": 0.092,
+          "tone": "danger",
+          "data": {
+            "title": {
+              "labelId": "l51"
+            },
+            "icon": "paper"
+          },
+          "showEvent": "praise"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s10c0",
+          "start": {
+            "event": "s10.enter"
+          },
+          "end": {
+            "event": "s10.exit"
+          }
+        },
+        {
+          "cueId": "s10c1",
+          "start": {
+            "event": "s10.enter"
+          },
+          "end": {
+            "event": "s10.personal"
+          }
+        },
+        {
+          "cueId": "s10c2",
+          "start": {
+            "event": "s10.personal"
+          },
+          "end": {
+            "event": "s10.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "watch0",
+            "at": {
+              "event": "s10.enter"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "idle1",
+            "at": {
+              "event": "s10.praise"
+            },
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "pause2",
+            "at": {
+              "event": "s10.personal"
+            },
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ]
+          },
+          {
+            "pose": "watch3",
+            "at": {
+              "event": "s10.return"
+            },
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s11",
+      "beatId": "b11",
+      "durationFrames": 600,
+      "intent": "指尖先点出海报右下角的码。一只手夹住新码贴纸，拖到旧码上按实，松手退出。另一只手持手机对准同一处，扫描线走完，屏幕才显示勾号。 同一份修订样张交给印前台，延续成功状态。",
+      "visual": {
+        "question": "一句批评，可以这样验",
+        "form": "process",
+        "subject": "作者带着有依据的批注回到样张。",
+        "action": "指尖先点出海报右下角的码。一只手夹住新码贴纸，拖到旧码上按实，松手退出。另一只手持手机对准同一处，扫描线走完，屏幕才显示勾号。",
+        "result": "批评给了一项能复试的修改。",
+        "continuity": "同一份修订样张交给印前台，延续成功状态。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "where",
+          "frame": 30
+        },
+        {
+          "id": "why",
+          "frame": 150
+        },
+        {
+          "id": "change",
+          "frame": 300
+        },
+        {
+          "id": "scan",
+          "frame": 390
+        },
+        {
+          "id": "open",
+          "frame": 450
+        }
+      ],
+      "components": [
+        {
+          "id": "fix",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.21,
+          "width": 0.31,
+          "height": 0.31,
+          "tone": "gold",
+          "data": {
+            "title": {
+              "labelId": "l53"
+            },
+            "items": [
+              {
+                "label": {
+                  "labelId": "l54"
+                },
+                "detail": {
+                  "labelId": "l55"
+                },
+                "event": "where"
+              },
+              {
+                "label": {
+                  "labelId": "l56"
+                },
+                "detail": {
+                  "labelId": "l57"
+                },
+                "event": "why"
+              }
+            ]
+          }
+        },
+        {
+          "id": "open",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.55,
+          "width": 0.295,
+          "height": 0.2,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l58"
+            },
+            "label": {
+              "labelId": "l59"
+            },
+            "button": {
+              "labelId": "l60"
+            },
+            "detail": {
+              "labelId": "l61"
+            },
+            "startEvent": "open"
+          },
+          "showEvent": "change"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s11c0",
+          "start": {
+            "event": "s11.enter"
+          },
+          "end": {
+            "event": "s11.exit"
+          }
+        },
+        {
+          "cueId": "s11c1",
+          "start": {
+            "event": "s11.enter"
+          },
+          "end": {
+            "event": "s11.change"
+          }
+        },
+        {
+          "cueId": "s11c2",
+          "start": {
+            "event": "s11.change"
+          },
+          "end": {
+            "event": "s11.open"
+          }
+        },
+        {
+          "cueId": "s11c3",
+          "start": {
+            "event": "s11.open"
+          },
+          "end": {
+            "event": "s11.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/contact-s11.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step1",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 24
+            },
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step2",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 28
+            },
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step3",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 32
+            },
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step4",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 36
+            },
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step5",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 40
+            },
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step6",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 44
+            },
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step7",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 48
+            },
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step8",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 52
+            },
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step9",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 100
+            },
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step10",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 104
+            },
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step11",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 108
+            },
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step12",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 112
+            },
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step13",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 116
+            },
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step14",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 120
+            },
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step15",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 124
+            },
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step16",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 128
+            },
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step17",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 188
+            },
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step18",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 192
+            },
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step19",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 196
+            },
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step20",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 200
+            },
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step21",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 204
+            },
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step22",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 208
+            },
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step23",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 212
+            },
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step24",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 216
+            },
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step25",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 220
+            },
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step26",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 224
+            },
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step27",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 228
+            },
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step28",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 232
+            },
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step29",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 236
+            },
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step30",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 240
+            },
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step31",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 244
+            },
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step32",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 248
+            },
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step33",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 252
+            },
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step34",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 256
+            },
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step35",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 260
+            },
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step36",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 264
+            },
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step37",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 268
+            },
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step38",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 272
+            },
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step39",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 276
+            },
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step40",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 280
+            },
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step41",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 284
+            },
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step42",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 300
+            },
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step43",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 304
+            },
+            "sourceRect": [
+              396,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step44",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 308
+            },
+            "sourceRect": [
+              594,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step45",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 312
+            },
+            "sourceRect": [
+              792,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step46",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 316
+            },
+            "sourceRect": [
+              990,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step47",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 320
+            },
+            "sourceRect": [
+              1188,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step48",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 324
+            },
+            "sourceRect": [
+              1386,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step49",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 328
+            },
+            "sourceRect": [
+              0,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step50",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 332
+            },
+            "sourceRect": [
+              198,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step51",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 336
+            },
+            "sourceRect": [
+              396,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step52",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 340
+            },
+            "sourceRect": [
+              594,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step53",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 344
+            },
+            "sourceRect": [
+              792,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step54",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 348
+            },
+            "sourceRect": [
+              990,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step55",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 352
+            },
+            "sourceRect": [
+              1188,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step56",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 356
+            },
+            "sourceRect": [
+              1386,
+              720,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step57",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 360
+            },
+            "sourceRect": [
+              0,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step58",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 364
+            },
+            "sourceRect": [
+              198,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step59",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 368
+            },
+            "sourceRect": [
+              396,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step60",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 372
+            },
+            "sourceRect": [
+              594,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step61",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 376
+            },
+            "sourceRect": [
+              792,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step62",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 380
+            },
+            "sourceRect": [
+              990,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step63",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 384
+            },
+            "sourceRect": [
+              1188,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step64",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 388
+            },
+            "sourceRect": [
+              1386,
+              840,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step65",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 392
+            },
+            "sourceRect": [
+              0,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step66",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 396
+            },
+            "sourceRect": [
+              198,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step67",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 400
+            },
+            "sourceRect": [
+              396,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step68",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 404
+            },
+            "sourceRect": [
+              594,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step69",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 408
+            },
+            "sourceRect": [
+              792,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step70",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 412
+            },
+            "sourceRect": [
+              990,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step71",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 416
+            },
+            "sourceRect": [
+              1188,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step72",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 420
+            },
+            "sourceRect": [
+              1386,
+              960,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step73",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 424
+            },
+            "sourceRect": [
+              0,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step74",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 428
+            },
+            "sourceRect": [
+              198,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step75",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 432
+            },
+            "sourceRect": [
+              396,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step76",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 436
+            },
+            "sourceRect": [
+              594,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step77",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 440
+            },
+            "sourceRect": [
+              792,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step78",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 444
+            },
+            "sourceRect": [
+              990,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step79",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 448
+            },
+            "sourceRect": [
+              1188,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step80",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 452
+            },
+            "sourceRect": [
+              1386,
+              1080,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step81",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 536
+            },
+            "sourceRect": [
+              0,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step82",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 540
+            },
+            "sourceRect": [
+              198,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step83",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 544
+            },
+            "sourceRect": [
+              396,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step84",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 548
+            },
+            "sourceRect": [
+              594,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step85",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 552
+            },
+            "sourceRect": [
+              792,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step86",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 556
+            },
+            "sourceRect": [
+              990,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step87",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 560
+            },
+            "sourceRect": [
+              1188,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step88",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 564
+            },
+            "sourceRect": [
+              1386,
+              1200,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step89",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 568
+            },
+            "sourceRect": [
+              0,
+              1320,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step90",
+            "at": {
+              "event": "s11.enter",
+              "offsetFrames": 572
+            },
+            "sourceRect": [
+              792,
+              720,
+              198,
+              120
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "beatId": "b12",
+      "durationFrames": 390,
+      "intent": "滚轮转动，通过复试的同一张样稿从出纸口送出；印章落在右下角，抬起时留下通过标记。 保持通过状态，音乐收尾。",
+      "visual": {
+        "question": "趁事情还改得动",
+        "form": "scene",
+        "subject": "修订样张回到开场的印前台。",
+        "action": "滚轮转动，通过复试的同一张样稿从出纸口送出；印章落在右下角，抬起时留下通过标记。",
+        "result": "事情仍可改动时，一句具体的批评最有用。",
+        "continuity": "保持通过状态，音乐收尾。"
+      },
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "events": [
+        {
+          "id": "ready",
+          "frame": 60
+        },
+        {
+          "id": "pass",
+          "frame": 150
+        },
+        {
+          "id": "free",
+          "frame": 225
+        }
+      ],
+      "components": [
+        {
+          "id": "ok",
+          "kind": "tag",
+          "x": 0.661,
+          "y": 0.43,
+          "width": 0.274,
+          "height": 0.14,
+          "tone": "accent",
+          "data": {
+            "title": {
+              "labelId": "l62"
+            },
+            "icon": "check"
+          },
+          "showEvent": "pass"
+        }
+      ],
+      "cues": [
+        {
+          "cueId": "s12c0",
+          "start": {
+            "event": "s12.enter"
+          },
+          "end": {
+            "event": "s12.exit"
+          }
+        },
+        {
+          "cueId": "s12c1",
+          "start": {
+            "event": "s12.enter"
+          },
+          "end": {
+            "event": "s12.free"
+          }
+        },
+        {
+          "cueId": "s12c2",
+          "start": {
+            "event": "s12.free"
+          },
+          "end": {
+            "event": "s12.exit"
+          }
+        }
+      ],
+      "poseAtlas": {
+        "file": "media/contact-s12.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 0
+            },
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step1",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 24
+            },
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step2",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 28
+            },
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step3",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 32
+            },
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step4",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 36
+            },
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step5",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 40
+            },
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step6",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 44
+            },
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step7",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 48
+            },
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step8",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 52
+            },
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step9",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 56
+            },
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step10",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 60
+            },
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step11",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 64
+            },
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step12",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 68
+            },
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step13",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 72
+            },
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step14",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 76
+            },
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step15",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 80
+            },
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step16",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 84
+            },
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step17",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 88
+            },
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step18",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 92
+            },
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step19",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 96
+            },
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step20",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 100
+            },
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step21",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 104
+            },
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step22",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 108
+            },
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step23",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 112
+            },
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step24",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 116
+            },
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step25",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 120
+            },
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step26",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 124
+            },
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step27",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 128
+            },
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step28",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 132
+            },
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step29",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 136
+            },
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step30",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 140
+            },
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step31",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 144
+            },
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step32",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 148
+            },
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step33",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 156
+            },
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step34",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 160
+            },
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step35",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 164
+            },
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step36",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 168
+            },
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step37",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 172
+            },
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step38",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 176
+            },
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step39",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 180
+            },
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step40",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 184
+            },
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ]
+          },
+          {
+            "pose": "step41",
+            "at": {
+              "event": "s12.enter",
+              "offsetFrames": 188
+            },
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

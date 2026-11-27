@@ -1,0 +1,6484 @@
+{
+  "contractVersion": 1,
+  "inputHash": "cf90e20d2966364bc7dc603528d563c72686a8471da4f2ac63f199ce66847e06",
+  "project": {
+    "schemaVersion": 1,
+    "authoringMode": "director",
+    "renderBackend": "canvas",
+    "title": "有些批评，值得专门花钱买",
+    "fps": 60,
+    "width": 1920,
+    "height": 1080,
+    "nativeWidth": 320,
+    "nativeHeight": 180,
+    "style": "style.pixel-editorial.v1",
+    "seed": 134,
+    "audioMode": "sfx-only"
+  },
+  "contentStage": {
+    "x": 0.36,
+    "y": 0.18,
+    "width": 0.59,
+    "height": 0.585
+  },
+  "durationFrames": 5700,
+  "durationSeconds": 95.0,
+  "shots": [
+    {
+      "id": "s1",
+      "beatId": "b1",
+      "durationFrames": 450,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 0,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 450,
+          "localFrame": 450
+        },
+        {
+          "id": "scan",
+          "frame": 60,
+          "localFrame": 60
+        },
+        {
+          "id": "bad",
+          "frame": 120,
+          "localFrame": 120
+        },
+        {
+          "id": "today",
+          "frame": 210,
+          "localFrame": 210
+        },
+        {
+          "id": "later",
+          "frame": 330,
+          "localFrame": 330
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "phone",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.26,
+          "width": 0.3,
+          "height": 0.29,
+          "showEvent": "scan",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "报名入口",
+            "label": "试扫样张",
+            "button": "扫码",
+            "detail": "旧链接已失效",
+            "startEvent": "bad"
+          }
+        },
+        {
+          "id": "run",
+          "kind": "tray",
+          "x": 0.66,
+          "y": 0.58,
+          "width": 0.27,
+          "height": 0.165,
+          "showEvent": "today",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "待印的海报",
+            "items": [
+              {
+                "event": "today"
+              },
+              {
+                "event": "later"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s1.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/contact-s1.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 0
+          },
+          {
+            "pose": "step1",
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4
+          },
+          {
+            "pose": "step2",
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 8
+          },
+          {
+            "pose": "step3",
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 12
+          },
+          {
+            "pose": "step4",
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 16
+          },
+          {
+            "pose": "step5",
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 20
+          },
+          {
+            "pose": "step6",
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 24
+          },
+          {
+            "pose": "step7",
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 32
+          },
+          {
+            "pose": "step8",
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 36
+          },
+          {
+            "pose": "step9",
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 40
+          },
+          {
+            "pose": "step10",
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 44
+          },
+          {
+            "pose": "step11",
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 48
+          },
+          {
+            "pose": "step12",
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 52
+          },
+          {
+            "pose": "step13",
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 56
+          },
+          {
+            "pose": "step14",
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 60
+          },
+          {
+            "pose": "step15",
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 64
+          },
+          {
+            "pose": "step16",
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 68
+          },
+          {
+            "pose": "step17",
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 72
+          },
+          {
+            "pose": "step18",
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 76
+          },
+          {
+            "pose": "step19",
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 80
+          },
+          {
+            "pose": "step20",
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 84
+          },
+          {
+            "pose": "step21",
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 88
+          },
+          {
+            "pose": "step22",
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 92
+          },
+          {
+            "pose": "step23",
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 96
+          },
+          {
+            "pose": "step24",
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 100
+          },
+          {
+            "pose": "step25",
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 104
+          },
+          {
+            "pose": "step26",
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 108
+          },
+          {
+            "pose": "step27",
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 112
+          },
+          {
+            "pose": "step28",
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 116
+          },
+          {
+            "pose": "step29",
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 120
+          },
+          {
+            "pose": "step30",
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 212
+          },
+          {
+            "pose": "step31",
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 216
+          },
+          {
+            "pose": "step32",
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 220
+          },
+          {
+            "pose": "step33",
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 224
+          },
+          {
+            "pose": "step34",
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 228
+          },
+          {
+            "pose": "step35",
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 232
+          },
+          {
+            "pose": "step36",
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 236
+          },
+          {
+            "pose": "step37",
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 240
+          },
+          {
+            "pose": "step38",
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 244
+          },
+          {
+            "pose": "step39",
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 248
+          },
+          {
+            "pose": "step40",
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 252
+          },
+          {
+            "pose": "step41",
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 256
+          },
+          {
+            "pose": "step42",
+            "sourceRect": [
+              396,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 260
+          },
+          {
+            "pose": "step43",
+            "sourceRect": [
+              594,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 264
+          },
+          {
+            "pose": "step44",
+            "sourceRect": [
+              792,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 268
+          },
+          {
+            "pose": "step45",
+            "sourceRect": [
+              990,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 272
+          },
+          {
+            "pose": "step46",
+            "sourceRect": [
+              1188,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 276
+          },
+          {
+            "pose": "step47",
+            "sourceRect": [
+              1386,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 280
+          },
+          {
+            "pose": "step48",
+            "sourceRect": [
+              0,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 284
+          },
+          {
+            "pose": "step49",
+            "sourceRect": [
+              198,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 288
+          },
+          {
+            "pose": "step50",
+            "sourceRect": [
+              396,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 292
+          },
+          {
+            "pose": "step51",
+            "sourceRect": [
+              594,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 296
+          },
+          {
+            "pose": "step52",
+            "sourceRect": [
+              792,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 300
+          }
+        ],
+        "assetKey": "@image:media/contact-s1.png"
+      },
+      "startFrame": 0,
+      "endFrame": 450,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s2",
+      "beatId": "b2",
+      "durationFrames": 480,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 450,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 930,
+          "localFrame": 480
+        },
+        {
+          "id": "look",
+          "frame": 510,
+          "localFrame": 60
+        },
+        {
+          "id": "spot",
+          "frame": 600,
+          "localFrame": 150
+        },
+        {
+          "id": "hold",
+          "frame": 720,
+          "localFrame": 270
+        },
+        {
+          "id": "silent",
+          "frame": 840,
+          "localFrame": 390
+        }
+      ],
+      "motions": [
+        {
+          "id": "step-look",
+          "recipe": "motion.layer-move.v1",
+          "target": "scene",
+          "params": {
+            "layer": "actor",
+            "xFrom": 0,
+            "xTo": 0.056,
+            "ease": "inOut"
+          },
+          "startFrame": 510,
+          "endFrame": 534
+        },
+        {
+          "id": "step-hold",
+          "recipe": "motion.layer-move.v1",
+          "target": "scene",
+          "params": {
+            "layer": "actor",
+            "xFrom": 0.056,
+            "xTo": -0.019,
+            "ease": "inOut"
+          },
+          "startFrame": 720,
+          "endFrame": 744
+        }
+      ],
+      "components": [
+        {
+          "id": "proof",
+          "kind": "identity",
+          "x": 0.32,
+          "y": 0.27,
+          "width": 0.32,
+          "height": 0.415,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "entryFrom": [
+            0.12,
+            0.29
+          ],
+          "data": {
+            "title": "周末画展",
+            "image": "media/proof-0.png",
+            "fit": "full",
+            "imageKey": "@image:media/proof-0.png"
+          }
+        },
+        {
+          "id": "draft",
+          "kind": "identity",
+          "x": 0.655,
+          "y": 0.265,
+          "width": 0.29,
+          "height": 0.275,
+          "showEvent": "spot",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "入口失效",
+            "detail": "这句话该说吗？",
+            "eyebrow": "反馈草稿"
+          }
+        },
+        {
+          "id": "unsent",
+          "kind": "tag",
+          "x": 0.68,
+          "y": 0.58,
+          "width": 0.23,
+          "height": 0.095,
+          "showEvent": "hold",
+          "tone": "secondary",
+          "features": [],
+          "data": {
+            "title": "还没开口",
+            "icon": "chat"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s2.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.217,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "idle0",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 450
+          },
+          {
+            "pose": "scan1",
+            "sourceRect": [
+              96,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 510
+          },
+          {
+            "pose": "point2",
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 600
+          },
+          {
+            "pose": "pause3",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 720
+          }
+        ],
+        "assetKey": "@image:media/reader.png"
+      },
+      "startFrame": 450,
+      "endFrame": 930,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s3",
+      "beatId": "b3",
+      "durationFrames": 540,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 930,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 1470,
+          "localFrame": 540
+        },
+        {
+          "id": "giver",
+          "frame": 990,
+          "localFrame": 60
+        },
+        {
+          "id": "gEnd",
+          "frame": 1020,
+          "localFrame": 90
+        },
+        {
+          "id": "swap",
+          "frame": 1110,
+          "localFrame": 180
+        },
+        {
+          "id": "recv",
+          "frame": 1140,
+          "localFrame": 210
+        },
+        {
+          "id": "rEnd",
+          "frame": 1200,
+          "localFrame": 270
+        },
+        {
+          "id": "gap",
+          "frame": 1290,
+          "localFrame": 360
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "scale",
+          "kind": "bars",
+          "x": 0.16,
+          "y": 0.23,
+          "width": 0.68,
+          "height": 0.48,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "想听到提醒的程度",
+            "max": 10,
+            "unit": "分",
+            "items": [
+              {
+                "label": "猜对方多想听",
+                "value": 6.2,
+                "event": "giver",
+                "endEvent": "gEnd"
+              },
+              {
+                "label": "自己有多想听",
+                "value": 7.7,
+                "event": "recv",
+                "endEvent": "rEnd"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s3.background"
+      },
+      "performance": [],
+      "startFrame": 930,
+      "endFrame": 1470,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s4",
+      "beatId": "b4",
+      "durationFrames": 450,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 1470,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 1920,
+          "localFrame": 450
+        },
+        {
+          "id": "paid",
+          "frame": 1530,
+          "localFrame": 60
+        },
+        {
+          "id": "ask",
+          "frame": 1680,
+          "localFrame": 210
+        },
+        {
+          "id": "sent",
+          "frame": 1740,
+          "localFrame": 270
+        },
+        {
+          "id": "reply",
+          "frame": 1830,
+          "localFrame": 360
+        }
+      ],
+      "motions": [
+        {
+          "id": "step-ask",
+          "recipe": "motion.layer-move.v1",
+          "target": "scene",
+          "params": {
+            "layer": "actor",
+            "xFrom": 0,
+            "xTo": 0.025,
+            "ease": "inOut"
+          },
+          "startFrame": 1680,
+          "endFrame": 1704
+        },
+        {
+          "id": "step-reply",
+          "recipe": "motion.layer-move.v1",
+          "target": "scene",
+          "params": {
+            "layer": "actor",
+            "xFrom": 0.025,
+            "xTo": 0.063,
+            "ease": "inOut"
+          },
+          "startFrame": 1830,
+          "endFrame": 1854
+        }
+      ],
+      "components": [
+        {
+          "id": "talk",
+          "kind": "chat",
+          "x": 0.31,
+          "y": 0.22,
+          "width": 0.62,
+          "height": 0.46,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "印前审阅",
+            "visibleRows": 3,
+            "items": [
+              {
+                "side": "incoming",
+                "text": "审阅工时已经约好。",
+                "event": "paid"
+              },
+              {
+                "side": "incoming",
+                "text": "请直接挑出最影响报名的问题。",
+                "event": "ask"
+              },
+              {
+                "side": "outgoing",
+                "text": "我扫过了，旧链接打不开。",
+                "event": "reply"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s4.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/reader.png",
+        "x": 0.18,
+        "y": 0.78,
+        "height": 0.49,
+        "poses": [
+          {
+            "pose": "idle0",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1470
+          },
+          {
+            "pose": "watch1",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1530
+          },
+          {
+            "pose": "pause2",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1680
+          },
+          {
+            "pose": "point3",
+            "sourceRect": [
+              192,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1740
+          },
+          {
+            "pose": "ok4",
+            "sourceRect": [
+              240,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 1830
+          }
+        ],
+        "assetKey": "@image:media/reader.png"
+      },
+      "startFrame": 1470,
+      "endFrame": 1920,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s5",
+      "beatId": "b5",
+      "durationFrames": 450,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 1920,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 2370,
+          "localFrame": 450
+        },
+        {
+          "id": "zero",
+          "frame": 1950,
+          "localFrame": 30
+        },
+        {
+          "id": "choice",
+          "frame": 2100,
+          "localFrame": 180
+        },
+        {
+          "id": "v1",
+          "frame": 2130,
+          "localFrame": 210
+        },
+        {
+          "id": "v2",
+          "frame": 2160,
+          "localFrame": 240
+        },
+        {
+          "id": "pick",
+          "frame": 2250,
+          "localFrame": 330
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "zero",
+          "kind": "metric",
+          "x": 0.065,
+          "y": 0.265,
+          "width": 0.3,
+          "height": 0.35,
+          "showEvent": "enter",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "收到报名",
+            "to": 0,
+            "startEvent": "zero",
+            "endEvent": "choice",
+            "unit": "份",
+            "from": 0
+          }
+        },
+        {
+          "id": "guesses",
+          "kind": "choice",
+          "x": 0.405,
+          "y": 0.235,
+          "width": 0.53,
+          "height": 0.46,
+          "showEvent": "choice",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "先动哪一处？",
+            "items": [
+              {
+                "title": "海报配色",
+                "icon": "grid",
+                "event": "v1"
+              },
+              {
+                "title": "报名入口",
+                "icon": "search",
+                "event": "v2"
+              }
+            ],
+            "selectedIndex": 0,
+            "selectionEvent": "pick"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s5.background"
+      },
+      "performance": [],
+      "startFrame": 1920,
+      "endFrame": 2370,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s6",
+      "beatId": "b6",
+      "durationFrames": 510,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 2370,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 2880,
+          "localFrame": 510
+        },
+        {
+          "id": "scan",
+          "frame": 2460,
+          "localFrame": 90
+        },
+        {
+          "id": "fail",
+          "frame": 2520,
+          "localFrame": 150
+        },
+        {
+          "id": "why",
+          "frame": 2610,
+          "localFrame": 240
+        },
+        {
+          "id": "first",
+          "frame": 2700,
+          "localFrame": 330
+        },
+        {
+          "id": "late",
+          "frame": 2790,
+          "localFrame": 420
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "dead",
+          "kind": "tag",
+          "x": 0.65,
+          "y": 0.225,
+          "width": 0.29,
+          "height": 0.11,
+          "showEvent": "fail",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "仍然无法报名",
+            "icon": "search"
+          }
+        },
+        {
+          "id": "order",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.395,
+          "width": 0.3,
+          "height": 0.31,
+          "showEvent": "why",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "修改顺序",
+            "items": [
+              {
+                "label": "先改报名入口",
+                "detail": "旧链接打不开",
+                "event": "first"
+              },
+              {
+                "label": "再看配色",
+                "detail": "入口通了再试",
+                "event": "late"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s6.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/contact-s6.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2370
+          },
+          {
+            "pose": "step1",
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2374
+          },
+          {
+            "pose": "step2",
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2378
+          },
+          {
+            "pose": "step3",
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2382
+          },
+          {
+            "pose": "step4",
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2386
+          },
+          {
+            "pose": "step5",
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2390
+          },
+          {
+            "pose": "step6",
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2394
+          },
+          {
+            "pose": "step7",
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2398
+          },
+          {
+            "pose": "step8",
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2402
+          },
+          {
+            "pose": "step9",
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2406
+          },
+          {
+            "pose": "step10",
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2410
+          },
+          {
+            "pose": "step11",
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2414
+          },
+          {
+            "pose": "step12",
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2422
+          },
+          {
+            "pose": "step13",
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2426
+          },
+          {
+            "pose": "step14",
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2434
+          },
+          {
+            "pose": "step15",
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2438
+          },
+          {
+            "pose": "step16",
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2442
+          },
+          {
+            "pose": "step17",
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2446
+          },
+          {
+            "pose": "step18",
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2450
+          },
+          {
+            "pose": "step19",
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2454
+          },
+          {
+            "pose": "step20",
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2458
+          },
+          {
+            "pose": "step21",
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2462
+          },
+          {
+            "pose": "step22",
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2466
+          },
+          {
+            "pose": "step23",
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2474
+          },
+          {
+            "pose": "step24",
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2478
+          },
+          {
+            "pose": "step25",
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2482
+          },
+          {
+            "pose": "step26",
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2486
+          },
+          {
+            "pose": "step27",
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2490
+          },
+          {
+            "pose": "step28",
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2494
+          },
+          {
+            "pose": "step29",
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2498
+          },
+          {
+            "pose": "step30",
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2502
+          },
+          {
+            "pose": "step31",
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2506
+          },
+          {
+            "pose": "step32",
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2510
+          },
+          {
+            "pose": "step33",
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2514
+          },
+          {
+            "pose": "step34",
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2518
+          },
+          {
+            "pose": "step35",
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2522
+          },
+          {
+            "pose": "step36",
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2598
+          },
+          {
+            "pose": "step37",
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2602
+          },
+          {
+            "pose": "step38",
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2606
+          },
+          {
+            "pose": "step39",
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2610
+          },
+          {
+            "pose": "step40",
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2614
+          },
+          {
+            "pose": "step41",
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2618
+          },
+          {
+            "pose": "step42",
+            "sourceRect": [
+              396,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2622
+          },
+          {
+            "pose": "step43",
+            "sourceRect": [
+              594,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2626
+          },
+          {
+            "pose": "step44",
+            "sourceRect": [
+              792,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2630
+          },
+          {
+            "pose": "step45",
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 2634
+          }
+        ],
+        "assetKey": "@image:media/contact-s6.png"
+      },
+      "startFrame": 2370,
+      "endFrame": 2880,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s7",
+      "beatId": "b7",
+      "durationFrames": 510,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 2880,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 3390,
+          "localFrame": 510
+        },
+        {
+          "id": "expert",
+          "frame": 2940,
+          "localFrame": 60
+        },
+        {
+          "id": "accurate",
+          "frame": 3090,
+          "localFrame": 210
+        },
+        {
+          "id": "new",
+          "frame": 3180,
+          "localFrame": 300
+        },
+        {
+          "id": "hold",
+          "frame": 3300,
+          "localFrame": 420
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "expertise",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "同一项估算任务 · 都事先答应付费",
+            "items": [
+              {
+                "title": "请专家",
+                "value": "估得更准",
+                "detail": "更愿意采用建议",
+                "event": "expert",
+                "icon": "search"
+              },
+              {
+                "title": "请新手",
+                "value": "准确度未见提高",
+                "detail": "同样承诺付费",
+                "event": "new",
+                "icon": "person"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s7.background"
+      },
+      "performance": [],
+      "startFrame": 2880,
+      "endFrame": 3390,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s8",
+      "beatId": "b8",
+      "durationFrames": 420,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 3390,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 3810,
+          "localFrame": 420
+        },
+        {
+          "id": "quick",
+          "frame": 3420,
+          "localFrame": 30
+        },
+        {
+          "id": "long",
+          "frame": 3570,
+          "localFrame": 180
+        },
+        {
+          "id": "now",
+          "frame": 3690,
+          "localFrame": 300
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "quick",
+          "kind": "identity",
+          "x": 0.09,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "showEvent": "quick",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "再试一遍",
+            "detail": "很快知道对错",
+            "eyebrow": "我自己试"
+          }
+        },
+        {
+          "id": "long",
+          "kind": "identity",
+          "x": 0.53,
+          "y": 0.285,
+          "width": 0.37,
+          "height": 0.31,
+          "showEvent": "long",
+          "tone": "gold",
+          "features": [
+            "stack"
+          ],
+          "data": {
+            "title": "再做一轮",
+            "detail": "忙完才能知道改错了",
+            "eyebrow": "先请人看"
+          }
+        },
+        {
+          "id": "now",
+          "kind": "tag",
+          "x": 0.585,
+          "y": 0.678,
+          "width": 0.255,
+          "height": 0.095,
+          "showEvent": "now",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "今天就能指出来",
+            "icon": "clock"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s8.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/time-roll.png",
+        "x": 0.4953125,
+        "y": 0.7222222222222222,
+        "height": 0.12777777777777777,
+        "poses": [
+          {
+            "pose": "unroll0",
+            "sourceRect": [
+              0,
+              0,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3390
+          },
+          {
+            "pose": "unroll1",
+            "sourceRect": [
+              273,
+              0,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3422
+          },
+          {
+            "pose": "unroll2",
+            "sourceRect": [
+              546,
+              0,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3426
+          },
+          {
+            "pose": "unroll3",
+            "sourceRect": [
+              819,
+              0,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3430
+          },
+          {
+            "pose": "unroll4",
+            "sourceRect": [
+              0,
+              23,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3434
+          },
+          {
+            "pose": "unroll5",
+            "sourceRect": [
+              273,
+              23,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3438
+          },
+          {
+            "pose": "unroll6",
+            "sourceRect": [
+              546,
+              23,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3442
+          },
+          {
+            "pose": "unroll7",
+            "sourceRect": [
+              819,
+              23,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3446
+          },
+          {
+            "pose": "unroll8",
+            "sourceRect": [
+              0,
+              46,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3450
+          },
+          {
+            "pose": "unroll9",
+            "sourceRect": [
+              273,
+              46,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3454
+          },
+          {
+            "pose": "unroll10",
+            "sourceRect": [
+              546,
+              46,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3458
+          },
+          {
+            "pose": "unroll11",
+            "sourceRect": [
+              819,
+              46,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3578
+          },
+          {
+            "pose": "unroll12",
+            "sourceRect": [
+              0,
+              69,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3582
+          },
+          {
+            "pose": "unroll13",
+            "sourceRect": [
+              273,
+              69,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3586
+          },
+          {
+            "pose": "unroll14",
+            "sourceRect": [
+              546,
+              69,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3590
+          },
+          {
+            "pose": "unroll15",
+            "sourceRect": [
+              819,
+              69,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3594
+          },
+          {
+            "pose": "unroll16",
+            "sourceRect": [
+              0,
+              92,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3598
+          },
+          {
+            "pose": "unroll17",
+            "sourceRect": [
+              273,
+              92,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3602
+          },
+          {
+            "pose": "unroll18",
+            "sourceRect": [
+              546,
+              92,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3606
+          },
+          {
+            "pose": "unroll19",
+            "sourceRect": [
+              819,
+              92,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3610
+          },
+          {
+            "pose": "unroll20",
+            "sourceRect": [
+              0,
+              115,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3614
+          },
+          {
+            "pose": "unroll21",
+            "sourceRect": [
+              273,
+              115,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3618
+          },
+          {
+            "pose": "unroll22",
+            "sourceRect": [
+              546,
+              115,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3622
+          },
+          {
+            "pose": "unroll23",
+            "sourceRect": [
+              819,
+              115,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3626
+          },
+          {
+            "pose": "unroll24",
+            "sourceRect": [
+              0,
+              138,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3630
+          },
+          {
+            "pose": "unroll25",
+            "sourceRect": [
+              273,
+              138,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3634
+          },
+          {
+            "pose": "unroll26",
+            "sourceRect": [
+              546,
+              138,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3638
+          },
+          {
+            "pose": "unroll27",
+            "sourceRect": [
+              819,
+              138,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3642
+          },
+          {
+            "pose": "unroll28",
+            "sourceRect": [
+              0,
+              161,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3646
+          },
+          {
+            "pose": "unroll29",
+            "sourceRect": [
+              273,
+              161,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3650
+          },
+          {
+            "pose": "unroll30",
+            "sourceRect": [
+              546,
+              161,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3654
+          },
+          {
+            "pose": "unroll31",
+            "sourceRect": [
+              819,
+              161,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3658
+          },
+          {
+            "pose": "unroll32",
+            "sourceRect": [
+              0,
+              184,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3662
+          },
+          {
+            "pose": "unroll33",
+            "sourceRect": [
+              273,
+              184,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3666
+          },
+          {
+            "pose": "unroll34",
+            "sourceRect": [
+              546,
+              184,
+              273,
+              23
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 3670
+          }
+        ],
+        "assetKey": "@image:media/time-roll.png"
+      },
+      "startFrame": 3390,
+      "endFrame": 3810,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s9",
+      "beatId": "b9",
+      "durationFrames": 450,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 3810,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 4260,
+          "localFrame": 450
+        },
+        {
+          "id": "average",
+          "frame": 3840,
+          "localFrame": 30
+        },
+        {
+          "id": "negative",
+          "frame": 4020,
+          "localFrame": 210
+        },
+        {
+          "id": "remain",
+          "frame": 4170,
+          "localFrame": 360
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "outcomes",
+          "kind": "comparison",
+          "x": 0.13,
+          "y": 0.22,
+          "width": 0.74,
+          "height": 0.5,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "把反馈实验放在一起看",
+            "items": [
+              {
+                "title": "总体平均",
+                "value": "表现更好",
+                "icon": "grid",
+                "event": "average"
+              },
+              {
+                "title": "表现更差的比较",
+                "value": "超过三分之一",
+                "icon": "search",
+                "event": "negative"
+              }
+            ]
+          }
+        }
+      ],
+      "background": {
+        "file": "media/review-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s9.background"
+      },
+      "performance": [],
+      "startFrame": 3810,
+      "endFrame": 4260,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s10",
+      "beatId": "b10",
+      "durationFrames": 450,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 4260,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 4710,
+          "localFrame": 450
+        },
+        {
+          "id": "praise",
+          "frame": 4290,
+          "localFrame": 30
+        },
+        {
+          "id": "personal",
+          "frame": 4440,
+          "localFrame": 180
+        },
+        {
+          "id": "withdraw",
+          "frame": 4530,
+          "localFrame": 270
+        },
+        {
+          "id": "return",
+          "frame": 4650,
+          "localFrame": 390
+        }
+      ],
+      "motions": [
+        {
+          "id": "step-personal",
+          "recipe": "motion.layer-move.v1",
+          "target": "scene",
+          "params": {
+            "layer": "actor",
+            "xFrom": 0,
+            "xTo": -0.044,
+            "ease": "inOut"
+          },
+          "startFrame": 4440,
+          "endFrame": 4464
+        },
+        {
+          "id": "step-return",
+          "recipe": "motion.layer-move.v1",
+          "target": "scene",
+          "params": {
+            "layer": "actor",
+            "xFrom": -0.044,
+            "xTo": 0,
+            "ease": "inOut"
+          },
+          "startFrame": 4650,
+          "endFrame": 4674
+        }
+      ],
+      "components": [
+        {
+          "id": "words",
+          "kind": "chat",
+          "x": 0.32,
+          "y": 0.23,
+          "width": 0.57,
+          "height": 0.43,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "收到的两句话",
+            "visibleRows": 2,
+            "items": [
+              {
+                "side": "incoming",
+                "text": "挺好看的！",
+                "event": "praise"
+              },
+              {
+                "side": "incoming",
+                "text": "你怎么连这个也做不好？",
+                "event": "personal"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pending",
+          "kind": "tag",
+          "x": 0.4,
+          "y": 0.69,
+          "width": 0.3,
+          "height": 0.092,
+          "showEvent": "praise",
+          "tone": "danger",
+          "features": [],
+          "data": {
+            "title": "报名入口仍待修",
+            "icon": "paper"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s10.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/maker.png",
+        "x": 0.19,
+        "y": 0.78,
+        "height": 0.51,
+        "poses": [
+          {
+            "pose": "watch0",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4260
+          },
+          {
+            "pose": "idle1",
+            "sourceRect": [
+              0,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4290
+          },
+          {
+            "pose": "pause2",
+            "sourceRect": [
+              144,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4440
+          },
+          {
+            "pose": "watch3",
+            "sourceRect": [
+              48,
+              0,
+              48,
+              48
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4650
+          }
+        ],
+        "assetKey": "@image:media/maker.png"
+      },
+      "startFrame": 4260,
+      "endFrame": 4710,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s11",
+      "beatId": "b11",
+      "durationFrames": 600,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 4710,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 5310,
+          "localFrame": 600
+        },
+        {
+          "id": "where",
+          "frame": 4740,
+          "localFrame": 30
+        },
+        {
+          "id": "why",
+          "frame": 4860,
+          "localFrame": 150
+        },
+        {
+          "id": "change",
+          "frame": 5010,
+          "localFrame": 300
+        },
+        {
+          "id": "scan",
+          "frame": 5100,
+          "localFrame": 390
+        },
+        {
+          "id": "open",
+          "frame": 5160,
+          "localFrame": 450
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "fix",
+          "kind": "notebook",
+          "x": 0.645,
+          "y": 0.21,
+          "width": 0.31,
+          "height": 0.31,
+          "showEvent": "enter",
+          "tone": "gold",
+          "features": [],
+          "data": {
+            "title": "样张批注",
+            "items": [
+              {
+                "label": "位置",
+                "detail": "海报右下角",
+                "event": "where"
+              },
+              {
+                "label": "依据",
+                "detail": "旧码指向失效页面",
+                "event": "why"
+              }
+            ]
+          }
+        },
+        {
+          "id": "open",
+          "kind": "action",
+          "x": 0.65,
+          "y": 0.55,
+          "width": 0.295,
+          "height": 0.2,
+          "showEvent": "change",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "复试新码",
+            "label": "样张二维码",
+            "button": "试扫",
+            "detail": "报名页已打开",
+            "startEvent": "open"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s11.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/contact-s11.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4710
+          },
+          {
+            "pose": "step1",
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4734
+          },
+          {
+            "pose": "step2",
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4738
+          },
+          {
+            "pose": "step3",
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4742
+          },
+          {
+            "pose": "step4",
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4746
+          },
+          {
+            "pose": "step5",
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4750
+          },
+          {
+            "pose": "step6",
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4754
+          },
+          {
+            "pose": "step7",
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4758
+          },
+          {
+            "pose": "step8",
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4762
+          },
+          {
+            "pose": "step9",
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4810
+          },
+          {
+            "pose": "step10",
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4814
+          },
+          {
+            "pose": "step11",
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4818
+          },
+          {
+            "pose": "step12",
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4822
+          },
+          {
+            "pose": "step13",
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4826
+          },
+          {
+            "pose": "step14",
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4830
+          },
+          {
+            "pose": "step15",
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4834
+          },
+          {
+            "pose": "step16",
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4838
+          },
+          {
+            "pose": "step17",
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4898
+          },
+          {
+            "pose": "step18",
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4902
+          },
+          {
+            "pose": "step19",
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4906
+          },
+          {
+            "pose": "step20",
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4910
+          },
+          {
+            "pose": "step21",
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4914
+          },
+          {
+            "pose": "step22",
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4918
+          },
+          {
+            "pose": "step23",
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4922
+          },
+          {
+            "pose": "step24",
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4926
+          },
+          {
+            "pose": "step25",
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4930
+          },
+          {
+            "pose": "step26",
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4934
+          },
+          {
+            "pose": "step27",
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4938
+          },
+          {
+            "pose": "step28",
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4942
+          },
+          {
+            "pose": "step29",
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4946
+          },
+          {
+            "pose": "step30",
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4950
+          },
+          {
+            "pose": "step31",
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4954
+          },
+          {
+            "pose": "step32",
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4958
+          },
+          {
+            "pose": "step33",
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4962
+          },
+          {
+            "pose": "step34",
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4966
+          },
+          {
+            "pose": "step35",
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4970
+          },
+          {
+            "pose": "step36",
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4974
+          },
+          {
+            "pose": "step37",
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4978
+          },
+          {
+            "pose": "step38",
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4982
+          },
+          {
+            "pose": "step39",
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4986
+          },
+          {
+            "pose": "step40",
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4990
+          },
+          {
+            "pose": "step41",
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 4994
+          },
+          {
+            "pose": "step42",
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5010
+          },
+          {
+            "pose": "step43",
+            "sourceRect": [
+              396,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5014
+          },
+          {
+            "pose": "step44",
+            "sourceRect": [
+              594,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5018
+          },
+          {
+            "pose": "step45",
+            "sourceRect": [
+              792,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5022
+          },
+          {
+            "pose": "step46",
+            "sourceRect": [
+              990,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5026
+          },
+          {
+            "pose": "step47",
+            "sourceRect": [
+              1188,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5030
+          },
+          {
+            "pose": "step48",
+            "sourceRect": [
+              1386,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5034
+          },
+          {
+            "pose": "step49",
+            "sourceRect": [
+              0,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5038
+          },
+          {
+            "pose": "step50",
+            "sourceRect": [
+              198,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5042
+          },
+          {
+            "pose": "step51",
+            "sourceRect": [
+              396,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5046
+          },
+          {
+            "pose": "step52",
+            "sourceRect": [
+              594,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5050
+          },
+          {
+            "pose": "step53",
+            "sourceRect": [
+              792,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5054
+          },
+          {
+            "pose": "step54",
+            "sourceRect": [
+              990,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5058
+          },
+          {
+            "pose": "step55",
+            "sourceRect": [
+              1188,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5062
+          },
+          {
+            "pose": "step56",
+            "sourceRect": [
+              1386,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5066
+          },
+          {
+            "pose": "step57",
+            "sourceRect": [
+              0,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5070
+          },
+          {
+            "pose": "step58",
+            "sourceRect": [
+              198,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5074
+          },
+          {
+            "pose": "step59",
+            "sourceRect": [
+              396,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5078
+          },
+          {
+            "pose": "step60",
+            "sourceRect": [
+              594,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5082
+          },
+          {
+            "pose": "step61",
+            "sourceRect": [
+              792,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5086
+          },
+          {
+            "pose": "step62",
+            "sourceRect": [
+              990,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5090
+          },
+          {
+            "pose": "step63",
+            "sourceRect": [
+              1188,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5094
+          },
+          {
+            "pose": "step64",
+            "sourceRect": [
+              1386,
+              840,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5098
+          },
+          {
+            "pose": "step65",
+            "sourceRect": [
+              0,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5102
+          },
+          {
+            "pose": "step66",
+            "sourceRect": [
+              198,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5106
+          },
+          {
+            "pose": "step67",
+            "sourceRect": [
+              396,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5110
+          },
+          {
+            "pose": "step68",
+            "sourceRect": [
+              594,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5114
+          },
+          {
+            "pose": "step69",
+            "sourceRect": [
+              792,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5118
+          },
+          {
+            "pose": "step70",
+            "sourceRect": [
+              990,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5122
+          },
+          {
+            "pose": "step71",
+            "sourceRect": [
+              1188,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5126
+          },
+          {
+            "pose": "step72",
+            "sourceRect": [
+              1386,
+              960,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5130
+          },
+          {
+            "pose": "step73",
+            "sourceRect": [
+              0,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5134
+          },
+          {
+            "pose": "step74",
+            "sourceRect": [
+              198,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5138
+          },
+          {
+            "pose": "step75",
+            "sourceRect": [
+              396,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5142
+          },
+          {
+            "pose": "step76",
+            "sourceRect": [
+              594,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5146
+          },
+          {
+            "pose": "step77",
+            "sourceRect": [
+              792,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5150
+          },
+          {
+            "pose": "step78",
+            "sourceRect": [
+              990,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5154
+          },
+          {
+            "pose": "step79",
+            "sourceRect": [
+              1188,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5158
+          },
+          {
+            "pose": "step80",
+            "sourceRect": [
+              1386,
+              1080,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5162
+          },
+          {
+            "pose": "step81",
+            "sourceRect": [
+              0,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5246
+          },
+          {
+            "pose": "step82",
+            "sourceRect": [
+              198,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5250
+          },
+          {
+            "pose": "step83",
+            "sourceRect": [
+              396,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5254
+          },
+          {
+            "pose": "step84",
+            "sourceRect": [
+              594,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5258
+          },
+          {
+            "pose": "step85",
+            "sourceRect": [
+              792,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5262
+          },
+          {
+            "pose": "step86",
+            "sourceRect": [
+              990,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5266
+          },
+          {
+            "pose": "step87",
+            "sourceRect": [
+              1188,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5270
+          },
+          {
+            "pose": "step88",
+            "sourceRect": [
+              1386,
+              1200,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5274
+          },
+          {
+            "pose": "step89",
+            "sourceRect": [
+              0,
+              1320,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5278
+          },
+          {
+            "pose": "step90",
+            "sourceRect": [
+              792,
+              720,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5282
+          }
+        ],
+        "assetKey": "@image:media/contact-s11.png"
+      },
+      "startFrame": 4710,
+      "endFrame": 5310,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    },
+    {
+      "id": "s12",
+      "beatId": "b12",
+      "durationFrames": 390,
+      "scene": "scenes.canvas.v1",
+      "params": {},
+      "objects": [],
+      "events": [
+        {
+          "id": "enter",
+          "frame": 5310,
+          "localFrame": 0
+        },
+        {
+          "id": "exit",
+          "frame": 5700,
+          "localFrame": 390
+        },
+        {
+          "id": "ready",
+          "frame": 5370,
+          "localFrame": 60
+        },
+        {
+          "id": "pass",
+          "frame": 5460,
+          "localFrame": 150
+        },
+        {
+          "id": "free",
+          "frame": 5535,
+          "localFrame": 225
+        }
+      ],
+      "motions": [],
+      "components": [
+        {
+          "id": "ok",
+          "kind": "tag",
+          "x": 0.661,
+          "y": 0.43,
+          "width": 0.274,
+          "height": 0.14,
+          "showEvent": "pass",
+          "tone": "accent",
+          "features": [],
+          "data": {
+            "title": "试扫通过",
+            "icon": "check"
+          }
+        }
+      ],
+      "background": {
+        "file": "media/print-room.png",
+        "kind": "image",
+        "fit": "cover",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "dim": 0.0,
+        "trimStartSeconds": 0.0,
+        "shortage": "error",
+        "assetKey": "@s12.background"
+      },
+      "performance": [],
+      "poseAtlas": {
+        "file": "media/contact-s12.png",
+        "x": 0.31875,
+        "y": 0.8111111111111111,
+        "height": 0.6666666666666666,
+        "poses": [
+          {
+            "pose": "step0",
+            "sourceRect": [
+              0,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5310
+          },
+          {
+            "pose": "step1",
+            "sourceRect": [
+              198,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5334
+          },
+          {
+            "pose": "step2",
+            "sourceRect": [
+              396,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5338
+          },
+          {
+            "pose": "step3",
+            "sourceRect": [
+              594,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5342
+          },
+          {
+            "pose": "step4",
+            "sourceRect": [
+              792,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5346
+          },
+          {
+            "pose": "step5",
+            "sourceRect": [
+              990,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5350
+          },
+          {
+            "pose": "step6",
+            "sourceRect": [
+              1188,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5354
+          },
+          {
+            "pose": "step7",
+            "sourceRect": [
+              1386,
+              0,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5358
+          },
+          {
+            "pose": "step8",
+            "sourceRect": [
+              0,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5362
+          },
+          {
+            "pose": "step9",
+            "sourceRect": [
+              198,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5366
+          },
+          {
+            "pose": "step10",
+            "sourceRect": [
+              396,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5370
+          },
+          {
+            "pose": "step11",
+            "sourceRect": [
+              594,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5374
+          },
+          {
+            "pose": "step12",
+            "sourceRect": [
+              792,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5378
+          },
+          {
+            "pose": "step13",
+            "sourceRect": [
+              990,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5382
+          },
+          {
+            "pose": "step14",
+            "sourceRect": [
+              1188,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5386
+          },
+          {
+            "pose": "step15",
+            "sourceRect": [
+              1386,
+              120,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5390
+          },
+          {
+            "pose": "step16",
+            "sourceRect": [
+              0,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5394
+          },
+          {
+            "pose": "step17",
+            "sourceRect": [
+              198,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5398
+          },
+          {
+            "pose": "step18",
+            "sourceRect": [
+              396,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5402
+          },
+          {
+            "pose": "step19",
+            "sourceRect": [
+              594,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5406
+          },
+          {
+            "pose": "step20",
+            "sourceRect": [
+              792,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5410
+          },
+          {
+            "pose": "step21",
+            "sourceRect": [
+              990,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5414
+          },
+          {
+            "pose": "step22",
+            "sourceRect": [
+              1188,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5418
+          },
+          {
+            "pose": "step23",
+            "sourceRect": [
+              1386,
+              240,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5422
+          },
+          {
+            "pose": "step24",
+            "sourceRect": [
+              0,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5426
+          },
+          {
+            "pose": "step25",
+            "sourceRect": [
+              198,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5430
+          },
+          {
+            "pose": "step26",
+            "sourceRect": [
+              396,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5434
+          },
+          {
+            "pose": "step27",
+            "sourceRect": [
+              594,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5438
+          },
+          {
+            "pose": "step28",
+            "sourceRect": [
+              792,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5442
+          },
+          {
+            "pose": "step29",
+            "sourceRect": [
+              990,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5446
+          },
+          {
+            "pose": "step30",
+            "sourceRect": [
+              1188,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5450
+          },
+          {
+            "pose": "step31",
+            "sourceRect": [
+              1386,
+              360,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5454
+          },
+          {
+            "pose": "step32",
+            "sourceRect": [
+              0,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5458
+          },
+          {
+            "pose": "step33",
+            "sourceRect": [
+              198,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5466
+          },
+          {
+            "pose": "step34",
+            "sourceRect": [
+              396,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5470
+          },
+          {
+            "pose": "step35",
+            "sourceRect": [
+              594,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5474
+          },
+          {
+            "pose": "step36",
+            "sourceRect": [
+              792,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5478
+          },
+          {
+            "pose": "step37",
+            "sourceRect": [
+              990,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5482
+          },
+          {
+            "pose": "step38",
+            "sourceRect": [
+              1188,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5486
+          },
+          {
+            "pose": "step39",
+            "sourceRect": [
+              1386,
+              480,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5490
+          },
+          {
+            "pose": "step40",
+            "sourceRect": [
+              0,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5494
+          },
+          {
+            "pose": "step41",
+            "sourceRect": [
+              198,
+              600,
+              198,
+              120
+            ],
+            "offset": [
+              0,
+              0
+            ],
+            "frame": 5498
+          }
+        ],
+        "assetKey": "@image:media/contact-s12.png"
+      },
+      "startFrame": 5310,
+      "endFrame": 5700,
+      "contentStage": {
+        "x": 0.36,
+        "y": 0.18,
+        "width": 0.59,
+        "height": 0.585
+      },
+      "actor": null
+    }
+  ],
+  "events": {
+    "s1.enter": 0,
+    "s1.exit": 450,
+    "s1.scan": 60,
+    "s1.bad": 120,
+    "s1.today": 210,
+    "s1.later": 330,
+    "s2.enter": 450,
+    "s2.exit": 930,
+    "s2.look": 510,
+    "s2.spot": 600,
+    "s2.hold": 720,
+    "s2.silent": 840,
+    "s3.enter": 930,
+    "s3.exit": 1470,
+    "s3.giver": 990,
+    "s3.gEnd": 1020,
+    "s3.swap": 1110,
+    "s3.recv": 1140,
+    "s3.rEnd": 1200,
+    "s3.gap": 1290,
+    "s4.enter": 1470,
+    "s4.exit": 1920,
+    "s4.paid": 1530,
+    "s4.ask": 1680,
+    "s4.sent": 1740,
+    "s4.reply": 1830,
+    "s5.enter": 1920,
+    "s5.exit": 2370,
+    "s5.zero": 1950,
+    "s5.choice": 2100,
+    "s5.v1": 2130,
+    "s5.v2": 2160,
+    "s5.pick": 2250,
+    "s6.enter": 2370,
+    "s6.exit": 2880,
+    "s6.scan": 2460,
+    "s6.fail": 2520,
+    "s6.why": 2610,
+    "s6.first": 2700,
+    "s6.late": 2790,
+    "s7.enter": 2880,
+    "s7.exit": 3390,
+    "s7.expert": 2940,
+    "s7.accurate": 3090,
+    "s7.new": 3180,
+    "s7.hold": 3300,
+    "s8.enter": 3390,
+    "s8.exit": 3810,
+    "s8.quick": 3420,
+    "s8.long": 3570,
+    "s8.now": 3690,
+    "s9.enter": 3810,
+    "s9.exit": 4260,
+    "s9.average": 3840,
+    "s9.negative": 4020,
+    "s9.remain": 4170,
+    "s10.enter": 4260,
+    "s10.exit": 4710,
+    "s10.praise": 4290,
+    "s10.personal": 4440,
+    "s10.withdraw": 4530,
+    "s10.return": 4650,
+    "s11.enter": 4710,
+    "s11.exit": 5310,
+    "s11.where": 4740,
+    "s11.why": 4860,
+    "s11.change": 5010,
+    "s11.scan": 5100,
+    "s11.open": 5160,
+    "s12.enter": 5310,
+    "s12.exit": 5700,
+    "s12.ready": 5370,
+    "s12.pass": 5460,
+    "s12.free": 5535
+  },
+  "cues": [
+    {
+      "id": "s1c0",
+      "role": "title",
+      "text": "有些批评，值得专门花钱买。",
+      "phrases": [],
+      "startFrame": 0,
+      "endFrame": 450
+    },
+    {
+      "id": "s1c1",
+      "role": "subtitle",
+      "text": "一个错误，今天有人指出来，你还来得及改。",
+      "phrases": [],
+      "startFrame": 0,
+      "endFrame": 210
+    },
+    {
+      "id": "s1c2",
+      "role": "subtitle",
+      "text": "等到几个月后才发现，前面的工夫可能都白花了。",
+      "phrases": [],
+      "startFrame": 210,
+      "endFrame": 450
+    },
+    {
+      "id": "s2c0",
+      "role": "title",
+      "text": "看出了错，为什么没开口？",
+      "phrases": [],
+      "startFrame": 450,
+      "endFrame": 930
+    },
+    {
+      "id": "s2c1",
+      "role": "subtitle",
+      "text": "提意见的人，要先花时间弄懂你在做什么。",
+      "phrases": [],
+      "startFrame": 450,
+      "endFrame": 720
+    },
+    {
+      "id": "s2c2",
+      "role": "subtitle",
+      "text": "就算看准了，他也得掂量，这话会不会伤关系。",
+      "phrases": [],
+      "startFrame": 720,
+      "endFrame": 930
+    },
+    {
+      "id": "s3c0",
+      "role": "title",
+      "text": "有多想听到提醒？",
+      "phrases": [],
+      "startFrame": 930,
+      "endFrame": 1470
+    },
+    {
+      "id": "s3c1",
+      "role": "subtitle",
+      "text": "一组猜别人有多想听，另一组回答自己有多想听。",
+      "phrases": [],
+      "startFrame": 930,
+      "endFrame": 1110
+    },
+    {
+      "id": "s3c2",
+      "role": "subtitle",
+      "text": "同样是十分制，换个位置，给出的平均分就变了。",
+      "phrases": [],
+      "startFrame": 1110,
+      "endFrame": 1290
+    },
+    {
+      "id": "s3c3",
+      "role": "subtitle",
+      "text": "准备开口的人，可能低估了你想听实话的程度。",
+      "phrases": [],
+      "startFrame": 1290,
+      "endFrame": 1470
+    },
+    {
+      "id": "s4c0",
+      "role": "title",
+      "text": "把来意写在委托单上",
+      "phrases": [],
+      "startFrame": 1470,
+      "endFrame": 1920
+    },
+    {
+      "id": "s4c1",
+      "role": "subtitle",
+      "text": "给审阅的工夫付报酬，也把来意说明白。",
+      "phrases": [],
+      "startFrame": 1470,
+      "endFrame": 1680
+    },
+    {
+      "id": "s4c2",
+      "role": "subtitle",
+      "text": "既然专门请他挑问题，那些碍于情面的话就好开口了。",
+      "phrases": [],
+      "startFrame": 1680,
+      "endFrame": 1920
+    },
+    {
+      "id": "s5c0",
+      "role": "title",
+      "text": "零报名，错在哪一步？",
+      "phrases": [],
+      "startFrame": 1920,
+      "endFrame": 2370
+    },
+    {
+      "id": "s5c1",
+      "role": "subtitle",
+      "text": "自己做砸了，结果很清楚，原因还得猜。",
+      "phrases": [],
+      "startFrame": 1920,
+      "endFrame": 2100
+    },
+    {
+      "id": "s5c2",
+      "role": "subtitle",
+      "text": "如果猜错，下一轮也许只修好了小毛病。",
+      "phrases": [],
+      "startFrame": 2100,
+      "endFrame": 2370
+    },
+    {
+      "id": "s6c0",
+      "role": "title",
+      "text": "懂行的人，能讲清这个“先”",
+      "phrases": [],
+      "startFrame": 2370,
+      "endFrame": 2880
+    },
+    {
+      "id": "s6c1",
+      "role": "subtitle",
+      "text": "换过配色，再扫一次，还是打不开。",
+      "phrases": [],
+      "startFrame": 2370,
+      "endFrame": 2610
+    },
+    {
+      "id": "s6c2",
+      "role": "subtitle",
+      "text": "先改入口。入口不通，海报再好看也报不上名。",
+      "phrases": [],
+      "startFrame": 2610,
+      "endFrame": 2880
+    },
+    {
+      "id": "s7c0",
+      "role": "title",
+      "text": "同样答应付费，请的是谁？",
+      "phrases": [],
+      "startFrame": 2880,
+      "endFrame": 3390
+    },
+    {
+      "id": "s7c1",
+      "role": "subtitle",
+      "text": "估算实验里，事先答应付费的人更愿意听专家的建议。",
+      "phrases": [],
+      "startFrame": 2880,
+      "endFrame": 3090
+    },
+    {
+      "id": "s7c2",
+      "role": "subtitle",
+      "text": "听专家建议后估得更准。换成新手，没见得更准。",
+      "phrases": [],
+      "startFrame": 3090,
+      "endFrame": 3390
+    },
+    {
+      "id": "s8c0",
+      "role": "title",
+      "text": "我会把自己的时间也算进去",
+      "phrases": [],
+      "startFrame": 3390,
+      "endFrame": 3810
+    },
+    {
+      "id": "s8c1",
+      "role": "subtitle",
+      "text": "再试一遍就能弄明白，我愿意自己试。",
+      "phrases": [],
+      "startFrame": 3390,
+      "endFrame": 3570
+    },
+    {
+      "id": "s8c2",
+      "role": "subtitle",
+      "text": "做完整轮才知道改错了地方，那轮工夫谁也还不了我。",
+      "phrases": [],
+      "startFrame": 3570,
+      "endFrame": 3810
+    },
+    {
+      "id": "s9c0",
+      "role": "title",
+      "text": "批评也可能让人多走弯路",
+      "phrases": [],
+      "startFrame": 3810,
+      "endFrame": 4260
+    },
+    {
+      "id": "s9c1",
+      "role": "subtitle",
+      "text": "很多实验放在一起看，得到反馈的人总体表现更好。",
+      "phrases": [],
+      "startFrame": 3810,
+      "endFrame": 4020
+    },
+    {
+      "id": "s9c2",
+      "role": "subtitle",
+      "text": "但在超过三分之一的比较里，得到反馈的一方反而更差。",
+      "phrases": [],
+      "startFrame": 4020,
+      "endFrame": 4260
+    },
+    {
+      "id": "s10c0",
+      "role": "title",
+      "text": "一句话，把注意力带到哪儿？",
+      "phrases": [],
+      "startFrame": 4260,
+      "endFrame": 4710
+    },
+    {
+      "id": "s10c1",
+      "role": "subtitle",
+      "text": "只给好话，我带走的还是原来的问题。",
+      "phrases": [],
+      "startFrame": 4260,
+      "endFrame": 4440
+    },
+    {
+      "id": "s10c2",
+      "role": "subtitle",
+      "text": "光顾着数落我，我开始琢磨“我这个人到底行不行”。",
+      "phrases": [],
+      "startFrame": 4440,
+      "endFrame": 4710
+    },
+    {
+      "id": "s11c0",
+      "role": "title",
+      "text": "一句批评，可以这样验",
+      "phrases": [],
+      "startFrame": 4710,
+      "endFrame": 5310
+    },
+    {
+      "id": "s11c1",
+      "role": "subtitle",
+      "text": "指出哪一处，讲清为什么。",
+      "phrases": [],
+      "startFrame": 4710,
+      "endFrame": 5010
+    },
+    {
+      "id": "s11c2",
+      "role": "subtitle",
+      "text": "改过以后，再试一次，看看他说得对不对。",
+      "phrases": [],
+      "startFrame": 5010,
+      "endFrame": 5160
+    },
+    {
+      "id": "s11c3",
+      "role": "subtitle",
+      "text": "这一次，报名页打开了。",
+      "phrases": [],
+      "startFrame": 5160,
+      "endFrame": 5310
+    },
+    {
+      "id": "s12c0",
+      "role": "title",
+      "text": "趁事情还改得动",
+      "phrases": [],
+      "startFrame": 5310,
+      "endFrame": 5700
+    },
+    {
+      "id": "s12c1",
+      "role": "subtitle",
+      "text": "有人肯把问题和依据都讲清楚，分文不收也一样值钱。",
+      "phrases": [],
+      "startFrame": 5310,
+      "endFrame": 5535
+    },
+    {
+      "id": "s12c2",
+      "role": "subtitle",
+      "text": "有些错，今天听一句就能改。",
+      "phrases": [],
+      "startFrame": 5535,
+      "endFrame": 5700
+    }
+  ],
+  "audio": [
+    {
+      "id": "s1fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s1.scan",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.44,
+      "variant": 0,
+      "frame": 60,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 60
+    },
+    {
+      "id": "s1fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s1.bad",
+        "offsetFrames": 0
+      },
+      "level": 0.29,
+      "x": 0.44,
+      "variant": 0,
+      "frame": 120,
+      "synthesis": {
+        "voice": "blip",
+        "params": {
+          "note": 76,
+          "duration": 0.065
+        }
+      },
+      "align": "start",
+      "anchorFrame": 120
+    },
+    {
+      "id": "s1fx3",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s1.later",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.78,
+      "variant": 0,
+      "frame": 330,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 330
+    },
+    {
+      "id": "s2fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s2.spot",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.73,
+      "variant": 0,
+      "frame": 600,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 600
+    },
+    {
+      "id": "s3fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s3.gEnd",
+        "offsetFrames": 0
+      },
+      "level": 0.22,
+      "x": 0.47,
+      "variant": 0,
+      "frame": 1020,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1020
+    },
+    {
+      "id": "s3fx2",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s3.rEnd",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.62,
+      "variant": 0,
+      "frame": 1200,
+      "synthesis": {
+        "voice": "bell",
+        "params": {
+          "note": 76,
+          "duration": 0.42,
+          "decay": 0.18,
+          "index": 1.8,
+          "ratio": 3.5
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1200
+    },
+    {
+      "id": "s4fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s4.ask",
+        "offsetFrames": 0
+      },
+      "level": 0.26,
+      "x": 0.62,
+      "variant": 0,
+      "frame": 1680,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1680
+    },
+    {
+      "id": "s4fx2",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s4.reply",
+        "offsetFrames": 0
+      },
+      "level": 0.34,
+      "x": 0.75,
+      "variant": 0,
+      "frame": 1830,
+      "synthesis": {
+        "voice": "pop",
+        "params": {
+          "note": 72,
+          "decay": 0.055
+        }
+      },
+      "align": "start",
+      "anchorFrame": 1830
+    },
+    {
+      "id": "s5fx1",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s5.pick",
+        "offsetFrames": 0
+      },
+      "level": 0.29,
+      "x": 0.55,
+      "variant": 0,
+      "frame": 2250,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2250
+    },
+    {
+      "id": "s6fx1",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s6.fail",
+        "offsetFrames": 0
+      },
+      "level": 0.27,
+      "x": 0.44,
+      "variant": 0,
+      "frame": 2520,
+      "synthesis": {
+        "voice": "blip",
+        "params": {
+          "note": 76,
+          "duration": 0.065
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2520
+    },
+    {
+      "id": "s6fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s6.first",
+        "offsetFrames": 0
+      },
+      "level": 0.34,
+      "x": 0.67,
+      "variant": 0,
+      "frame": 2700,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2700
+    },
+    {
+      "id": "s7fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.expert",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.33,
+      "variant": 0,
+      "frame": 2940,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 2940
+    },
+    {
+      "id": "s7fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s7.new",
+        "offsetFrames": 0
+      },
+      "level": 0.3,
+      "x": 0.66,
+      "variant": 0,
+      "frame": 3180,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3180
+    },
+    {
+      "id": "s8fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.quick",
+        "offsetFrames": 0
+      },
+      "level": 0.24,
+      "x": 0.3,
+      "variant": 0,
+      "frame": 3420,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3420
+    },
+    {
+      "id": "s8fx2",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s8.long",
+        "offsetFrames": 0
+      },
+      "level": 0.26,
+      "x": 0.69,
+      "variant": 0,
+      "frame": 3570,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3570
+    },
+    {
+      "id": "s9fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s9.average",
+        "offsetFrames": 0
+      },
+      "level": 0.23,
+      "x": 0.33,
+      "variant": 0,
+      "frame": 3840,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 3840
+    },
+    {
+      "id": "s9fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s9.negative",
+        "offsetFrames": 0
+      },
+      "level": 0.32,
+      "x": 0.67,
+      "variant": 0,
+      "frame": 4020,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4020
+    },
+    {
+      "id": "s10fx1",
+      "sound": "synth.pop.v1",
+      "at": {
+        "event": "s10.praise",
+        "offsetFrames": 0
+      },
+      "level": 0.24,
+      "x": 0.48,
+      "variant": 0,
+      "frame": 4290,
+      "synthesis": {
+        "voice": "pop",
+        "params": {
+          "note": 72,
+          "decay": 0.055
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4290
+    },
+    {
+      "id": "s10fx2",
+      "sound": "synth.blip.v1",
+      "at": {
+        "event": "s10.personal",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.56,
+      "variant": 0,
+      "frame": 4440,
+      "synthesis": {
+        "voice": "blip",
+        "params": {
+          "note": 76,
+          "duration": 0.065
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4440
+    },
+    {
+      "id": "s11fx1",
+      "sound": "synth.paper-slide.v1",
+      "at": {
+        "event": "s11.where",
+        "offsetFrames": 0
+      },
+      "level": 0.25,
+      "x": 0.68,
+      "variant": 0,
+      "frame": 4740,
+      "synthesis": {
+        "voice": "paperSlide",
+        "params": {
+          "seed": 241
+        }
+      },
+      "align": "start",
+      "anchorFrame": 4740
+    },
+    {
+      "id": "s11fx2",
+      "sound": "synth.click.v1",
+      "at": {
+        "event": "s11.scan",
+        "offsetFrames": 0
+      },
+      "level": 0.28,
+      "x": 0.44,
+      "variant": 0,
+      "frame": 5100,
+      "synthesis": {
+        "voice": "click",
+        "params": {
+          "tone": 0.9,
+          "seed": 61
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5100
+    },
+    {
+      "id": "s11fx3",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s11.open",
+        "offsetFrames": 0
+      },
+      "level": 0.36,
+      "x": 0.44,
+      "variant": 0,
+      "frame": 5160,
+      "synthesis": {
+        "voice": "bell",
+        "params": {
+          "note": 76,
+          "duration": 0.42,
+          "decay": 0.18,
+          "index": 1.8,
+          "ratio": 3.5
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5160
+    },
+    {
+      "id": "s12fx1",
+      "sound": "synth.bell.v1",
+      "at": {
+        "event": "s12.pass",
+        "offsetFrames": 0
+      },
+      "level": 0.33,
+      "x": 0.44,
+      "variant": 0,
+      "frame": 5460,
+      "synthesis": {
+        "voice": "bell",
+        "params": {
+          "note": 76,
+          "duration": 0.42,
+          "decay": 0.18,
+          "index": 1.8,
+          "ratio": 3.5
+        }
+      },
+      "align": "start",
+      "anchorFrame": 5460
+    }
+  ],
+  "narration": [],
+  "media": {
+    "@s1.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 0,
+      "shotEndFrame": 450
+    },
+    "@image:media/contact-s1.png": {
+      "file": "media/contact-s1.png",
+      "kind": "image",
+      "sha256": "d8b6d1dca357cad580620424a96e960e96d152d193e8e6d14578e9a8d30dd012",
+      "mime": "image/png",
+      "width": 1584,
+      "height": 840
+    },
+    "@s2.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 450,
+      "shotEndFrame": 930
+    },
+    "@image:media/reader.png": {
+      "file": "media/reader.png",
+      "kind": "image",
+      "sha256": "9b66e36283f712772f7e81e8a27666b670abf76d649a95bfb19b390cbf5ac7b2",
+      "mime": "image/png",
+      "width": 288,
+      "height": 48
+    },
+    "@image:media/proof-0.png": {
+      "file": "media/proof-0.png",
+      "kind": "image",
+      "sha256": "4d9aeabb7b7d1f11b4f6656ce6651691b99b316ab053549d51565d7ad7776ea1",
+      "mime": "image/png",
+      "width": 512,
+      "height": 360
+    },
+    "@s3.background": {
+      "file": "media/review-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "fccde06c5b9b35c1d1451851560a8f49b4018da615c369fd022c9d89104d5e92",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 930,
+      "shotEndFrame": 1470
+    },
+    "@s4.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 1470,
+      "shotEndFrame": 1920
+    },
+    "@s5.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 1920,
+      "shotEndFrame": 2370
+    },
+    "@s6.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 2370,
+      "shotEndFrame": 2880
+    },
+    "@image:media/contact-s6.png": {
+      "file": "media/contact-s6.png",
+      "kind": "image",
+      "sha256": "164409918740077386f6133fe49104674c41b5f5bd808389226bf6ad0df6f980",
+      "mime": "image/png",
+      "width": 1584,
+      "height": 720
+    },
+    "@s7.background": {
+      "file": "media/review-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "fccde06c5b9b35c1d1451851560a8f49b4018da615c369fd022c9d89104d5e92",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 2880,
+      "shotEndFrame": 3390
+    },
+    "@s8.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 3390,
+      "shotEndFrame": 3810
+    },
+    "@image:media/time-roll.png": {
+      "file": "media/time-roll.png",
+      "kind": "image",
+      "sha256": "1e9e0c863f38725b8f168617e0d70b90690583f9c4e20f9c0f9b94ebfdb903a9",
+      "mime": "image/png",
+      "width": 1092,
+      "height": 207
+    },
+    "@s9.background": {
+      "file": "media/review-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "fccde06c5b9b35c1d1451851560a8f49b4018da615c369fd022c9d89104d5e92",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 3810,
+      "shotEndFrame": 4260
+    },
+    "@s10.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 4260,
+      "shotEndFrame": 4710
+    },
+    "@image:media/maker.png": {
+      "file": "media/maker.png",
+      "kind": "image",
+      "sha256": "4aa3f580c303b567009b664521e1d417123635cc4fd410fd8e0127dfff600f83",
+      "mime": "image/png",
+      "width": 288,
+      "height": 48
+    },
+    "@s11.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 4710,
+      "shotEndFrame": 5310
+    },
+    "@image:media/contact-s11.png": {
+      "file": "media/contact-s11.png",
+      "kind": "image",
+      "sha256": "5b48be30ef87119644c1fd5a2c30ee47a929965755f9aa4268bb93c8c8f05d59",
+      "mime": "image/png",
+      "width": 1584,
+      "height": 1440
+    },
+    "@s12.background": {
+      "file": "media/print-room.png",
+      "kind": "image",
+      "fit": "cover",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "dim": 0.0,
+      "trimStartSeconds": 0.0,
+      "shortage": "error",
+      "sha256": "368a13bf54254013c5222a12a72804c9ba3819fe7167a0222f61367bf8d85ae2",
+      "mime": "image/png",
+      "width": 320,
+      "height": 180,
+      "shotStartFrame": 5310,
+      "shotEndFrame": 5700
+    },
+    "@image:media/contact-s12.png": {
+      "file": "media/contact-s12.png",
+      "kind": "image",
+      "sha256": "355782f5fc76846c3d2f9873a2dc99f521358fb30f7a2c8484709a41578de58e",
+      "mime": "image/png",
+      "width": 1584,
+      "height": 720
+    }
+  },
+  "bgm": {
+    "id": "warm-score",
+    "file": "media/warm.wav",
+    "gain": 0.65,
+    "loop": true,
+    "trimStartSeconds": 0.0,
+    "fadeInFrames": 0,
+    "fadeOutFrames": 72,
+    "speechDuck": 0.25,
+    "title": "暖光",
+    "artist": "本仓库 BGM 系统",
+    "sourceUrl": "",
+    "licenseUrl": "",
+    "changes": "",
+    "frame": 0,
+    "endFrame": 5700,
+    "samples": 768000,
+    "sha256": "923ca5a0223d5954679b8fe1f79394155f94c9303192b302df72654688adc5d8"
+  },
+  "mix": {
+    "speechDuck": 0.28,
+    "masterGain": 1.55
+  }
+}
